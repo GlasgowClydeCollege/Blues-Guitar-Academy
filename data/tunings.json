@@ -1,0 +1,74 @@
+[
+  {
+    "name": "Standard E",
+    "notes": [
+      "E",
+      "A",
+      "D",
+      "G",
+      "B",
+      "E"
+    ],
+    "description": "Standard tuning, low to high."
+  },
+  {
+    "name": "Open G",
+    "notes": [
+      "D",
+      "G",
+      "D",
+      "G",
+      "B",
+      "D"
+    ],
+    "description": "Open G major; a common bottleneck blues tuning."
+  },
+  {
+    "name": "Open D",
+    "notes": [
+      "D",
+      "A",
+      "D",
+      "F\u266f",
+      "A",
+      "D"
+    ],
+    "description": "Open D major; useful for resonator slide."
+  },
+  {
+    "name": "Open D minor",
+    "notes": [
+      "D",
+      "A",
+      "D",
+      "F",
+      "A",
+      "D"
+    ],
+    "description": "Minor-coloured open tuning."
+  },
+  {
+    "name": "Open E",
+    "notes": [
+      "E",
+      "B",
+      "E",
+      "G\u266f",
+      "B",
+      "E"
+    ],
+    "description": "Higher tension than Open D; check string suitability."
+  },
+  {
+    "name": "Open A",
+    "notes": [
+      "E",
+      "A",
+      "E",
+      "A",
+      "C\u266f",
+      "E"
+    ],
+    "description": "Higher tension than Open G; check string suitability."
+  }
+]

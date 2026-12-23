@@ -1,0 +1,461 @@
+[
+  {
+    "id": "open-g-slide-study-01",
+    "title": "Open G: 12-bar bottleneck blues study",
+    "description": "An original 12-bar study for round-neck resonator or acoustic guitar. Learn the phrase slowly, then add a relaxed shuffle pulse.",
+    "tuning": "Open G",
+    "stringsLowToHigh": [
+      "D",
+      "G",
+      "D",
+      "G",
+      "B",
+      "D"
+    ],
+    "tempo": 72,
+    "beatsPerBar": 4,
+    "bars": 12,
+    "audio": "assets/audio/lessons/open-g-slide-study-01-full.mp3",
+    "audioNote": "Place your own recording or a properly licensed recording at the audio path above. No demo recording is bundled.",
+    "notes": [
+      {
+        "bar": 1,
+        "beat": 1,
+        "string": 3,
+        "fret": 0,
+        "slide": false,
+        "label": "Open G drone",
+        "sample": ""
+      },
+      {
+        "bar": 1,
+        "beat": 2,
+        "string": 2,
+        "fret": 3,
+        "slide": true,
+        "label": "B string, slide to D",
+        "sample": ""
+      },
+      {
+        "bar": 1,
+        "beat": 3,
+        "string": 1,
+        "fret": 0,
+        "slide": false,
+        "label": "High D",
+        "sample": ""
+      },
+      {
+        "bar": 1,
+        "beat": 4,
+        "string": 2,
+        "fret": 3,
+        "slide": true,
+        "label": "Return to D",
+        "sample": ""
+      },
+      {
+        "bar": 2,
+        "beat": 1,
+        "string": 4,
+        "fret": 0,
+        "slide": false,
+        "label": "D string bass",
+        "sample": ""
+      },
+      {
+        "bar": 2,
+        "beat": 2,
+        "string": 3,
+        "fret": 2,
+        "slide": false,
+        "label": "A note",
+        "sample": ""
+      },
+      {
+        "bar": 2,
+        "beat": 3,
+        "string": 2,
+        "fret": 3,
+        "slide": true,
+        "label": "Slide to D",
+        "sample": ""
+      },
+      {
+        "bar": 2,
+        "beat": 4,
+        "string": 1,
+        "fret": 0,
+        "slide": false,
+        "label": "High D",
+        "sample": ""
+      },
+      {
+        "bar": 3,
+        "beat": 1,
+        "string": 3,
+        "fret": 0,
+        "slide": false,
+        "label": "Open G",
+        "sample": ""
+      },
+      {
+        "bar": 3,
+        "beat": 2,
+        "string": 2,
+        "fret": 3,
+        "slide": true,
+        "label": "Slide phrase",
+        "sample": ""
+      },
+      {
+        "bar": 3,
+        "beat": 3,
+        "string": 1,
+        "fret": 3,
+        "slide": true,
+        "label": "Fret 3 on first string",
+        "sample": ""
+      },
+      {
+        "bar": 3,
+        "beat": 4,
+        "string": 1,
+        "fret": 0,
+        "slide": false,
+        "label": "Resolve",
+        "sample": ""
+      },
+      {
+        "bar": 4,
+        "beat": 1,
+        "string": 4,
+        "fret": 0,
+        "slide": false,
+        "label": "Bass pulse",
+        "sample": ""
+      },
+      {
+        "bar": 4,
+        "beat": 2,
+        "string": 3,
+        "fret": 2,
+        "slide": false,
+        "label": "A note",
+        "sample": ""
+      },
+      {
+        "bar": 4,
+        "beat": 3,
+        "string": 2,
+        "fret": 3,
+        "slide": true,
+        "label": "Slide to D",
+        "sample": ""
+      },
+      {
+        "bar": 4,
+        "beat": 4,
+        "string": 1,
+        "fret": 0,
+        "slide": false,
+        "label": "Resolve",
+        "sample": ""
+      },
+      {
+        "bar": 5,
+        "beat": 1,
+        "string": 5,
+        "fret": 0,
+        "slide": false,
+        "label": "Low G-string bass",
+        "sample": ""
+      },
+      {
+        "bar": 5,
+        "beat": 2,
+        "string": 4,
+        "fret": 0,
+        "slide": false,
+        "label": "D string",
+        "sample": ""
+      },
+      {
+        "bar": 5,
+        "beat": 3,
+        "string": 3,
+        "fret": 0,
+        "slide": false,
+        "label": "G drone",
+        "sample": ""
+      },
+      {
+        "bar": 5,
+        "beat": 4,
+        "string": 2,
+        "fret": 3,
+        "slide": true,
+        "label": "Slide response",
+        "sample": ""
+      },
+      {
+        "bar": 6,
+        "beat": 1,
+        "string": 5,
+        "fret": 0,
+        "slide": false,
+        "label": "Bass pulse",
+        "sample": ""
+      },
+      {
+        "bar": 6,
+        "beat": 2,
+        "string": 4,
+        "fret": 0,
+        "slide": false,
+        "label": "D string",
+        "sample": ""
+      },
+      {
+        "bar": 6,
+        "beat": 3,
+        "string": 3,
+        "fret": 0,
+        "slide": false,
+        "label": "G drone",
+        "sample": ""
+      },
+      {
+        "bar": 6,
+        "beat": 4,
+        "string": 2,
+        "fret": 3,
+        "slide": true,
+        "label": "Slide response",
+        "sample": ""
+      },
+      {
+        "bar": 7,
+        "beat": 1,
+        "string": 3,
+        "fret": 5,
+        "slide": true,
+        "label": "IV chord colour",
+        "sample": ""
+      },
+      {
+        "bar": 7,
+        "beat": 2,
+        "string": 2,
+        "fret": 5,
+        "slide": true,
+        "label": "Slide at fret 5",
+        "sample": ""
+      },
+      {
+        "bar": 7,
+        "beat": 3,
+        "string": 1,
+        "fret": 5,
+        "slide": true,
+        "label": "High A",
+        "sample": ""
+      },
+      {
+        "bar": 7,
+        "beat": 4,
+        "string": 2,
+        "fret": 3,
+        "slide": true,
+        "label": "Return",
+        "sample": ""
+      },
+      {
+        "bar": 8,
+        "beat": 1,
+        "string": 3,
+        "fret": 5,
+        "slide": true,
+        "label": "IV response",
+        "sample": ""
+      },
+      {
+        "bar": 8,
+        "beat": 2,
+        "string": 2,
+        "fret": 5,
+        "slide": true,
+        "label": "Slide at fret 5",
+        "sample": ""
+      },
+      {
+        "bar": 8,
+        "beat": 3,
+        "string": 1,
+        "fret": 5,
+        "slide": true,
+        "label": "High A",
+        "sample": ""
+      },
+      {
+        "bar": 8,
+        "beat": 4,
+        "string": 2,
+        "fret": 3,
+        "slide": true,
+        "label": "Return",
+        "sample": ""
+      },
+      {
+        "bar": 9,
+        "beat": 1,
+        "string": 3,
+        "fret": 0,
+        "slide": false,
+        "label": "Back to I",
+        "sample": ""
+      },
+      {
+        "bar": 9,
+        "beat": 2,
+        "string": 2,
+        "fret": 3,
+        "slide": true,
+        "label": "Slide",
+        "sample": ""
+      },
+      {
+        "bar": 9,
+        "beat": 3,
+        "string": 1,
+        "fret": 0,
+        "slide": false,
+        "label": "High D",
+        "sample": ""
+      },
+      {
+        "bar": 9,
+        "beat": 4,
+        "string": 2,
+        "fret": 3,
+        "slide": true,
+        "label": "Answer",
+        "sample": ""
+      },
+      {
+        "bar": 10,
+        "beat": 1,
+        "string": 4,
+        "fret": 0,
+        "slide": false,
+        "label": "Bass pulse",
+        "sample": ""
+      },
+      {
+        "bar": 10,
+        "beat": 2,
+        "string": 3,
+        "fret": 2,
+        "slide": false,
+        "label": "A note",
+        "sample": ""
+      },
+      {
+        "bar": 10,
+        "beat": 3,
+        "string": 2,
+        "fret": 3,
+        "slide": true,
+        "label": "Slide",
+        "sample": ""
+      },
+      {
+        "bar": 10,
+        "beat": 4,
+        "string": 1,
+        "fret": 0,
+        "slide": false,
+        "label": "Resolve",
+        "sample": ""
+      },
+      {
+        "bar": 11,
+        "beat": 1,
+        "string": 3,
+        "fret": 7,
+        "slide": true,
+        "label": "V chord colour",
+        "sample": ""
+      },
+      {
+        "bar": 11,
+        "beat": 2,
+        "string": 2,
+        "fret": 7,
+        "slide": true,
+        "label": "Slide at fret 7",
+        "sample": ""
+      },
+      {
+        "bar": 11,
+        "beat": 3,
+        "string": 1,
+        "fret": 7,
+        "slide": true,
+        "label": "High B",
+        "sample": ""
+      },
+      {
+        "bar": 11,
+        "beat": 4,
+        "string": 2,
+        "fret": 5,
+        "slide": true,
+        "label": "Return",
+        "sample": ""
+      },
+      {
+        "bar": 12,
+        "beat": 1,
+        "string": 3,
+        "fret": 0,
+        "slide": false,
+        "label": "Turnaround start",
+        "sample": ""
+      },
+      {
+        "bar": 12,
+        "beat": 2,
+        "string": 2,
+        "fret": 3,
+        "slide": true,
+        "label": "Slide",
+        "sample": ""
+      },
+      {
+        "bar": 12,
+        "beat": 3,
+        "string": 3,
+        "fret": 2,
+        "slide": false,
+        "label": "A note",
+        "sample": ""
+      },
+      {
+        "bar": 12,
+        "beat": 4,
+        "string": 3,
+        "fret": 0,
+        "slide": false,
+        "label": "Resolve to G",
+        "sample": ""
+      }
+    ],
+    "practiceTips": [
+      "Keep the slide directly above the fretwire for accurate intonation.",
+      "Mute behind the slide with the fretting-hand fingers.",
+      "Use a light touch; do not press the slide onto the fretboard.",
+      "Keep the bass pulse even and leave space between phrases."
+    ]
+  }
+]

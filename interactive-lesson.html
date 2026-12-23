@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="css/style.css"><title>Interactive Slide Lesson | Complete Blues Guitar Academy</title>
+<style>
+.lesson-head{display:flex;gap:1rem;align-items:start;justify-content:space-between;flex-wrap:wrap}.transport{display:flex;gap:.5rem;flex-wrap:wrap;align-items:center}.transport button{min-width:88px}.tab-wrap{overflow-x:auto;background:#fffdf8;border:1px solid var(--line);border-radius:12px;padding:1rem}.tab-row{display:grid;grid-template-columns:44px repeat(48,minmax(24px,1fr));align-items:center;min-width:1250px;gap:0}.tab-string{font: bold 13px ui-monospace,monospace;color:#48535c;text-align:center}.tab-note{position:relative;text-align:center;font:13px ui-monospace,monospace;padding:8px 0;border-bottom:1px solid #9b8e7a;cursor:pointer}.tab-note:last-child{border-bottom:0}.tab-note.active{background:#f1c875;color:#172b3b;font-weight:bold;outline:2px solid #a65d3b;z-index:1}.tab-note.slide:after{content:'↗';font-size:9px;color:#a65d3b;position:absolute;top:0;right:0}.bar-number{font-size:10px;color:#7a7063;border-left:1px solid #c7bba8;padding-left:3px}.lesson-status{font-size:.9rem;color:var(--muted)}.audio-panel{background:#e9e4da;border-radius:10px;padding:1rem}.audio-panel audio{width:100%}.speed-row{display:flex;gap:.8rem;align-items:center;flex-wrap:wrap}.practice-tip{padding:.5rem 0;border-bottom:1px solid var(--line)}.active-note{font-size:1.2rem;font-weight:bold;color:var(--navy)}
+</style></head><body><header><div class="top"><a class="brand" href="index.html">The Complete Blues Guitar Academy<small>Interactive lesson player</small></a></div><nav class="nav"><a href="index.html">Home</a><a href="courses.html">Guitar School</a><a href="artists.html">Artists</a><a href="tuning-lab.html">Tunings</a><a href="practice-studio.html">Practice</a></nav></header>
+<main>
+<p class="eyebrow">Guided lesson · Open G · Original arrangement</p>
+<div class="lesson-head"><div><h1 id="lessonTitle">Loading lesson…</h1><p id="lessonDescription" class="muted"></p><span class="tag" id="lessonTuning">Open G</span></div><a href="song-library.html">Song library →</a></div>
+<div class="tool" style="margin:1rem 0">
+<div class="transport"><button id="playBtn">▶ Play</button><button id="pauseBtn" class="secondary">Ⅱ Pause</button><button id="restartBtn" class="secondary">↺ Restart</button><button id="loopBtn" class="secondary" aria-pressed="false">Loop: off</button></div>
+<div class="speed-row" style="margin-top:1rem"><label style="flex:1;min-width:210px">Tempo <strong id="tempoValue">72</strong> BPM<br><input id="tempo" type="range" min="40" max="160" value="72" style="width:100%"></label><label><input id="pitchPreserve" type="checkbox" disabled> Pitch-preserving slow mode (audio processor not installed)</label></div>
+<p class="lesson-status" id="status" aria-live="polite">Ready. Select Play to begin.</p>
+<div class="audio-panel"><b>Recorded performance audio</b><p class="small" id="audioNotice">Waiting for a licensed or user-supplied recording.</p><audio id="phraseAudio" controls preload="metadata"></audio></div>
+</div>
+<h2>Follow the tablature</h2><p class="muted">The highlighted note follows the recording timeline. Select any tab note to hear the phrase from that point. The audio file must be added by the site owner.</p>
+<div class="tab-wrap" id="tabWrap"><div id="tabGrid"></div></div>
+<p class="active-note" id="currentNote">Current note: —</p>
+<h2>Technique notes</h2><div id="tips"></div>
+<div class="callout"><b>Audio authenticity:</b> this player does not generate fake guitar tones. It plays only audio files placed in the lesson manifest. A missing file is reported clearly rather than replaced with a synthetic sound.</div>
+</main><footer><div>Complete Blues Guitar Academy · Static website, no backend</div></footer>
+<script src="js/interactive-lesson.js"></script></body></html>

@@ -1,0 +1,42 @@
+[
+  {
+    "family": "Single-cone biscuit resonator",
+    "slide": "Punchy, direct response; round-neck versions suit fretted playing and bottleneck slide.",
+    "budget": "Entry-level single-cone models; check setup and cone condition.",
+    "intermediate": "More consistent neck, cone and hardware fit.",
+    "professional": "Stage and recording-quality instruments from established makers.",
+    "highEnd": "Premium handcrafted or collectible vintage instruments."
+  },
+  {
+    "family": "Spider-bridge resonator",
+    "slide": "Often warm and projecting; square-neck versions are generally played lap-style.",
+    "budget": "Entry-level spider-bridge instruments; inspect setup.",
+    "intermediate": "Improved cone and hardware consistency.",
+    "professional": "Performance-grade instruments with quality cones.",
+    "highEnd": "Premium handcrafted and vintage instruments."
+  },
+  {
+    "family": "Tricone resonator",
+    "slide": "Three-cone construction gives a distinctive complex response; check neck type.",
+    "budget": "Entry-level tricone-style instruments where available.",
+    "intermediate": "More consistent construction and hardware.",
+    "professional": "Quality metal-body tricones for recording and performance.",
+    "highEnd": "Premium handcrafted tricones and collectible vintage examples."
+  },
+  {
+    "family": "12-string acoustic",
+    "slide": "Rich doubled texture; string tension and setup need careful consideration.",
+    "budget": "Affordable 12-string with comfortable action and stable tuning.",
+    "intermediate": "Solid-top models with improved projection.",
+    "professional": "All-solid instruments for touring and recording.",
+    "highEnd": "Boutique and premium all-solid instruments."
+  },
+  {
+    "family": "Parlour acoustic",
+    "slide": "Small-body instrument suited to intimate fingerstyle and acoustic blues.",
+    "budget": "Affordable small-body acoustic with comfortable action.",
+    "intermediate": "Solid-top parlour with improved response.",
+    "professional": "All-solid parlour for recording and performance.",
+    "highEnd": "Boutique and premium vintage parlour instruments."
+  }
+]

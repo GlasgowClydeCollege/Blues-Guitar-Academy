@@ -1,0 +1,138 @@
+{
+  "title": "Artist recording rights audit",
+  "checked": "2026-12-23",
+  "scope": "Search for recordings that can be embedded or redistributed as public-domain audio, with particular attention to UK and international use.",
+  "policy": "A composition being public domain does not make a later sound recording public domain. Only recordings with a verifiable recording-level public-domain status or an explicit compatible licence should be embedded or redistributed.",
+  "results": [
+    {
+      "artist": "Muddy Waters",
+      "slug": "muddy-waters",
+      "status": "No recording-level public-domain or compatible open licence verified in this audit",
+      "recommendedListening": [
+        "I Can’t Be Satisfied",
+        "Rollin’ Stone",
+        "Hoochie Coochie Man"
+      ],
+      "note": "These are listening recommendations, not cleared downloadable audio. Use an official artist/label/archive stream unless a specific recording page supplies verifiable reuse rights."
+    },
+    {
+      "artist": "Elmore James",
+      "slug": "elmore-james",
+      "status": "No recording-level public-domain or compatible open licence verified in this audit",
+      "recommendedListening": [
+        "Dust My Broom",
+        "The Sky Is Crying",
+        "It Hurts Me Too"
+      ],
+      "note": "These are listening recommendations, not cleared downloadable audio. Use an official artist/label/archive stream unless a specific recording page supplies verifiable reuse rights."
+    },
+    {
+      "artist": "Skip James",
+      "slug": "skip-james",
+      "status": "No recording-level public-domain or compatible open licence verified in this audit",
+      "recommendedListening": [
+        "Devil Got My Woman",
+        "Hard Time Killing Floor Blues",
+        "I’m So Glad"
+      ],
+      "note": "These are listening recommendations, not cleared downloadable audio. Use an official artist/label/archive stream unless a specific recording page supplies verifiable reuse rights."
+    },
+    {
+      "artist": "John Lee Hooker",
+      "slug": "john-lee-hooker",
+      "status": "No recording-level public-domain or compatible open licence verified in this audit",
+      "recommendedListening": [
+        "Boogie Chillen’",
+        "Tupelo Blues",
+        "Crawling King Snake"
+      ],
+      "note": "These are listening recommendations, not cleared downloadable audio. Use an official artist/label/archive stream unless a specific recording page supplies verifiable reuse rights."
+    },
+    {
+      "artist": "Howlin’ Wolf",
+      "slug": "howlin-wolf",
+      "status": "No recording-level public-domain or compatible open licence verified in this audit",
+      "recommendedListening": [
+        "Moanin’ at Midnight",
+        "Smokestack Lightning",
+        "Spoonful"
+      ],
+      "note": "These are listening recommendations, not cleared downloadable audio. Use an official artist/label/archive stream unless a specific recording page supplies verifiable reuse rights."
+    },
+    {
+      "artist": "Sam Mitchell",
+      "slug": "sam-mitchell",
+      "status": "No recording-level public-domain or compatible open licence verified in this audit",
+      "recommendedListening": [
+        "Selected acoustic and electric slide performances"
+      ],
+      "note": "These are listening recommendations, not cleared downloadable audio. Use an official artist/label/archive stream unless a specific recording page supplies verifiable reuse rights."
+    },
+    {
+      "artist": "Lightnin’ Hopkins",
+      "slug": "lightnin-hopkins",
+      "status": "No recording-level public-domain or compatible open licence verified in this audit",
+      "recommendedListening": [
+        "Mojo Hand",
+        "Baby Please Don’t Go",
+        "Katie Mae"
+      ],
+      "note": "These are listening recommendations, not cleared downloadable audio. Use an official artist/label/archive stream unless a specific recording page supplies verifiable reuse rights."
+    },
+    {
+      "artist": "Mississippi Fred McDowell",
+      "slug": "mississippi-fred-mcdowell",
+      "status": "No recording-level public-domain or compatible open licence verified in this audit",
+      "recommendedListening": [
+        "You Gotta Move",
+        "Shake ’Em on Down",
+        "61 Highway"
+      ],
+      "note": "These are listening recommendations, not cleared downloadable audio. Use an official artist/label/archive stream unless a specific recording page supplies verifiable reuse rights."
+    },
+    {
+      "artist": "Tampa Red",
+      "slug": "tampa-red",
+      "status": "No recording-level public-domain or compatible open licence verified in this audit",
+      "recommendedListening": [
+        "It Hurts Me Too",
+        "Black Angel Blues",
+        "Things ’Bout Comin’ My Way"
+      ],
+      "note": "These are listening recommendations, not cleared downloadable audio. Use an official artist/label/archive stream unless a specific recording page supplies verifiable reuse rights."
+    },
+    {
+      "artist": "Honeyboy Edwards",
+      "slug": "honeyboy-edwards",
+      "status": "No recording-level public-domain or compatible open licence verified in this audit",
+      "recommendedListening": [
+        "Sweet Home Chicago",
+        "Catfish Blues",
+        "Drop Down Mama"
+      ],
+      "note": "These are listening recommendations, not cleared downloadable audio. Use an official artist/label/archive stream unless a specific recording page supplies verifiable reuse rights."
+    },
+    {
+      "artist": "Homesick James",
+      "slug": "homesick-james",
+      "status": "No recording-level public-domain or compatible open licence verified in this audit",
+      "recommendedListening": [
+        "Gotta Move",
+        "Working with Homesick",
+        "Homesick’s Shuffle"
+      ],
+      "note": "These are listening recommendations, not cleared downloadable audio. Use an official artist/label/archive stream unless a specific recording page supplies verifiable reuse rights."
+    },
+    {
+      "artist": "Magic Sam",
+      "slug": "magic-sam",
+      "status": "No recording-level public-domain or compatible open licence verified in this audit",
+      "recommendedListening": [
+        "All Your Love",
+        "Easy Baby",
+        "That’s All I Need"
+      ],
+      "note": "These are listening recommendations, not cleared downloadable audio. Use an official artist/label/archive stream unless a specific recording page supplies verifiable reuse rights."
+    }
+  ]
+}
