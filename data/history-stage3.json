@@ -1,0 +1,802 @@
+{
+  "eras": [
+    "Early country blues",
+    "Pre-war recording / migration",
+    "Post-war electric blues",
+    "Revival and transatlantic blues",
+    "Contemporary roots and slide"
+  ],
+  "profiles": [
+    {
+      "slug": "charley-patton",
+      "era": "Early country blues",
+      "start": 1929,
+      "focus": "Delta dance rhythms, vocal projection and percussive accompaniment",
+      "milestones": [
+        {
+          "date": "1929",
+          "text": "Began commercial recordings drawing on traditions learned in the Mississippi region.",
+          "source": 0
+        },
+        {
+          "date": "Early 1930s",
+          "text": "His association with Son House connected local performing networks to the Paramount recording era.",
+          "source": 1
+        }
+      ],
+      "sources": [
+        {
+          "label": "Mississippi Blues Trail · Charley Patton birthplace",
+          "url": "https://msbluestrail.org/blues-trail-markers/charley-patton-birthplace"
+        },
+        {
+          "label": "Mississippi Blues Trail · Son House",
+          "url": "https://msbluestrail.org/blues-trail-markers/son-house"
+        }
+      ],
+      "note": "Birth year is approximate; accounts differ."
+    },
+    {
+      "slug": "son-house",
+      "era": "Early country blues",
+      "start": 1930,
+      "focus": "Rhythmic bottleneck attack, voice and response",
+      "milestones": [
+        {
+          "date": "1930",
+          "text": "Recorded for Paramount after working in the orbit of Charley Patton.",
+          "source": 0
+        },
+        {
+          "date": "1960s",
+          "text": "Rediscovered during the folk-blues revival; live performance brought his spare, powerful style to new audiences.",
+          "source": 0
+        }
+      ],
+      "sources": [
+        {
+          "label": "Mississippi Blues Trail · Son House",
+          "url": "https://msbluestrail.org/blues-trail-markers/son-house"
+        }
+      ],
+      "note": "Dates of birth have been disputed."
+    },
+    {
+      "slug": "robert-johnson",
+      "era": "Early country blues",
+      "start": 1936,
+      "focus": "Bass movement, economy of phrase and recorded-song legacy",
+      "milestones": [
+        {
+          "date": "1936–1937",
+          "text": "Two commercial recording sessions captured 29 distinct songs.",
+          "source": 0
+        },
+        {
+          "date": "After 1938",
+          "text": "Repertoire circulated widely; Elmore James and later blues and rock musicians recorded songs associated with Johnson.",
+          "source": 0
+        }
+      ],
+      "sources": [
+        {
+          "label": "Mississippi Blues Trail · Robert Johnson gravesite",
+          "url": "https://msbluestrail.org/blues-trail-markers/Robert-Johnson-Gravesite"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "slug": "blind-willie-johnson",
+      "era": "Early country blues",
+      "start": 1927,
+      "focus": "Gospel language, single-line bottleneck and sustained vocal answers",
+      "milestones": [
+        {
+          "date": "1927–1930",
+          "text": "Recorded thirty commercial titles combining sacred subject matter and guitar.",
+          "source": 0
+        },
+        {
+          "date": "Later legacy",
+          "text": "The Library of Congress registry recognises his enduring historical recording significance.",
+          "source": 0
+        }
+      ],
+      "sources": [
+        {
+          "label": "Library of Congress · National Recording Registry",
+          "url": "https://www.loc.gov/programs/national-recording-preservation-board/recording-registry/descriptions-and-essays/african-americans-on-the-recording-registry/"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "slug": "bukka-white",
+      "era": "Early country blues",
+      "start": 1930,
+      "focus": "Strong bass pulse and resonator attack",
+      "milestones": [
+        {
+          "date": "1930–1940",
+          "text": "Recorded under variants of his name, including landmark blues titles.",
+          "source": 0
+        },
+        {
+          "date": "Early musical development",
+          "text": "His father provided his first guitar and regional musicians taught him slide.",
+          "source": 0
+        }
+      ],
+      "sources": [
+        {
+          "label": "Mississippi Blues Trail · Bukka White",
+          "url": "https://msbluestrail.org/blues-trail-markers/bukka-white"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "slug": "skip-james",
+      "era": "Early country blues",
+      "start": 1931,
+      "focus": "Open-minor sound, independent voices and space",
+      "milestones": [
+        {
+          "date": "1931",
+          "text": "Recorded eighteen sides for Paramount.",
+          "source": 0
+        },
+        {
+          "date": "1960s",
+          "text": "Returned to wider public attention in the folk-blues revival.",
+          "source": 1
+        }
+      ],
+      "sources": [
+        {
+          "label": "Mississippi Blues Trail · Skip James",
+          "url": "https://msbluestrail.org/blues-trail-markers/skip-james"
+        },
+        {
+          "label": "Mississippi Encyclopedia: Skip James",
+          "url": "https://mississippiencyclopedia.org/entries/skip-james/"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "slug": "tampa-red",
+      "era": "Pre-war recording / migration",
+      "start": 1928,
+      "focus": "Single-string slide precision and an urban blues vocabulary",
+      "milestones": [
+        {
+          "date": "1928",
+          "text": "Began a recording career that continued for decades.",
+          "source": 0
+        },
+        {
+          "date": "1930s–1940s",
+          "text": "Became a prominent Chicago blues performer, known for slide technique.",
+          "source": 0
+        }
+      ],
+      "sources": [
+        {
+          "label": "New Georgia Encyclopedia · Tampa Red",
+          "url": "https://www.georgiaencyclopedia.org/articles/arts-culture/tampa-red-whittaker-1904-1981/"
+        }
+      ],
+      "note": "Birth year is reported differently in reference sources."
+    },
+    {
+      "slug": "honeyboy-edwards",
+      "era": "Pre-war recording / migration",
+      "start": 1942,
+      "focus": "Travelling musicians, flexible solo phrasing and oral history",
+      "milestones": [
+        {
+          "date": "1942",
+          "text": "Alan Lomax recorded Edwards for the Library of Congress.",
+          "source": 0
+        },
+        {
+          "date": "1950s onward",
+          "text": "Chicago performances helped connect travelling country blues to later audiences.",
+          "source": 0
+        }
+      ],
+      "sources": [
+        {
+          "label": "National Endowment for the Arts: David “Honeyboy” Edwards",
+          "url": "https://www.arts.gov/honors/heritage/david-honeyboy-edwards"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "slug": "robert-nighthawk",
+      "era": "Pre-war recording / migration",
+      "start": 1931,
+      "focus": "Lyrical single-line electric slide",
+      "milestones": [
+        {
+          "date": "1931",
+          "text": "Learned guitar from Houston Stackhouse in Mississippi.",
+          "source": 0
+        },
+        {
+          "date": "1940s–1950s",
+          "text": "Radio appearances and touring connected Delta communities and urban audiences.",
+          "source": 0
+        }
+      ],
+      "sources": [
+        {
+          "label": "Mississippi Blues Trail · Robert Nighthawk",
+          "url": "https://msbluestrail.org/blues-trail-markers/robert-nighthawk"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "slug": "muddy-waters",
+      "era": "Post-war electric blues",
+      "start": 1941,
+      "focus": "Acoustic Delta roots, electrified Chicago ensemble and slide response",
+      "milestones": [
+        {
+          "date": "1941–1942",
+          "text": "Recorded by Alan Lomax in Mississippi for the Library of Congress.",
+          "source": 0
+        },
+        {
+          "date": "1943",
+          "text": "Moved to Chicago and adapted his guitar playing for urban amplified ensembles.",
+          "source": 0
+        },
+        {
+          "date": "1977",
+          "text": "Worked with producer Johnny Winter on Hard Again.",
+          "source": 1
+        }
+      ],
+      "sources": [
+        {
+          "label": "Library of Congress: The Life of Muddy Waters",
+          "url": "https://blogs.loc.gov/nls-music-notes/2022/06/hidden-gems-of-the-nls-collection-the-life-of-muddy-waters/"
+        },
+        {
+          "label": "Apple Music · Hard Again release credits (metadata only)",
+          "url": "https://music.apple.com/us/album/hard-again/198155305"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "slug": "john-lee-hooker",
+      "era": "Post-war electric blues",
+      "start": 1948,
+      "focus": "One-chord groove, bass motion and elastic phrasing",
+      "milestones": [
+        {
+          "date": "Late 1920s",
+          "text": "Learned guitar from his stepfather in Mississippi.",
+          "source": 0
+        },
+        {
+          "date": "1948",
+          "text": "Recorded in Detroit, launching a major recording career.",
+          "source": 1
+        }
+      ],
+      "sources": [
+        {
+          "label": "National Park Service · John Lee Hooker",
+          "url": "https://www.nps.gov/locations/lowermsdeltaregion/john-lee-hooker.htm"
+        },
+        {
+          "label": "Detroit Historical Society · John Lee Hooker",
+          "url": "https://www.detroithistorical.org/learn/online-research/encyclopedia-of-detroit/hooker-john-lee"
+        }
+      ],
+      "note": "Birth year varies across references; the NPS and Detroit Historical Society use 1917."
+    },
+    {
+      "slug": "elmore-james",
+      "era": "Post-war electric blues",
+      "start": 1951,
+      "focus": "Electric slide, emphatic triplet drive and controlled sustain",
+      "milestones": [
+        {
+          "date": "1940s–1950s",
+          "text": "Participated in the changing blues scene shaped by migration and electric amplification.",
+          "source": 0
+        },
+        {
+          "date": "1951",
+          "text": "Recorded the landmark blues associated with his slide sound, drawing on Robert Johnson’s repertoire.",
+          "source": 1
+        }
+      ],
+      "sources": [
+        {
+          "label": "Mississippi Blues Trail · Elmore James",
+          "url": "https://msbluestrail.org/blues-trail-markers/elmore-james"
+        },
+        {
+          "label": "National Park Service: Elmore James",
+          "url": "https://home.nps.gov/locations/lowermsdeltaregion/elmore-james.htm"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "slug": "howlin-wolf",
+      "era": "Post-war electric blues",
+      "start": 1951,
+      "focus": "Strong vocal authority, riffs, accents and space",
+      "milestones": [
+        {
+          "date": "Early years",
+          "text": "Encountered Charley Patton and regional Mississippi blues traditions.",
+          "source": 0
+        },
+        {
+          "date": "1950s",
+          "text": "Moved into the Chicago electric blues recording scene.",
+          "source": 0
+        }
+      ],
+      "sources": [
+        {
+          "label": "Mississippi Blues Trail · Howlin’ Wolf",
+          "url": "https://msbluestrail.org/blues-trail-markers/Howlin-Wolf"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "slug": "lightnin-hopkins",
+      "era": "Post-war electric blues",
+      "start": 1946,
+      "focus": "Thumb-led Texas country-blues pulse and spontaneous phrasing",
+      "milestones": [
+        {
+          "date": "1940s onward",
+          "text": "Developed an extensive recording career in the Houston blues scene.",
+          "source": 0
+        },
+        {
+          "date": "1959",
+          "text": "Folkways recording activity brought his country-blues sound to a broader listening public.",
+          "source": 0
+        }
+      ],
+      "sources": [
+        {
+          "label": "Smithsonian Folkways: Lightnin’ Hopkins",
+          "url": "https://folkways.si.edu/lightnin-hopkins"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "slug": "homesick-james",
+      "era": "Post-war electric blues",
+      "start": 1950,
+      "focus": "Chicago electric slide and ensemble playing",
+      "milestones": [
+        {
+          "date": "Mid-century",
+          "text": "Worked in the Chicago blues network after travelling through the South.",
+          "source": 0
+        },
+        {
+          "date": "1950s onward",
+          "text": "Played in Elmore James’s orbit and later pursued solo work.",
+          "source": 0
+        }
+      ],
+      "sources": [
+        {
+          "label": "AllMusic: Homesick James Williamson",
+          "url": "https://www.allmusic.com/artist/homesick-mn0000825544"
+        }
+      ],
+      "note": "His reported birth dates vary; do not rely on one exact year without corroboration."
+    },
+    {
+      "slug": "magic-sam",
+      "era": "Post-war electric blues",
+      "start": 1957,
+      "focus": "West Side electric tone, economical riffs and expressive attack",
+      "milestones": [
+        {
+          "date": "Early 1950s",
+          "text": "Moved from Mississippi to Chicago.",
+          "source": 0
+        },
+        {
+          "date": "Late 1950s–1960s",
+          "text": "Contributed to the modernisation of Chicago electric blues alongside other West Side players.",
+          "source": 0
+        }
+      ],
+      "sources": [
+        {
+          "label": "Mississippi Blues Trail · Magic Sam",
+          "url": "https://msbluestrail.org/blues-trail-markers/magic-sam"
+        }
+      ],
+      "note": "A blues guitarist rather than primarily a bottleneck specialist; use his profile for electric phrasing."
+    },
+    {
+      "slug": "earl-hooker",
+      "era": "Post-war electric blues",
+      "start": 1947,
+      "focus": "Fluid amplified slide and instrumental phrasing",
+      "milestones": [
+        {
+          "date": "Early 1940s",
+          "text": "Learned guitar and developed his electric bottleneck technique with Robert Nighthawk as mentor.",
+          "source": 0
+        },
+        {
+          "date": "1947",
+          "text": "Worked with Nighthawk on touring and radio performance.",
+          "source": 0
+        }
+      ],
+      "sources": [
+        {
+          "label": "American National Biography · Earl Hooker",
+          "url": "https://academic.oup.com/american-national-biography/reference/63042/reference-article-abstract/570406796"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "slug": "hound-dog-taylor",
+      "era": "Post-war electric blues",
+      "start": 1971,
+      "focus": "Driving two-guitar band texture and raw electric slide",
+      "milestones": [
+        {
+          "date": "Chicago club years",
+          "text": "Developed a vigorous dance-oriented sound with two guitars and drums.",
+          "source": 0
+        },
+        {
+          "date": "1970s",
+          "text": "HouseRockers recordings documented his highly distinctive bottleneck attack.",
+          "source": 0
+        }
+      ],
+      "sources": [
+        {
+          "label": "Alligator Records · Hound Dog Taylor",
+          "url": "https://www.alligator.com/artists/Hound-Dog-Taylor/"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "slug": "jb-hutto",
+      "era": "Post-war electric blues",
+      "start": 1950,
+      "focus": "Gospel-inflected vocals and loud, driving electric slide",
+      "milestones": [
+        {
+          "date": "1940s",
+          "text": "Moved to Chicago and encountered the city’s blues performers.",
+          "source": 0
+        },
+        {
+          "date": "Early career",
+          "text": "His band experience included hearing and playing a guitar in the open D/E family, sometimes called Sebastopol.",
+          "source": 0
+        }
+      ],
+      "sources": [
+        {
+          "label": "American National Biography · J. B. Hutto",
+          "url": "https://academic.oup.com/american-national-biography/reference/63042/reference-article-abstract/570406965"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "slug": "mississippi-fred-mcdowell",
+      "era": "Revival and transatlantic blues",
+      "start": 1959,
+      "focus": "North Mississippi repeating groove, drones and slide articulation",
+      "milestones": [
+        {
+          "date": "Late 1950s",
+          "text": "Field-recorded during growing interest in regional country blues.",
+          "source": 0
+        },
+        {
+          "date": "1960s",
+          "text": "Wider folk-revival performances brought hill-country slide ideas to new listeners, including Bonnie Raitt.",
+          "source": 1
+        }
+      ],
+      "sources": [
+        {
+          "label": "Mississippi Encyclopedia: Fred McDowell",
+          "url": "https://mississippiencyclopedia.org/entries/mississippi-fred-mcdowell/"
+        },
+        {
+          "label": "Bonnie Raitt · early musical development",
+          "url": "https://www.bonnieraitt.com/flashback-to-the-old-grey-whistle-test-bbc-1976/"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "slug": "sam-mitchell",
+      "era": "Revival and transatlantic blues",
+      "start": 1971,
+      "focus": "British bottleneck, resonator articulation and instrumental arrangement",
+      "milestones": [
+        {
+          "date": "1971",
+          "text": "Contemporary music press described his move from Liverpool to London and work with Long John Baldry.",
+          "source": 0
+        },
+        {
+          "date": "1976",
+          "text": "Bear Family catalogue identifies a slide-guitar recording featuring acoustic/electric guitar and Dobro.",
+          "source": 1
+        }
+      ],
+      "sources": [
+        {
+          "label": "Sounds, 6 November 1971 · contemporary press archive",
+          "url": "https://www.worldradiohistory.com/UK/Sounds/70s/Sounds-1971-11-06.pdf#page=18"
+        },
+        {
+          "label": "Bear Family · Bottleneck – Slide Guitar credits",
+          "url": "https://www.bear-family.com/mitchell-sam-bottleneck-slide-guitar.html"
+        }
+      ],
+      "note": "Use documented recording and interview dates rather than guessing a definitive guitar or tuning."
+    },
+    {
+      "slug": "ry-cooder",
+      "era": "Revival and transatlantic blues",
+      "start": 1967,
+      "focus": "Roots textures, acoustic and electric slide across traditions",
+      "milestones": [
+        {
+          "date": "1960s",
+          "text": "Recording credits document guitar and slide work with Captain Beefheart’s band.",
+          "source": 0
+        },
+        {
+          "date": "Later career",
+          "text": "His recordings and film music continued exploring roots styles and guitar textures.",
+          "source": 1
+        }
+      ],
+      "sources": [
+        {
+          "label": "Rock & Roll Hall of Fame archive · catalogue reissue credits",
+          "url": "https://catalog.rockhall.com/rrhof-ais/Details/fullCatalogue/200010654"
+        },
+        {
+          "label": "Ry Cooder — artist and blues research starting point",
+          "url": "https://www.rycooder.com/"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "slug": "bonnie-raitt",
+      "era": "Revival and transatlantic blues",
+      "start": 1969,
+      "focus": "Economical vocal-like slide and dynamic control",
+      "milestones": [
+        {
+          "date": "1969",
+          "text": "Began performing professionally in the Philadelphia area.",
+          "source": 0
+        },
+        {
+          "date": "Early career",
+          "text": "Learned from and befriended traditional blues performers including Fred McDowell, Muddy Waters and Son House.",
+          "source": 0
+        }
+      ],
+      "sources": [
+        {
+          "label": "Bonnie Raitt · early musical development",
+          "url": "https://www.bonnieraitt.com/flashback-to-the-old-grey-whistle-test-bbc-1976/"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "slug": "johnny-winter",
+      "era": "Revival and transatlantic blues",
+      "start": 1969,
+      "focus": "Amplified Texas blues and blues-rock bridge",
+      "milestones": [
+        {
+          "date": "Late 1960s onward",
+          "text": "Established his electric blues-rock career while maintaining links to blues repertoire.",
+          "source": 0
+        },
+        {
+          "date": "1977",
+          "text": "Produced Muddy Waters’s Hard Again, connecting established Chicago blues and later listeners.",
+          "source": 1
+        }
+      ],
+      "sources": [
+        {
+          "label": "Johnny Winter — artist and blues research starting point",
+          "url": "https://www.johnnywinter.com/"
+        },
+        {
+          "label": "Apple Music · Hard Again release credits (metadata only)",
+          "url": "https://music.apple.com/us/album/hard-again/198155305"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "slug": "sonny-landreth",
+      "era": "Contemporary roots and slide",
+      "start": 1995,
+      "focus": "Behind-slide technique, expanded chord textures and roots blending",
+      "milestones": [
+        {
+          "date": "1995",
+          "text": "Recorded South of I-10 in Louisiana, including work with Allen Toussaint.",
+          "source": 0
+        },
+        {
+          "date": "Continuing work",
+          "text": "His own site discusses open D minor tuning for a performance arrangement.",
+          "source": 1
+        }
+      ],
+      "sources": [
+        {
+          "label": "Sonny Landreth · biography",
+          "url": "https://www.sonnylandreth.com/bio.php"
+        },
+        {
+          "label": "Sonny Landreth · playing tips",
+          "url": "https://sonnylandreth.com/featured_and_tips.php"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "slug": "derek-trucks",
+      "era": "Contemporary roots and slide",
+      "start": 1999,
+      "focus": "Melodic slide phrasing across blues, jazz and roots traditions",
+      "milestones": [
+        {
+          "date": "1999",
+          "text": "Joined the Allman Brothers Band, developing his slide language in a touring ensemble.",
+          "source": 0
+        },
+        {
+          "date": "Later career",
+          "text": "Continued ensemble work with the Tedeschi Trucks Band; has described Duane Allman as a major influence.",
+          "source": 1
+        }
+      ],
+      "sources": [
+        {
+          "label": "Rolling Stone Australia · Derek Trucks",
+          "url": "https://au.rollingstone.com/music/music-lists/-51028/derek-trucks-51200/"
+        },
+        {
+          "label": "Guitar.com · interview reporting",
+          "url": "https://guitar.com/news/music-news/derek-trucks-on-what-makes-duane-allman-his-greatest-influence/"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "connections": [
+    {
+      "from": "charley-patton",
+      "to": "son-house",
+      "type": "Documented association",
+      "detail": "Paramount-era performing network and association, not necessarily formal tuition.",
+      "source": {
+        "label": "Mississippi Blues Trail · Son House",
+        "url": "https://msbluestrail.org/blues-trail-markers/son-house"
+      }
+    },
+    {
+      "from": "charley-patton",
+      "to": "howlin-wolf",
+      "type": "Documented musical influence",
+      "detail": "Wolf encountered Patton’s music in Mississippi before his Chicago years.",
+      "source": {
+        "label": "Mississippi Blues Trail · Howlin’ Wolf",
+        "url": "https://msbluestrail.org/blues-trail-markers/Howlin-Wolf"
+      }
+    },
+    {
+      "from": "son-house",
+      "to": "robert-johnson",
+      "type": "Documented musical influence",
+      "detail": "Johnson’s synthesis drew on House and other Delta performers.",
+      "source": {
+        "label": "Mississippi Blues Trail · Robert Johnson",
+        "url": "https://msbluestrail.org/blues-trail-markers/Robert-Johnson-Gravesite"
+      }
+    },
+    {
+      "from": "robert-johnson",
+      "to": "elmore-james",
+      "type": "Repertoire transmission",
+      "detail": "James adapted a song associated with Johnson; this is repertoire transmission rather than a claim of formal lessons.",
+      "source": {
+        "label": "Mississippi Blues Trail · Robert Johnson",
+        "url": "https://msbluestrail.org/blues-trail-markers/Robert-Johnson-Gravesite"
+      }
+    },
+    {
+      "from": "robert-nighthawk",
+      "to": "earl-hooker",
+      "type": "Documented mentorship",
+      "detail": "Nighthawk taught Hooker electric bottleneck technique.",
+      "source": {
+        "label": "American National Biography · Earl Hooker",
+        "url": "https://academic.oup.com/american-national-biography/reference/63042/reference-article-abstract/570406796"
+      }
+    },
+    {
+      "from": "mississippi-fred-mcdowell",
+      "to": "bonnie-raitt",
+      "type": "Documented learning",
+      "detail": "Raitt describes learning from and befriending McDowell.",
+      "source": {
+        "label": "Bonnie Raitt · early musical development",
+        "url": "https://www.bonnieraitt.com/flashback-to-the-old-grey-whistle-test-bbc-1976/"
+      }
+    },
+    {
+      "from": "muddy-waters",
+      "to": "bonnie-raitt",
+      "type": "Documented learning",
+      "detail": "Raitt identifies Waters among blues performers from whom she learned.",
+      "source": {
+        "label": "Bonnie Raitt · early musical development",
+        "url": "https://www.bonnieraitt.com/flashback-to-the-old-grey-whistle-test-bbc-1976/"
+      }
+    },
+    {
+      "from": "son-house",
+      "to": "bonnie-raitt",
+      "type": "Documented learning",
+      "detail": "Raitt identifies House among the blues musicians she came to know and learn from.",
+      "source": {
+        "label": "Bonnie Raitt · early musical development",
+        "url": "https://www.bonnieraitt.com/flashback-to-the-old-grey-whistle-test-bbc-1976/"
+      }
+    },
+    {
+      "from": "muddy-waters",
+      "to": "johnny-winter",
+      "type": "Collaboration (1977)",
+      "detail": "Winter produced Waters’s Hard Again; arrow denotes collaboration, not a claim of one-way tuition.",
+      "source": {
+        "label": "Apple Music · Hard Again credits (metadata only)",
+        "url": "https://music.apple.com/us/album/hard-again/198155305"
+      }
+    }
+  ]
+}

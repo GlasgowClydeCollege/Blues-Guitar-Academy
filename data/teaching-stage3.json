@@ -1,0 +1,1504 @@
+{
+  "modules": [
+    {
+      "id": "b1",
+      "level": "Beginner",
+      "title": "Round-neck setup and the pinky slide",
+      "minutes": 25,
+      "objectives": [
+        "Identify the nut, bridge and fretwire.",
+        "Fit a pinky slide and demonstrate index-finger damping.",
+        "Distinguish bottleneck posture from lap playing."
+      ],
+      "steps": [
+        "Sit with the round-neck guitar in normal playing position; support the neck from underneath.",
+        "Fit the slide over the little finger. Place the tube above the 12th fret, pinky on the bridge side, index on the nut side.",
+        "Pick a single string with the index finger lightly damping the strings behind the slide. Reduce pressure if you hear buzzing or rattling."
+      ],
+      "links": [
+        {
+          "title": "Technique photo and slide selection",
+          "href": "slide-essentials.html#hold"
+        },
+        {
+          "title": "Foundation lesson",
+          "href": "interactive-lesson.html?lesson=foundation-1"
+        }
+      ],
+      "task": "Demonstrate the hold and mute all but one string; stop and listen between two attempts.",
+      "evidence": "Photo or short practice recording, plus a note about how you prevented unwanted ringing.",
+      "questions": [
+        {
+          "prompt": "Which finger wears the slide in this course?",
+          "options": [
+            "Little finger (pinky)",
+            "Index finger",
+            "Thumb"
+          ],
+          "answer": 0,
+          "explanation": "The pinky wears the slide so the other fingers can damp and fret."
+        },
+        {
+          "prompt": "Where does the index finger damp?",
+          "options": [
+            "On the tuning pegs",
+            "Towards the nut, behind the slide",
+            "Between the slide and bridge"
+          ],
+          "answer": 1,
+          "explanation": "Damping behind the slide reduces unwanted resonances."
+        },
+        {
+          "prompt": "Where should the slide sit for an accurate note?",
+          "options": [
+            "Halfway between fret wires",
+            "Pressing the string hard onto the fret",
+            "Directly over the fretwire"
+          ],
+          "answer": 2,
+          "explanation": "The slide is the moving contact point; light contact above the wire sets the intended pitch."
+        }
+      ]
+    },
+    {
+      "id": "b2",
+      "level": "Beginner",
+      "title": "Open G: tuning and chord locations",
+      "minutes": 30,
+      "objectives": [
+        "Identify all six strings of Open G in low-to-high order.",
+        "Locate the G, C and D major chord positions.",
+        "Use small pressure to keep the slide from touching fretwire."
+      ],
+      "steps": [
+        "Check standard tuning, then lower string 6 E to D, string 5 A to G and string 1 E to D.",
+        "Check strings individually with a tuner before touching the strings with the slide.",
+        "Locate frets 0, 5 and 7 as isolated I, IV and V harmony positions; avoid sounding low D if you need G in the bass."
+      ],
+      "links": [
+        {
+          "title": "Open G foundation",
+          "href": "interactive-lesson.html?lesson=foundation-2"
+        },
+        {
+          "title": "Chord Reference",
+          "href": "chord-reference.html?tuning=open-g"
+        },
+        {
+          "title": "Tuning Lab",
+          "href": "tuning-lab.html"
+        }
+      ],
+      "task": "Name and demonstrate the open G, C and D positions separately; describe how to mute the bass D for root-position G.",
+      "evidence": "Accurately tuned strings and three clean isolated chord sounds, checked by ear or tuner.",
+      "questions": [
+        {
+          "prompt": "Open G from low to high?",
+          "options": [
+            "E A D G B E",
+            "D G D G B D",
+            "D A D F♯ A D"
+          ],
+          "answer": 1,
+          "explanation": "The tuning is D–G–D–G–B–D."
+        },
+        {
+          "prompt": "Which fret corresponds to C major in Open G?",
+          "options": [
+            "3",
+            "7",
+            "5"
+          ],
+          "answer": 2,
+          "explanation": "C is five semitones above G."
+        },
+        {
+          "prompt": "Which open string is the lowest G root?",
+          "options": [
+            "5th string",
+            "6th string",
+            "1st string"
+          ],
+          "answer": 0,
+          "explanation": "The open low sixth string is D, so use the fifth string for G in the bass."
+        }
+      ]
+    },
+    {
+      "id": "b3",
+      "level": "Beginner",
+      "title": "Open D: bass notes and clean contact",
+      "minutes": 30,
+      "objectives": [
+        "Tune to D–A–D–F♯–A–D.",
+        "Distinguish major from minor third.",
+        "Hit an octave on a single string with an accurate slide landing."
+      ],
+      "steps": [
+        "Starting in standard tuning, lower the required strings; check D, A and F♯ against a tuner.",
+        "Find D roots on strings 6, 4 and 1. Pluck each separately; keep other strings silent.",
+        "Use the 12th fret to compare each open string with its octave. Let the note settle before releasing."
+      ],
+      "links": [
+        {
+          "title": "Open D foundation",
+          "href": "interactive-lesson.html?lesson=foundation-3"
+        },
+        {
+          "title": "Chord chart",
+          "href": "chord-reference.html?tuning=open-d"
+        }
+      ],
+      "task": "Show three root locations and one clean octave landing. Use your index for rear damping.",
+      "evidence": "Report which strings needed adjustment and whether each octave was sharp, flat or centred.",
+      "questions": [
+        {
+          "prompt": "Which note makes Open D major rather than minor?",
+          "options": [
+            "F",
+            "C",
+            "F♯"
+          ],
+          "answer": 2,
+          "explanation": "F♯ is the major third of D."
+        },
+        {
+          "prompt": "The 12th fret is how far from an open note?",
+          "options": [
+            "One octave",
+            "One whole tone",
+            "A perfect fourth"
+          ],
+          "answer": 0,
+          "explanation": "The pitch doubles after 12 semitones."
+        },
+        {
+          "prompt": "How is Open D minor obtained from Open D?",
+          "options": [
+            "Raise every string",
+            "Lower string 3 by one semitone",
+            "Raise string 6 by a whole tone"
+          ],
+          "answer": 1,
+          "explanation": "F♯ becomes F; the other notes stay the same."
+        }
+      ]
+    },
+    {
+      "id": "b4",
+      "level": "Beginner",
+      "title": "Pulse, silence and the boogie feel",
+      "minutes": 25,
+      "objectives": [
+        "Count a steady four-beat bar.",
+        "Notice the difference between pulse and subdivision.",
+        "Stop unwanted string noise between existing study notes."
+      ],
+      "steps": [
+        "Set a slow visual metronome; tap the quarter-note pulse without guitar.",
+        "Open the recovered Hooker study and shadow its existing rhythm with one hand, then play a small section.",
+        "Practise starting and stopping with the cursor, checking whether your attacks stay with the beat."
+      ],
+      "links": [
+        {
+          "title": "Practice Studio",
+          "href": "practice-studio.html"
+        },
+        {
+          "title": "John Lee Hooker boogie study",
+          "href": "interactive-lesson.html?lesson=john-lee-hooker-1"
+        }
+      ],
+      "task": "Follow one short section at a comfortable tempo twice without losing the pulse; leave rests silent.",
+      "evidence": "Note the chosen tempo and the point where you lost coordination, if any.",
+      "questions": [
+        {
+          "prompt": "A quarter-note pulse in 4/4 normally has how many beats per bar?",
+          "options": [
+            "Four",
+            "Three",
+            "Six"
+          ],
+          "answer": 0,
+          "explanation": "4/4 has four quarter-note beats."
+        },
+        {
+          "prompt": "What is the purpose of damping between phrases?",
+          "options": [
+            "Raise tuning",
+            "Create intentional silence",
+            "Make every note louder"
+          ],
+          "answer": 1,
+          "explanation": "Silence and attack definition are part of the groove."
+        },
+        {
+          "prompt": "What is a sensible first response to losing the beat?",
+          "options": [
+            "Increase volume",
+            "Switch to a heavier slide immediately",
+            "Reduce tempo and practise a short section"
+          ],
+          "answer": 2,
+          "explanation": "Short slower practice helps build reliable coordination."
+        }
+      ]
+    },
+    {
+      "id": "b5",
+      "level": "Beginner",
+      "title": "Listening and call-and-response",
+      "minutes": 30,
+      "objectives": [
+        "Distinguish a lead phrase from an answer.",
+        "Recognise the role of space rather than constant notes.",
+        "Compare acoustic and electric bottleneck tone without assuming one fixed guitar model."
+      ],
+      "steps": [
+        "Read Muddy Waters and Fred McDowell’s profiles; compare their described settings and techniques.",
+        "Use listening source links for the named artists and listen to legal recordings outside the academy.",
+        "Open the existing call-and-response study and identify where the phrase is punctuated."
+      ],
+      "links": [
+        {
+          "title": "Muddy Waters",
+          "href": "artist.html?artist=muddy-waters"
+        },
+        {
+          "title": "Fred McDowell",
+          "href": "artist.html?artist=mississippi-fred-mcdowell"
+        },
+        {
+          "title": "Existing call-and-response study",
+          "href": "interactive-lesson.html?lesson=muddy-waters-1"
+        },
+        {
+          "title": "Sound Lab",
+          "href": "sound-lab.html"
+        }
+      ],
+      "task": "Identify an attack, an arrival and a quiet gap in an existing authorised recording or study.",
+      "evidence": "Write three observations, including one contrast between acoustic and electric sound.",
+      "questions": [
+        {
+          "prompt": "Call-and-response refers to…",
+          "options": [
+            "A specific string gauge",
+            "A phrase answered by another phrase",
+            "Playing all strings continuously"
+          ],
+          "answer": 1,
+          "explanation": "Musical ideas may alternate between a voice and instrument or between instrumental gestures."
+        },
+        {
+          "prompt": "What does a sampled guitar voice establish?",
+          "options": [
+            "The exact guitar an artist used",
+            "A verified live performance",
+            "An approximation of timbre, not an artist recording"
+          ],
+          "answer": 2,
+          "explanation": "Stage 2 voices are generated approximations."
+        },
+        {
+          "prompt": "Why leave space?",
+          "options": [
+            "To let the response and rhythm breathe",
+            "To remove the beat",
+            "To change the open tuning"
+          ],
+          "answer": 0,
+          "explanation": "Intentional silence supports phrasing."
+        }
+      ]
+    },
+    {
+      "id": "b6",
+      "level": "Beginner",
+      "title": "First performance checkpoint",
+      "minutes": 35,
+      "objectives": [
+        "Locate the beginning, changes and ending of the 12-bar form.",
+        "Use restart, tempo and loop in the player.",
+        "Evaluate muting, intonation and pulse fairly."
+      ],
+      "steps": [
+        "Review Open G or D chord locations as isolated harmony references.",
+        "Open the existing Open G 12-bar study; slow playback as needed, follow the first phrase, then work through the full archived exercise.",
+        "Record a short attempt and complete the beginner technique assessment."
+      ],
+      "links": [
+        {
+          "title": "Open G 12-bar study",
+          "href": "interactive-lesson.html?lesson=open-g-slide-study-01"
+        },
+        {
+          "title": "Beginner assessment",
+          "href": "assessments.html#beginner-hold"
+        },
+        {
+          "title": "Recording Studio",
+          "href": "recording-studio.html"
+        }
+      ],
+      "task": "Complete an attempt using the supplied study, then self-assess. Improvement matters more than speed.",
+      "evidence": "Mark the study complete when appropriate; save a self-assessment with one improvement goal.",
+      "questions": [
+        {
+          "prompt": "Twelve-bar blues has how many bars?",
+          "options": [
+            "8",
+            "16",
+            "12"
+          ],
+          "answer": 2,
+          "explanation": "The form consists of twelve measures."
+        },
+        {
+          "prompt": "For a difficult passage, which player control helps isolate a manageable pace?",
+          "options": [
+            "Tempo",
+            "Volume only",
+            "Instrument name"
+          ],
+          "answer": 0,
+          "explanation": "Slowing tempo keeps the cursor and sample playback aligned."
+        },
+        {
+          "prompt": "What is evidence of learning?",
+          "options": [
+            "A high volume setting",
+            "A review of pitch, muting and pulse",
+            "A badge alone"
+          ],
+          "answer": 1,
+          "explanation": "Evidence comes from your demonstrated practice."
+        }
+      ]
+    },
+    {
+      "id": "i1",
+      "level": "Intermediate",
+      "title": "Slide pitch, arrival and controlled vibrato",
+      "minutes": 35,
+      "objectives": [
+        "Centre slide notes above the wire.",
+        "Distinguish a glide from small vibrato.",
+        "Maintain damping during a position shift."
+      ],
+      "steps": [
+        "Check an open string and its octave using a tuner.",
+        "Use the marked slide in the Elmore James or Nighthawk study; track its start and target.",
+        "Once the target is stable, explore small vibrato only where indicated; check the pitch centre."
+      ],
+      "links": [
+        {
+          "title": "Slide intonation foundation",
+          "href": "interactive-lesson.html?lesson=foundation-5"
+        },
+        {
+          "title": "Elmore James sustained slide",
+          "href": "interactive-lesson.html?lesson=elmore-james-2"
+        },
+        {
+          "title": "Robert Nighthawk slide",
+          "href": "interactive-lesson.html?lesson=robert-nighthawk-riff-1"
+        }
+      ],
+      "task": "Damp behind the slide and land cleanly at the target at a slow tempo; review pitch stability.",
+      "evidence": "Two controlled attempts; note where intonation drifts.",
+      "questions": [
+        {
+          "prompt": "The intended pitch during a slide is checked mainly at…",
+          "options": [
+            "The target fretwire",
+            "Your picking-hand thumb",
+            "The body coverplate"
+          ],
+          "answer": 0,
+          "explanation": "A slide passes continuously until it arrives at the target."
+        },
+        {
+          "prompt": "Controlled vibrato means…",
+          "options": [
+            "Increasing amplifier gain",
+            "Small motion around the intended pitch",
+            "Releasing all damping"
+          ],
+          "answer": 1,
+          "explanation": "The pitch centre should remain discernible."
+        },
+        {
+          "prompt": "What should you avoid on a low-action guitar?",
+          "options": [
+            "Light contact",
+            "Muting the unused strings",
+            "Excess pressure causing fret contact"
+          ],
+          "answer": 2,
+          "explanation": "Pressure should be enough for clean contact without pressing the string onto the frets."
+        }
+      ]
+    },
+    {
+      "id": "i2",
+      "level": "Intermediate",
+      "title": "Thumb independence and fingerpicking",
+      "minutes": 35,
+      "objectives": [
+        "Maintain a steady bass pulse.",
+        "Keep upper-string attacks independent.",
+        "Choose bass roots in an open tuning."
+      ],
+      "steps": [
+        "Isolate bass on the appropriate open string for the chord.",
+        "Follow the existing Hopkins study at a manageable tempo. Practise bass and upper-string gestures separately.",
+        "Recombine the supplied material slowly and use picking-hand damping to prevent overlap."
+      ],
+      "links": [
+        {
+          "title": "Thumb foundation",
+          "href": "interactive-lesson.html?lesson=foundation-6"
+        },
+        {
+          "title": "Lightnin’ Hopkins thumb-led study",
+          "href": "interactive-lesson.html?lesson=lightnin-hopkins-1"
+        },
+        {
+          "title": "Robert Johnson alternating thumb",
+          "href": "interactive-lesson.html?lesson=robert-johnson-riff-1"
+        }
+      ],
+      "task": "Play a short recovered study segment with even bass and a controlled treble response.",
+      "evidence": "Record 15–30 seconds and identify the steadiness of your thumb.",
+      "questions": [
+        {
+          "prompt": "Thumb independence means…",
+          "options": [
+            "Thumb never touches a bass string",
+            "Bass pulse remains steady while other fingers act",
+            "All fingers must strike together"
+          ],
+          "answer": 1,
+          "explanation": "The thumb supports a separate pulse."
+        },
+        {
+          "prompt": "Which string gives the lowest open G root?",
+          "options": [
+            "String 6",
+            "String 2",
+            "String 5"
+          ],
+          "answer": 2,
+          "explanation": "String 5 is G in Open G; string 6 is D."
+        },
+        {
+          "prompt": "What helps when the two voices interfere?",
+          "options": [
+            "Practise them separately first",
+            "Speed up to conceal mistakes",
+            "Hold the slide tighter"
+          ],
+          "answer": 0,
+          "explanation": "Separating tasks reduces coordination demands."
+        }
+      ]
+    },
+    {
+      "id": "i3",
+      "level": "Intermediate",
+      "title": "Blues harmony and turnaround analysis",
+      "minutes": 40,
+      "objectives": [
+        "Identify I, IV and V in Open G and Open D.",
+        "Differentiate major triads and dominant seventh chords.",
+        "Locate changes and turnaround in supplied 12-bar study."
+      ],
+      "steps": [
+        "Use the chord reference to identify root, third and fifth in each chord.",
+        "Read the 12-bar study and identify where its supplied description changes harmony; do not infer a song transcription.",
+        "Study individual dominant seventh shapes without trying to play every string under a straight slide."
+      ],
+      "links": [
+        {
+          "title": "12-bar foundation",
+          "href": "interactive-lesson.html?lesson=foundation-4"
+        },
+        {
+          "title": "Chord Reference",
+          "href": "chord-reference.html"
+        },
+        {
+          "title": "Existing Open G study",
+          "href": "interactive-lesson.html?lesson=open-g-slide-study-01"
+        }
+      ],
+      "task": "Name I, IV and V in the two tunings and identify the seventh in one isolated dominant seventh chord.",
+      "evidence": "A written harmony map and an explanation of where the final turnaround prepares the return.",
+      "questions": [
+        {
+          "prompt": "I, IV and V in D are…",
+          "options": [
+            "D, F, C",
+            "G, C, D",
+            "D, G, A"
+          ],
+          "answer": 2,
+          "explanation": "The fourth and fifth degrees of D are G and A."
+        },
+        {
+          "prompt": "A dominant seventh is built with…",
+          "options": [
+            "Root, major third, fifth, minor seventh",
+            "Root, minor third, fifth, major seventh",
+            "Only the root and fifth"
+          ],
+          "answer": 0,
+          "explanation": "The dominant seventh has a major triad plus a lowered seventh."
+        },
+        {
+          "prompt": "The turnaround typically serves to…",
+          "options": [
+            "Retune the instrument",
+            "Prepare a return to the start of the form",
+            "End every bar permanently"
+          ],
+          "answer": 1,
+          "explanation": "It provides a route back to the tonic or next chorus."
+        }
+      ]
+    },
+    {
+      "id": "i4",
+      "level": "Intermediate",
+      "title": "Open minor and the Bentonia tradition",
+      "minutes": 35,
+      "objectives": [
+        "Compare D major and D minor tuning.",
+        "Identify the role of the lowered third.",
+        "Recognise the distinctive Bentonia approach without equating every track to one tuning."
+      ],
+      "steps": [
+        "Compare the isolated Open D and D minor chords: change only F♯ to F.",
+        "Read Skip James’s historical profile and the Bentonia source.",
+        "Open the existing minor-key study, observe its tab and practise a short passage exactly as supplied."
+      ],
+      "links": [
+        {
+          "title": "Skip James profile",
+          "href": "artist.html?artist=skip-james"
+        },
+        {
+          "title": "Minor-key study",
+          "href": "interactive-lesson.html?lesson=skip-james-1"
+        },
+        {
+          "title": "Open D minor chords",
+          "href": "chord-reference.html?tuning=open-d-minor"
+        }
+      ],
+      "task": "Identify the changed string by ear and demonstrate one clean isolated minor chord.",
+      "evidence": "Explain the changed third and describe one characteristic of the historical listening source.",
+      "questions": [
+        {
+          "prompt": "Open D minor low to high is…",
+          "options": [
+            "D A D F A D",
+            "D A D F♯ A D",
+            "D G D G B D"
+          ],
+          "answer": 0,
+          "explanation": "F is the minor third of D."
+        },
+        {
+          "prompt": "Bentonia is associated here with…",
+          "options": [
+            "Only British blues-rock",
+            "Skip James and a distinctive Mississippi tradition",
+            "A single standard electric guitar model"
+          ],
+          "answer": 1,
+          "explanation": "Bentonia’s musicians developed a distinctive regional sound."
+        },
+        {
+          "prompt": "Can one tuning be assumed for every historical recording?",
+          "options": [
+            "Yes, all players always use Open G",
+            "Yes, all country blues is Open E",
+            "No, verify each performance"
+          ],
+          "answer": 2,
+          "explanation": "Tunings vary by song, performer and recording."
+        }
+      ]
+    },
+    {
+      "id": "i5",
+      "level": "Intermediate",
+      "title": "Drive, accents and space",
+      "minutes": 35,
+      "objectives": [
+        "Distinguish steady pulse from accent.",
+        "Compare triplet feel with straight subdivision.",
+        "Play an existing phrase with intentional dynamics."
+      ],
+      "steps": [
+        "Compare Elmore James’s triplet study and Howlin’ Wolf’s accents study.",
+        "Use the player to isolate existing cells; count the established pulse before playing.",
+        "Review one recorded attempt and compare strong and soft attacks without speeding up."
+      ],
+      "links": [
+        {
+          "title": "Elmore James triplet study",
+          "href": "interactive-lesson.html?lesson=elmore-james-1"
+        },
+        {
+          "title": "Howlin’ Wolf accents",
+          "href": "interactive-lesson.html?lesson=howlin-wolf-2"
+        },
+        {
+          "title": "Rhythm Lab",
+          "href": "rhythm-lab.html"
+        }
+      ],
+      "task": "Choose one recovered excerpt and demonstrate it at a consistent tempo with clearly intentional accents.",
+      "evidence": "Report tempo, where space occurs and how strong and light attacks differ.",
+      "questions": [
+        {
+          "prompt": "A triplet divides the relevant beat into…",
+          "options": [
+            "Five random parts",
+            "Three equal parts",
+            "Two equal parts"
+          ],
+          "answer": 1,
+          "explanation": "Triplets subdivide the beat into three equal parts."
+        },
+        {
+          "prompt": "An accent can change without…",
+          "options": [
+            "Changing the attack",
+            "Changing loudness or articulation",
+            "Changing the underlying tempo"
+          ],
+          "answer": 2,
+          "explanation": "An accent is distinct from the speed of the pulse."
+        },
+        {
+          "prompt": "A phrase with space is…",
+          "options": [
+            "Not necessarily a phrase with missing beats",
+            "Always a tuning error",
+            "Always a playback failure"
+          ],
+          "answer": 0,
+          "explanation": "Rests and silence are intentional parts of phrasing."
+        }
+      ]
+    },
+    {
+      "id": "i6",
+      "level": "Intermediate",
+      "title": "Tone and setup comparison",
+      "minutes": 35,
+      "objectives": [
+        "Compare biscuit, spider and tricone sound construction.",
+        "Compare real instrument setup to Stage 2 approximations.",
+        "Select appropriate slide materials and action for round-neck playing."
+      ],
+      "steps": [
+        "Read the instrument comparison and use Sound Lab’s identical note and slide tests.",
+        "Compare ordinary guitar action and clearance for slide; check that the slide is comfortable, not stuck on the pinky.",
+        "Select two virtual instruments for the same existing study; note attack and sustain separately."
+      ],
+      "links": [
+        {
+          "title": "Equipment Comparison",
+          "href": "equipment-comparison.html"
+        },
+        {
+          "title": "Sound Lab",
+          "href": "sound-lab.html"
+        },
+        {
+          "title": "Slide materials",
+          "href": "slide-essentials.html#chooser"
+        },
+        {
+          "title": "Technique assessment",
+          "href": "assessments.html#intermediate-tone"
+        }
+      ],
+      "task": "Complete a written two-instrument comparison. On your own guitar, check muting and slide placement.",
+      "evidence": "Explain your choice of instrument, slide material and setup for one practical context.",
+      "questions": [
+        {
+          "prompt": "A tricone uses…",
+          "options": [
+            "Three necks",
+            "Twelve identical cones",
+            "Three resonating cones"
+          ],
+          "answer": 2,
+          "explanation": "Its construction uses three cones."
+        },
+        {
+          "prompt": "For traditional bottleneck play, which neck type is normally suitable?",
+          "options": [
+            "Round neck",
+            "Square neck designed for lap playing",
+            "A neckless body"
+          ],
+          "answer": 0,
+          "explanation": "Round-neck designs support normal fretting position."
+        },
+        {
+          "prompt": "What do the included samples represent?",
+          "options": [
+            "A unique live take for every lesson",
+            "Generated tonal approximations",
+            "Verified historic instrument recordings"
+          ],
+          "answer": 1,
+          "explanation": "Use acoustic observations critically and compare with real instruments."
+        }
+      ]
+    },
+    {
+      "id": "a1",
+      "level": "Advanced",
+      "title": "Artist phrasing and expressive comparisons",
+      "minutes": 45,
+      "objectives": [
+        "Compare different historical approaches to vocal-like slide.",
+        "Articulate pitch, attack, dynamics and silence separately.",
+        "Separate a documented influence from a broad style comparison."
+      ],
+      "steps": [
+        "Read Nighthawk, Earl Hooker and Bonnie Raitt profiles; follow their documented relationship notes.",
+        "Choose two existing study phrases and trace their supplied note markings.",
+        "Record your rendition of one and describe how your articulation differs from the listening source."
+      ],
+      "links": [
+        {
+          "title": "Artist influence timeline",
+          "href": "influence-timeline.html"
+        },
+        {
+          "title": "Earl Hooker study",
+          "href": "interactive-lesson.html?lesson=earl-hooker-riff-1"
+        },
+        {
+          "title": "Robert Nighthawk profile",
+          "href": "artist.html?artist=robert-nighthawk"
+        },
+        {
+          "title": "Bonnie Raitt profile",
+          "href": "artist.html?artist=bonnie-raitt"
+        }
+      ],
+      "task": "Annotate two recovered phrases with observed pitch, attack, damping and space. Keep the original notes unchanged.",
+      "evidence": "Short comparison with a named source and a recorded attempt.",
+      "questions": [
+        {
+          "prompt": "A style comparison alone proves…",
+          "options": [
+            "No direct personal influence",
+            "A teacher–student relationship",
+            "Identical technique"
+          ],
+          "answer": 0,
+          "explanation": "Shared stylistic traits are not evidence of direct mentorship."
+        },
+        {
+          "prompt": "For precise pitch arrival, listen to…",
+          "options": [
+            "Only the guitar brand",
+            "The target pitch and how it settles",
+            "Only the loudness"
+          ],
+          "answer": 1,
+          "explanation": "Arrival and sustain are essential to expressive slide."
+        },
+        {
+          "prompt": "Which is evidence of a documented influence?",
+          "options": [
+            "Two similar generated exercise sounds",
+            "Two players both using metal slides",
+            "A sourced interview or biographical account"
+          ],
+          "answer": 2,
+          "explanation": "Historical connections require documentary evidence."
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "level": "Advanced",
+      "title": "Arranging and phrasing with an existing study",
+      "minutes": 45,
+      "objectives": [
+        "Plan an introduction, developed passage and ending from existing material.",
+        "Use dynamics and silence to clarify structure.",
+        "Preserve the supplied note material and identify any personal interpretation."
+      ],
+      "steps": [
+        "Open Sam Mitchell’s two recovered lessons and label sections in the supplied studies.",
+        "Practise the provided sections separately before linking them in the established order.",
+        "Use the recording studio to capture a take, then note timing, balance and clarity."
+      ],
+      "links": [
+        {
+          "title": "Sam Mitchell profile",
+          "href": "artist.html?artist=sam-mitchell"
+        },
+        {
+          "title": "Building an instrumental arrangement",
+          "href": "interactive-lesson.html?lesson=sam-mitchell-2"
+        },
+        {
+          "title": "Recording Studio",
+          "href": "recording-studio.html"
+        }
+      ],
+      "task": "Perform the existing arrangement study with a clearly controlled start and ending; describe your dynamics.",
+      "evidence": "A take plus a section-level reflection.",
+      "questions": [
+        {
+          "prompt": "What is an arrangement-level decision?",
+          "options": [
+            "The slide’s diameter alone",
+            "How existing sections are organised and articulated",
+            "Which browser version is installed"
+          ],
+          "answer": 1,
+          "explanation": "Arrangement includes structure and treatment."
+        },
+        {
+          "prompt": "What helps mark a section transition?",
+          "options": [
+            "Random pitch changes",
+            "Always playing all strings",
+            "A deliberate change of dynamics or space"
+          ],
+          "answer": 2,
+          "explanation": "Contrast makes structure audible."
+        },
+        {
+          "prompt": "How should a recovered tab be labelled?",
+          "options": [
+            "As an educational study, not a verified historical transcription",
+            "As an exact recording of the artist",
+            "As public-domain audio automatically"
+          ],
+          "answer": 0,
+          "explanation": "The archive’s study source and limitations must stay clear."
+        }
+      ]
+    },
+    {
+      "id": "a3",
+      "level": "Advanced",
+      "title": "Slide chord fragments and voicing choices",
+      "minutes": 40,
+      "objectives": [
+        "Identify chord tones on different string groups.",
+        "Compare a full barre with a selective three-string voicing.",
+        "Explain why not every chord can be played with one straight slide."
+      ],
+      "steps": [
+        "Use the chord reference for every tuning and compare major, minor, dominant seventh and suspended chords.",
+        "Try isolated chord shapes only; mute unwanted strings. Move between separate selected voicings without forcing stretch.",
+        "Read the Sonny Landreth profile and inspect the existing behind-slide study; do not assume that fretted shapes are easy under a slide."
+      ],
+      "links": [
+        {
+          "title": "Chord Reference",
+          "href": "chord-reference.html"
+        },
+        {
+          "title": "Sonny Landreth example",
+          "href": "interactive-lesson.html?lesson=sonny-landreth-riff-1"
+        }
+      ],
+      "task": "Choose three isolated voicings in one tuning, name their chord tones and describe the muting/fretting needed.",
+      "evidence": "A written diagram selection with a note about comfortable hand position.",
+      "questions": [
+        {
+          "prompt": "A straight slide across an open major tuning preserves…",
+          "options": [
+            "Any arbitrary minor-seventh chord",
+            "Standard-tuning fingering",
+            "The major chord interval pattern"
+          ],
+          "answer": 2,
+          "explanation": "Moving a straight slide transposes the open chord structure."
+        },
+        {
+          "prompt": "A three-note voicing of a major triad contains…",
+          "options": [
+            "Root, major third, perfect fifth",
+            "Root, minor third, flat fifth",
+            "Root only"
+          ],
+          "answer": 0,
+          "explanation": "The three pitch classes define the major triad."
+        },
+        {
+          "prompt": "A suspended fourth replaces…",
+          "options": [
+            "The seventh with an octave",
+            "The third with the fourth",
+            "The root with the fifth"
+          ],
+          "answer": 1,
+          "explanation": "Suspended chords replace the third with a second or fourth."
+        }
+      ]
+    },
+    {
+      "id": "a4",
+      "level": "Advanced",
+      "title": "Doubled courses and high-tension tuning decisions",
+      "minutes": 40,
+      "objectives": [
+        "Understand the practical implications of 12-string courses.",
+        "Compare higher-tension E/A variants with lower D/G equivalents.",
+        "Choose a tuning/setup approach without forcing the instrument."
+      ],
+      "steps": [
+        "Compare the 12-string voice with the six-string acoustic voice in the Sound Lab; note the approximation limit.",
+        "Read the instrument guide and check manufacturer-approved string gauges and tuning before raising tension.",
+        "Select two tunings in the chord reference and compare their interval relationships, keeping actual guitar tuning within safe manufacturer guidance."
+      ],
+      "links": [
+        {
+          "title": "Sound Lab",
+          "href": "sound-lab.html"
+        },
+        {
+          "title": "Equipment Comparison",
+          "href": "equipment-comparison.html"
+        },
+        {
+          "title": "Tuning Lab",
+          "href": "tuning-lab.html"
+        },
+        {
+          "title": "Chord Reference",
+          "href": "chord-reference.html"
+        }
+      ],
+      "task": "Explain two differences between 6- and 12-string playing and when a lower tuning plus capo might be preferable.",
+      "evidence": "A tuning decision sheet with an explicit instrument suitability check.",
+      "questions": [
+        {
+          "prompt": "What is a 12-string course?",
+          "options": [
+            "A pair of strings treated as a playing unit",
+            "One extra fret",
+            "A second bridge"
+          ],
+          "answer": 0,
+          "explanation": "The six courses have paired strings."
+        },
+        {
+          "prompt": "Open E is related to Open D by…",
+          "options": [
+            "Removing all bass strings",
+            "Raising the whole interval pattern by a tone",
+            "Lowering only the third"
+          ],
+          "answer": 1,
+          "explanation": "Their interval patterns are the same one whole tone apart."
+        },
+        {
+          "prompt": "Before raising string tension, what should you check?",
+          "options": [
+            "Only the guitar colour",
+            "Only the sample voice name",
+            "Manufacturer guidance and string gauge/setup"
+          ],
+          "answer": 2,
+          "explanation": "Suitability depends on the physical instrument and strings."
+        }
+      ]
+    },
+    {
+      "id": "a5",
+      "level": "Advanced",
+      "title": "Recording, listening and fault diagnosis",
+      "minutes": 45,
+      "objectives": [
+        "Review audio evidence for timing and pitch.",
+        "Identify buzz, unwanted resonance and overdrive.",
+        "Compare local-note samples versus full-performance recordings."
+      ],
+      "steps": [
+        "Record an unchanged existing study on your own instrument, with permission for any material you use.",
+        "Listen to the recording at a moderate level and note unwanted strings, attack and timing.",
+        "If desired, import an isolated recorded note into the Stage 2 lesson player; choose the actual root pitch before playback."
+      ],
+      "links": [
+        {
+          "title": "Recording Studio",
+          "href": "recording-studio.html"
+        },
+        {
+          "title": "Lesson Player",
+          "href": "interactive-lesson.html?lesson=open-g-slide-study-01"
+        },
+        {
+          "title": "Assessment",
+          "href": "assessments.html#advanced-performance"
+        }
+      ],
+      "task": "Capture a short before-and-after attempt and change one technique variable, keeping the same study.",
+      "evidence": "Two observations and a plan for checking the same fault tomorrow.",
+      "questions": [
+        {
+          "prompt": "An isolated sample should ideally be…",
+          "options": [
+            "A protected artist master recording copied from the web",
+            "A single clean note with its sounding pitch known",
+            "A whole song in an unknown key"
+          ],
+          "answer": 1,
+          "explanation": "The sample player needs an identified note and permission to use it."
+        },
+        {
+          "prompt": "The full recording cursor alignment is…",
+          "options": [
+            "Automatic historical transcription",
+            "Independent of audio duration",
+            "Proportional, not guaranteed note-accurate"
+          ],
+          "answer": 2,
+          "explanation": "The Academy’s local take mode aligns by overall duration."
+        },
+        {
+          "prompt": "A sensible recording review focuses on…",
+          "options": [
+            "Specific observable faults",
+            "The number of awards alone",
+            "The microphone price only"
+          ],
+          "answer": 0,
+          "explanation": "A useful review identifies a testable improvement."
+        }
+      ]
+    },
+    {
+      "id": "a6",
+      "level": "Advanced",
+      "title": "Portfolio and independent learning checkpoint",
+      "minutes": 50,
+      "objectives": [
+        "Choose a study and justify its tuning and technique.",
+        "Demonstrate stable timing, intentional tone and accurate arrival.",
+        "Document progress and plan further study."
+      ],
+      "steps": [
+        "Choose one existing study from the artist library; name the skill it develops and its source limitations.",
+        "Prepare it in sections using the player and record a complete attempt at a self-selected tempo.",
+        "Complete the advanced rubric, compare evidence to earlier work, export your local progress and create a follow-up plan."
+      ],
+      "links": [
+        {
+          "title": "Artist Library",
+          "href": "artists.html"
+        },
+        {
+          "title": "Practice Studio",
+          "href": "practice-studio.html"
+        },
+        {
+          "title": "Advanced assessment",
+          "href": "assessments.html#advanced-performance"
+        },
+        {
+          "title": "Progress portfolio",
+          "href": "progress.html"
+        }
+      ],
+      "task": "Submit a practice take, a historical listening comparison and a reflective evaluation of one recovered study.",
+      "evidence": "Portfolio containing an attempt, comparison, rubric score and realistic next target; not an accredited qualification.",
+      "questions": [
+        {
+          "prompt": "A portfolio should demonstrate…",
+          "options": [
+            "Only speed",
+            "Only a completed quiz",
+            "Evidence, analysis and an improvement plan"
+          ],
+          "answer": 2,
+          "explanation": "Combine practical work with reflection and evidence."
+        },
+        {
+          "prompt": "A self-assessment badge means…",
+          "options": [
+            "A learning milestone, not verified certification",
+            "A formal music qualification",
+            "An automatic audio-analysis pass"
+          ],
+          "answer": 0,
+          "explanation": "The Academy stores personal evidence; a teacher may independently assess it."
+        },
+        {
+          "prompt": "What should you do before moving to harder material?",
+          "options": [
+            "Raise the tempo automatically",
+            "Identify and address the current weakness",
+            "Skip all existing practice"
+          ],
+          "answer": 1,
+          "explanation": "Progress should be based on demonstrated control, not just completing screens."
+        }
+      ]
+    }
+  ],
+  "rubrics": [
+    {
+      "id": "beginner-hold",
+      "level": "Beginner",
+      "title": "Pinky hold and muting",
+      "criteria": [
+        [
+          "Posture / grip",
+          "Support the neck from underneath, little finger wears slide, no excessive grip pressure."
+        ],
+        [
+          "Damping",
+          "Index toward nut, other unwanted strings controlled."
+        ],
+        [
+          "Intonation",
+          "Place above fretwire without fretting; accurate single note."
+        ],
+        [
+          "Release",
+          "Stop the selected sound cleanly without incidental noise."
+        ]
+      ]
+    },
+    {
+      "id": "beginner-pulse",
+      "level": "Beginner",
+      "title": "Pulse and basic harmony",
+      "criteria": [
+        [
+          "Tuning",
+          "Open G or D strings are individually checked."
+        ],
+        [
+          "Pulse",
+          "Count and maintain the selected pulse."
+        ],
+        [
+          "Harmony",
+          "Name and locate I, IV, V positions separately."
+        ],
+        [
+          "Control",
+          "Play a supplied study segment at a stable pace."
+        ]
+      ]
+    },
+    {
+      "id": "intermediate-pitch",
+      "level": "Intermediate",
+      "title": "Pitch, vibrato and position shifts",
+      "criteria": [
+        [
+          "Arrival",
+          "Slide lands accurately at intended target."
+        ],
+        [
+          "Vibrato",
+          "Small, controlled movement around pitch centre."
+        ],
+        [
+          "Damping",
+          "Unused strings remain quiet during motion."
+        ],
+        [
+          "Timing",
+          "Arrivals and releases fit the recovered study timeline."
+        ]
+      ]
+    },
+    {
+      "id": "intermediate-tone",
+      "level": "Intermediate",
+      "title": "Fingerpicking, dynamics and tone",
+      "criteria": [
+        [
+          "Bass / treble",
+          "Thumb pulse remains independent and audible."
+        ],
+        [
+          "Attack",
+          "Dynamics are intentional rather than accidental."
+        ],
+        [
+          "Space",
+          "Silence and accents are placed with control."
+        ],
+        [
+          "Tone selection",
+          "Explain equipment choice using two concrete observations."
+        ]
+      ]
+    },
+    {
+      "id": "advanced-performance",
+      "level": "Advanced",
+      "title": "Performance and musical control",
+      "criteria": [
+        [
+          "Form",
+          "Recognise sections and sustain form through the supplied study."
+        ],
+        [
+          "Intonation",
+          "Accurate target notes, controlled glides and damping."
+        ],
+        [
+          "Rhythm",
+          "Consistent chosen tempo with intentional accents."
+        ],
+        [
+          "Expression",
+          "Demonstrate phrasing, tone and dynamic contrasts."
+        ]
+      ]
+    },
+    {
+      "id": "advanced-portfolio",
+      "level": "Advanced",
+      "title": "Reflective portfolio",
+      "criteria": [
+        [
+          "Study evidence",
+          "Produce a recorded or observed performance of existing study."
+        ],
+        [
+          "Historical context",
+          "Distinguish sourced relationship, chronology and comparison."
+        ],
+        [
+          "Critical listening",
+          "Identify two specific observations and a limitation."
+        ],
+        [
+          "Improvement plan",
+          "Define one realistic next test and review earlier evidence."
+        ]
+      ]
+    }
+  ],
+  "plans": [
+    {
+      "title": "Round-neck first lesson",
+      "level": "Beginner",
+      "minutes": 60,
+      "modules": [
+        "b1",
+        "b2"
+      ],
+      "segments": [
+        [
+          "5 min",
+          "Demonstrate safe posture and reference photograph."
+        ],
+        [
+          "15 min",
+          "Pinky fit, index damping and fretwire placement."
+        ],
+        [
+          "15 min",
+          "Tune Open G and identify isolated I, IV, V locations."
+        ],
+        [
+          "15 min",
+          "Paired practice: observer checks damping; switch roles."
+        ],
+        [
+          "10 min",
+          "Knowledge check and individual goal."
+        ]
+      ],
+      "rubric": "beginner-hold",
+      "resources": "Round-neck guitar, appropriately sized slide, tuner, visual metronome, reference image."
+    },
+    {
+      "title": "Open D and first pulse",
+      "level": "Beginner",
+      "minutes": 60,
+      "modules": [
+        "b3",
+        "b4",
+        "b6"
+      ],
+      "segments": [
+        [
+          "10 min",
+          "Recall Open D strings and pitch checks."
+        ],
+        [
+          "15 min",
+          "Bass roots and octave placement."
+        ],
+        [
+          "15 min",
+          "Count pulse; work on short recovered study."
+        ],
+        [
+          "15 min",
+          "Observed performance checkpoint."
+        ],
+        [
+          "5 min",
+          "Reflection and next tempo goal."
+        ]
+      ],
+      "rubric": "beginner-pulse",
+      "resources": "Guitar, tuner, lesson player, headphones where appropriate."
+    },
+    {
+      "title": "Pitch and thumb independence",
+      "level": "Intermediate",
+      "minutes": 75,
+      "modules": [
+        "i1",
+        "i2"
+      ],
+      "segments": [
+        [
+          "10 min",
+          "Review index damping and pitch centre."
+        ],
+        [
+          "20 min",
+          "Slow slide target and controlled vibrato."
+        ],
+        [
+          "20 min",
+          "Bass isolated from upper voice."
+        ],
+        [
+          "15 min",
+          "Existing study segment and recorded review."
+        ],
+        [
+          "10 min",
+          "Rubric and improvement target."
+        ]
+      ],
+      "rubric": "intermediate-pitch",
+      "resources": "Guitar, tuner, player, recording device, rubric."
+    },
+    {
+      "title": "Harmony, minor colour and tone",
+      "level": "Intermediate",
+      "minutes": 75,
+      "modules": [
+        "i3",
+        "i4",
+        "i6"
+      ],
+      "segments": [
+        [
+          "10 min",
+          "Recall major/minor third."
+        ],
+        [
+          "20 min",
+          "Individual voicings in chord reference."
+        ],
+        [
+          "15 min",
+          "Skip James profile and existing study."
+        ],
+        [
+          "20 min",
+          "Instrument sample comparison and practical observations."
+        ],
+        [
+          "10 min",
+          "Written comparison and knowledge check."
+        ]
+      ],
+      "rubric": "intermediate-tone",
+      "resources": "Tuner, chord reference, artist profile, Sound Lab."
+    },
+    {
+      "title": "Artist phrasing and arrangement",
+      "level": "Advanced",
+      "minutes": 90,
+      "modules": [
+        "a1",
+        "a2",
+        "a3"
+      ],
+      "segments": [
+        [
+          "15 min",
+          "Documented relationship vs stylistic comparison."
+        ],
+        [
+          "20 min",
+          "Compare supplied phrases and identify articulation."
+        ],
+        [
+          "20 min",
+          "Practise existing arrangement sections."
+        ],
+        [
+          "20 min",
+          "Perform and review isolated chord voicings."
+        ],
+        [
+          "15 min",
+          "Peer critique using rubric."
+        ]
+      ],
+      "rubric": "advanced-performance",
+      "resources": "Artist sources, existing studies, recorder, chord reference."
+    },
+    {
+      "title": "Independent performance portfolio",
+      "level": "Advanced",
+      "minutes": 90,
+      "modules": [
+        "a4",
+        "a5",
+        "a6"
+      ],
+      "segments": [
+        [
+          "15 min",
+          "Select instrument/tuning and justify setup."
+        ],
+        [
+          "25 min",
+          "Rehearsal and recording of existing study."
+        ],
+        [
+          "20 min",
+          "Review pitch, timing and damping."
+        ],
+        [
+          "20 min",
+          "Compare evidence to earlier take and fill rubric."
+        ],
+        [
+          "10 min",
+          "Write next steps and export progress."
+        ]
+      ],
+      "rubric": "advanced-portfolio",
+      "resources": "Guitar, suitably rated strings, recorder, self-assessment, portfolio export."
+    }
+  ]
+}

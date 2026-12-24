@@ -1,0 +1,1 @@
+if ('serviceWorker' in navigator && /^(http:|https:)$/.test(location.protocol)) navigator.serviceWorker.register('./service-worker.js',{updateViaCache:'none'}).then(r=>r.update()).catch(e=>console.warn('Offline support unavailable',e));

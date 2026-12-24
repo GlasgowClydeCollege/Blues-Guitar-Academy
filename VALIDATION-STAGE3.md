@@ -1,0 +1,13 @@
+# Stage 3 validation
+- 31 pages, 8 new pages, static file links and duplicate IDs checked.
+- 18 modules, 54 module questions, six four-criterion rubrics and six teacher plans; all module source links and lesson IDs checked.
+- 111 lesson objective/self-check panels (6 foundations and 105 preserved timelines); generated from existing educational data with two questions per lesson.
+- 720 chord root/quality/tuning combinations and 2,199 candidate voicings; every displayed shape verified to contain exactly the expected chord pitch classes, bass and fret span. The suggestions are not proof of ergonomic playability.
+- All 26 artist profiles have supplementary sourced history entries (53 career milestones) and nine labelled documented relationships.
+- All prior Stage 2 JSON educational data and sample-bank bytes preserved exactly.
+- Node syntax tests for all JavaScript.
+- Simulated DOM tests: eight pages, path filtering, module completion, persistence, backup merge and invalid backup rejection, assessments, teacher plan and worksheet controls, chord selector, comparison and history filters, lesson quiz and self-marking.
+- Simulated Web Audio tests: 105 existing timelines / 1,407 note events across six instruments, slide ramps, transport and end-of-study practice hook.
+- Local HTTP test of relative assets and dynamic routes under the GitHub project subdirectory.
+- Full browser/Android testing, subjective audio quality, external link permanence and actual teacher print rendering remain unverified. Use the browser print dialog to preview worksheets; generated voices are approximations, not verified acoustic recordings.
+- Not deployed to GitHub.

@@ -1,3 +1,20 @@
+# Blues Guitar Academy — Stage 3: expanded teaching resources
+
+This cumulative archive includes all Stage 1 and Stage 2 files and their previous features. To deploy, back up your repository, extract the ZIP and upload **all contents** directly to your GitHub Pages publishing directory (not an enclosing folder or the ZIP). Keep .nojekyll. Wait for deployment and refresh. An older cached release may require opening the site in a private browser window. Do not delete browser storage before exporting your progress.
+
+## New learning resources
+- Three learning pathways (Beginner, Intermediate, Advanced), six modules each. Objectives, guided steps, links to preserved practice material, practical evidence task and 3-question knowledge check for each module.
+- Complete a module with all 3 answers correct and an honestly recorded practical attempt. Progress, best quiz scores, reflections, distinct lesson attempts, rubric ratings and achievements are stored in browser localStorage. Export JSON from My Progress to back it up; import validates and merges known records. No online database. Clearing site data can erase progress. If browser storage is denied, progress is session-only.
+- All 6 foundation lessons and 105 interactive studies have objectives, a two-question self-check and a practice-attempt marker. Reaching the end of the existing visual/audio guide records a practice attempt, not proficiency.
+- Six observation rubrics (4 criteria each, 0–3 scale) capture self/teacher evidence, not automatic performance recognition or formal certification.
+- Six adaptable printable lesson plans and 18 printable worksheets with selectable teacher answer keys. Use browser print/save PDF.
+- Chord reference: all six existing tuning families; 12 chromatic roots, 10 qualities, 720 combinations and 2,199 verified isolated voicing suggestions. Every diagram checks chord pitch classes and muted strings. The shapes are theoretical suggestions, not guaranteed ergonomic fingerings. No original song, backing track or protected recording has been added.
+- Equipment comparison: seven guitar families, four slide materials, four existing budget bands and situational family guidance. No guarantee of current price, stock, or fixed instrument sound. Previous buying links remain.
+- Artist influence timeline: all 26 artists, 53 career milestones and nine labelled, source-backed relationships; chronological milestones are not necessarily birth years. Existing profiles retain original biographies, links and study content, with a supplemental historical section. Distinguishes documented influence, mentorship, collaboration and repertoire transmission.
+- Six sampled audio approximations and original lesson data are unchanged. No new recordings are added. Stage 2 sounds are generated isolated-note approximations; use your own genuine note or lesson recordings if desired. The original song catalogue remains catalogue metadata: no full historical transcriptions were added in this stage.
+- All HTML/CSS/JS; fully static GitHub Pages website. Stage 4 artist expansion, Stage 5 eight-riff expansion and Stage 8 circle of fifths have not been implemented.
+
+## Prior release notes
 # Blues Guitar Academy — Stage 2: Sampled Guitar Audio
 
 This is the full cumulative website, not a patch. It retains Stage 1's artist profiles, lessons, catalogue, tools and visual identity. GitHub Pages setup is unchanged: back up your previous version; extract this archive and upload ALL contents to the configured Pages publishing directory, not an enclosing folder or the ZIP itself. Keep .nojekyll. Allow Pages to deploy, refresh, and if old cache persists try a private window. Do not clear local storage without backing up practice data.
