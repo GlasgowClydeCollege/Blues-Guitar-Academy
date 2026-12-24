@@ -1,3 +1,25 @@
+# Blues Guitar Academy — Stage 5: Riff and slide library
+
+**Cumulative release — 24 December 2026**
+
+## Deploy to GitHub Pages
+
+Back up the repository and export My Progress before upgrading. Extract the ZIP, then upload all the contents directly to the GitHub Pages publishing folder, not the enclosing directory or the ZIP. Include the hidden .nojekyll file. Commit and allow Pages to deploy. Refresh; if an old cache remains, try a private window. The Stage 5 service worker updates its scoped cache; the Stage 3 browser progress key remains unchanged.
+
+## What's new
+
+- 40 artist profiles now each contain **eight distinct playable tab studies**, for 320 artist study placements. The eight differ within each deck; studies are shared between artist profiles, and 103 different library entries are represented in the decks. Older profile links (including overlaps) are preserved separately. This is not a claim of 320 new or independently recorded riffs.
+- **141 explicit bottleneck slide study placements**. Slide-focused profiles have six marked slide studies; mixed slide/fretted profiles have four or five. Primarily fretted electric guitarists have zero or one optional slide transfer, clearly labelled as a general learning comparison, not the artist's own technique on a song. Standard-tuning finger-slide markings do not count as bottleneck.
+- **36 new original generated instructional phrase recordings**, including 22 with identified continuous pitch glides. New study tunings: 12 Open G, 8 Open D, 4 Open D minor and 12 Standard. Audio was generated using broad, original Blues practice technique descriptions without naming or imitating a particular musician. Short phrases were trimmed from the resulting recordings and processed into MP3. No protected artist recordings or song transcriptions were added.
+- The accompanying tabs use estimated stable pitch targets and detected glides, with suggested playable string/fret positions. They are computer-assisted approximate transcriptions of the generated audio, not verified exact notation. Uncertain/rest parts remain unfilled. No music was composed directly in code, no missing audio notes reconstructed. The execution environment did not support subjective audio audition; signal analysis and MP3 decode/length checks passed.
+- **32 new short contiguous extracts** of the preserved original instructional tabs, with existing note order, timing and source lesson identity intact. Original 105 full/short timeline studies preserved. There are now 173 playable timeline entries, 34 written lessons and 207 total progress-trackable items.
+- Riff Library page: artist decks or all interactive studies, Open G/Open D/other tunings, explicit slide/fretted/open-rhythm, source and level filters, search, favourites, unpractised filter, pagination, recorded preview controls and direct playable tabs. All included original phrases can be played through the lesson player and saved.
+- New included phrase recording mode: moving cursor derives from audio timing; approximate pitch target events, pause, restart, seek, loop, tempo adjustment and progress completion. The existing sampled-guitar, silent and local recording modes remain. All six instrument voices support the existing marked-slide playback.
+- Existing user progress, six sampled voices, public-domain composition catalogue entries, artist histories, equipment guide, chord reference, teaching resources and site visual identity remain. The prior Stage 4 recordings/listening links are external recommendations only.
+- 32 static pages, HTML/CSS/JS only. No database and no backend. Actual live GitHub and Android browser/audio testing remain unverified; see VALIDATION-STAGE5.md.
+
+## Earlier release notes (historical)
+
 # Blues Guitar Academy — Stage 4: Artist expansion
 
 **Cumulative release — 24 December 2026**
