@@ -1,7 +1,7 @@
 {
   "title": "Artist recording rights audit",
   "checked": "2026-12-23",
-  "scope": "Search for recordings that can be embedded or redistributed as public-domain audio, with particular attention to UK and international use.",
+  "scope": "Search for recordings that can be embedded or redistributed as public-domain audio, with particular attention to UK and international use. Stage 4 adds 14 listening reference profiles but does not undertake a new recording-rights clearance.",
   "policy": "A composition being public domain does not make a later sound recording public domain. Only recordings with a verifiable recording-level public-domain status or an explicit compatible licence should be embedded or redistributed.",
   "results": [
     {
@@ -133,6 +133,342 @@
         "That’s All I Need"
       ],
       "note": "These are listening recommendations, not cleared downloadable audio. Use an official artist/label/archive stream unless a specific recording page supplies verifiable reuse rights."
+    },
+    {
+      "artist": "Son House",
+      "slug": "son-house",
+      "status": "Recording-level licence not verified in this release",
+      "recommendedListening": [
+        "Death Letter",
+        "My Black Mama",
+        "Preachin’ the Blues",
+        "Grinnin’ in Your Face"
+      ],
+      "note": "Profile listening recommendations only; no track licence is asserted."
+    },
+    {
+      "artist": "Robert Johnson",
+      "slug": "robert-johnson",
+      "status": "Recording-level licence not verified in this release",
+      "recommendedListening": [
+        "Come On in My Kitchen",
+        "Walking Blues",
+        "Ramblin’ on My Mind",
+        "Love in Vain"
+      ],
+      "note": "Profile listening recommendations only; no track licence is asserted."
+    },
+    {
+      "artist": "Blind Willie Johnson",
+      "slug": "blind-willie-johnson",
+      "status": "Recording-level licence not verified in this release",
+      "recommendedListening": [
+        "Dark Was the Night, Cold Was the Ground",
+        "Jesus Make Up My Dying Bed",
+        "Nobody’s Fault but Mine",
+        "John the Revelator"
+      ],
+      "note": "Profile listening recommendations only; no track licence is asserted."
+    },
+    {
+      "artist": "Bukka White",
+      "slug": "bukka-white",
+      "status": "Recording-level licence not verified in this release",
+      "recommendedListening": [
+        "Parchman Farm Blues",
+        "Fixin’ to Die Blues",
+        "Shake ’Em on Down",
+        "Aberdeen Mississippi Blues"
+      ],
+      "note": "Profile listening recommendations only; no track licence is asserted."
+    },
+    {
+      "artist": "Charley Patton",
+      "slug": "charley-patton",
+      "status": "Recording-level licence not verified in this release",
+      "recommendedListening": [
+        "Pony Blues",
+        "High Water Everywhere",
+        "A Spoonful Blues",
+        "Down the Dirt Road Blues"
+      ],
+      "note": "Profile listening recommendations only; no track licence is asserted."
+    },
+    {
+      "artist": "Robert Nighthawk",
+      "slug": "robert-nighthawk",
+      "status": "Recording-level licence not verified in this release",
+      "recommendedListening": [
+        "Black Angel Blues",
+        "Anna Lee",
+        "Sweet Black Angel",
+        "The Moon Is Rising"
+      ],
+      "note": "Profile listening recommendations only; no track licence is asserted."
+    },
+    {
+      "artist": "Earl Hooker",
+      "slug": "earl-hooker",
+      "status": "Recording-level licence not verified in this release",
+      "recommendedListening": [
+        "Blue Guitar",
+        "Two Bugs and a Roach",
+        "The Leading Brand",
+        "Wah Wah Blues"
+      ],
+      "note": "Profile listening recommendations only; no track licence is asserted."
+    },
+    {
+      "artist": "Hound Dog Taylor",
+      "slug": "hound-dog-taylor",
+      "status": "Recording-level licence not verified in this release",
+      "recommendedListening": [
+        "Give Me Back My Wig",
+        "She’s Gone",
+        "Walking the Ceiling",
+        "Phillips Goes Bananas"
+      ],
+      "note": "Profile listening recommendations only; no track licence is asserted."
+    },
+    {
+      "artist": "J.B. Hutto",
+      "slug": "jb-hutto",
+      "status": "Recording-level licence not verified in this release",
+      "recommendedListening": [
+        "Eagle Rock",
+        "Too Much Alcohol",
+        "Pet Cream Man",
+        "20% Alcohol"
+      ],
+      "note": "Profile listening recommendations only; no track licence is asserted."
+    },
+    {
+      "artist": "Ry Cooder",
+      "slug": "ry-cooder",
+      "status": "Recording-level licence not verified in this release",
+      "recommendedListening": [
+        "Jesus on the Mainline",
+        "Paris, Texas",
+        "Vigilante Man",
+        "Goin’ to Brownsville"
+      ],
+      "note": "Profile listening recommendations only; no track licence is asserted."
+    },
+    {
+      "artist": "Bonnie Raitt",
+      "slug": "bonnie-raitt",
+      "status": "Recording-level licence not verified in this release",
+      "recommendedListening": [
+        "Love Me Like a Man",
+        "Give It Up or Let Me Go",
+        "Thing Called Love",
+        "Angel from Montgomery"
+      ],
+      "note": "Profile listening recommendations only; no track licence is asserted."
+    },
+    {
+      "artist": "Johnny Winter",
+      "slug": "johnny-winter",
+      "status": "Recording-level licence not verified in this release",
+      "recommendedListening": [
+        "Highway 61 Revisited",
+        "Mean Town Blues",
+        "Rock Me Baby",
+        "Be Careful with a Fool"
+      ],
+      "note": "Profile listening recommendations only; no track licence is asserted."
+    },
+    {
+      "artist": "Derek Trucks",
+      "slug": "derek-trucks",
+      "status": "Recording-level licence not verified in this release",
+      "recommendedListening": [
+        "Sahib Teri Bandi",
+        "Midnight in Harlem",
+        "Sahib Teri Bandi",
+        "Anyday"
+      ],
+      "note": "Profile listening recommendations only; no track licence is asserted."
+    },
+    {
+      "artist": "Sonny Landreth",
+      "slug": "sonny-landreth",
+      "status": "Recording-level licence not verified in this release",
+      "recommendedListening": [
+        "Congo Square",
+        "Native Stepson",
+        "Back to the Bayou",
+        "Überesso"
+      ],
+      "note": "Profile listening recommendations only; no track licence is asserted."
+    },
+    {
+      "artist": "Eric Clapton",
+      "slug": "eric-clapton",
+      "status": "No new recording licence verified for Stage 4 additions; external listening references only",
+      "recommendedListening": [
+        "Steppin’ Out",
+        "Have You Heard",
+        "Crossroads (Cream)",
+        "Unplugged — Before You Accuse Me"
+      ],
+      "note": "Not a redistribution clearance. No track is embedded or bundled."
+    },
+    {
+      "artist": "Jeff Beck",
+      "slug": "jeff-beck",
+      "status": "No new recording licence verified for Stage 4 additions; external listening references only",
+      "recommendedListening": [
+        "Beck’s Bolero",
+        "Cause We’ve Ended as Lovers",
+        "People Get Ready",
+        "Where Were You"
+      ],
+      "note": "Not a redistribution clearance. No track is embedded or bundled."
+    },
+    {
+      "artist": "Stevie Ray Vaughan",
+      "slug": "stevie-ray-vaughan",
+      "status": "No new recording licence verified for Stage 4 additions; external listening references only",
+      "recommendedListening": [
+        "Pride and Joy",
+        "Texas Flood",
+        "Lenny",
+        "Cold Shot"
+      ],
+      "note": "Not a redistribution clearance. No track is embedded or bundled."
+    },
+    {
+      "artist": "Peter Green",
+      "slug": "peter-green",
+      "status": "No new recording licence verified for Stage 4 additions; external listening references only",
+      "recommendedListening": [
+        "The Super-Natural",
+        "Need Your Love So Bad",
+        "Albatross",
+        "Black Magic Woman"
+      ],
+      "note": "Not a redistribution clearance. No track is embedded or bundled."
+    },
+    {
+      "artist": "Rory Gallagher",
+      "slug": "rory-gallagher",
+      "status": "No new recording licence verified for Stage 4 additions; external listening references only",
+      "recommendedListening": [
+        "As the Crow Flies (Irish Tour)",
+        "Tattoo’d Lady",
+        "A Million Miles Away",
+        "Bullfrog Blues (live)"
+      ],
+      "note": "Not a redistribution clearance. No track is embedded or bundled."
+    },
+    {
+      "artist": "Gary Moore",
+      "slug": "gary-moore",
+      "status": "No new recording licence verified for Stage 4 additions; external listening references only",
+      "recommendedListening": [
+        "Still Got the Blues",
+        "Parisienne Walkways",
+        "Oh Pretty Woman",
+        "Blues for Greeny (album)"
+      ],
+      "note": "Not a redistribution clearance. No track is embedded or bundled."
+    },
+    {
+      "artist": "Albert King",
+      "slug": "albert-king",
+      "status": "No new recording licence verified for Stage 4 additions; external listening references only",
+      "recommendedListening": [
+        "Born Under a Bad Sign",
+        "Crosscut Saw",
+        "As the Years Go Passing By",
+        "Blues Power"
+      ],
+      "note": "Not a redistribution clearance. No track is embedded or bundled."
+    },
+    {
+      "artist": "Freddie King",
+      "slug": "freddie-king",
+      "status": "No new recording licence verified for Stage 4 additions; external listening references only",
+      "recommendedListening": [
+        "Hide Away",
+        "San-Ho-Zay",
+        "Have You Ever Loved a Woman",
+        "Going Down"
+      ],
+      "note": "Not a redistribution clearance. No track is embedded or bundled."
+    },
+    {
+      "artist": "Buddy Guy",
+      "slug": "buddy-guy",
+      "status": "No new recording licence verified for Stage 4 additions; external listening references only",
+      "recommendedListening": [
+        "Stone Crazy",
+        "Damn Right, I’ve Got the Blues",
+        "Feels Like Rain",
+        "Five Long Years"
+      ],
+      "note": "Not a redistribution clearance. No track is embedded or bundled."
+    },
+    {
+      "artist": "B.B. King",
+      "slug": "bb-king",
+      "status": "No new recording licence verified for Stage 4 additions; external listening references only",
+      "recommendedListening": [
+        "The Thrill Is Gone",
+        "Every Day I Have the Blues",
+        "Sweet Little Angel",
+        "How Blue Can You Get"
+      ],
+      "note": "Not a redistribution clearance. No track is embedded or bundled."
+    },
+    {
+      "artist": "Taj Mahal",
+      "slug": "taj-mahal",
+      "status": "No new recording licence verified for Stage 4 additions; external listening references only",
+      "recommendedListening": [
+        "Statesboro Blues",
+        "Leaving Trunk",
+        "Fishin’ Blues",
+        "Corinna"
+      ],
+      "note": "Not a redistribution clearance. No track is embedded or bundled."
+    },
+    {
+      "artist": "Joe Bonamassa",
+      "slug": "joe-bonamassa",
+      "status": "No new recording licence verified for Stage 4 additions; external listening references only",
+      "recommendedListening": [
+        "Sloe Gin",
+        "Driving Towards the Daylight",
+        "The Ballad of John Henry",
+        "Blues Deluxe"
+      ],
+      "note": "Not a redistribution clearance. No track is embedded or bundled."
+    },
+    {
+      "artist": "John Mayer",
+      "slug": "john-mayer",
+      "status": "No new recording licence verified for Stage 4 additions; external listening references only",
+      "recommendedListening": [
+        "Slow Dancing in a Burning Room",
+        "Gravity",
+        "Who Did You Think I Was",
+        "Out of My Mind (Where the Light Is)"
+      ],
+      "note": "Not a redistribution clearance. No track is embedded or bundled."
+    },
+    {
+      "artist": "Kenny Wayne Shepherd",
+      "slug": "kenny-wayne-shepherd",
+      "status": "No new recording licence verified for Stage 4 additions; external listening references only",
+      "recommendedListening": [
+        "Blue on Black",
+        "Deja Voodoo",
+        "Somehow, Somewhere, Someway",
+        "Goin’ Home (album)"
+      ],
+      "note": "Not a redistribution clearance. No track is embedded or bundled."
     }
   ]
 }

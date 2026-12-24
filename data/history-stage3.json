@@ -8,6 +8,56 @@
   ],
   "profiles": [
     {
+      "slug": "blind-willie-johnson",
+      "era": "Early country blues",
+      "start": 1927,
+      "focus": "Gospel language, single-line bottleneck and sustained vocal answers",
+      "milestones": [
+        {
+          "date": "1927–1930",
+          "text": "Recorded thirty commercial titles combining sacred subject matter and guitar.",
+          "source": 0
+        },
+        {
+          "date": "Later legacy",
+          "text": "The Library of Congress registry recognises his enduring historical recording significance.",
+          "source": 0
+        }
+      ],
+      "sources": [
+        {
+          "label": "Library of Congress · National Recording Registry",
+          "url": "https://www.loc.gov/programs/national-recording-preservation-board/recording-registry/descriptions-and-essays/african-americans-on-the-recording-registry/"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "slug": "tampa-red",
+      "era": "Pre-war recording / migration",
+      "start": 1928,
+      "focus": "Single-string slide precision and an urban blues vocabulary",
+      "milestones": [
+        {
+          "date": "1928",
+          "text": "Began a recording career that continued for decades.",
+          "source": 0
+        },
+        {
+          "date": "1930s–1940s",
+          "text": "Became a prominent Chicago blues performer, known for slide technique.",
+          "source": 0
+        }
+      ],
+      "sources": [
+        {
+          "label": "New Georgia Encyclopedia · Tampa Red",
+          "url": "https://www.georgiaencyclopedia.org/articles/arts-culture/tampa-red-whittaker-1904-1981/"
+        }
+      ],
+      "note": "Birth year is reported differently in reference sources."
+    },
+    {
       "slug": "charley-patton",
       "era": "Early country blues",
       "start": 1929,
@@ -60,56 +110,6 @@
         }
       ],
       "note": "Dates of birth have been disputed."
-    },
-    {
-      "slug": "robert-johnson",
-      "era": "Early country blues",
-      "start": 1936,
-      "focus": "Bass movement, economy of phrase and recorded-song legacy",
-      "milestones": [
-        {
-          "date": "1936–1937",
-          "text": "Two commercial recording sessions captured 29 distinct songs.",
-          "source": 0
-        },
-        {
-          "date": "After 1938",
-          "text": "Repertoire circulated widely; Elmore James and later blues and rock musicians recorded songs associated with Johnson.",
-          "source": 0
-        }
-      ],
-      "sources": [
-        {
-          "label": "Mississippi Blues Trail · Robert Johnson gravesite",
-          "url": "https://msbluestrail.org/blues-trail-markers/Robert-Johnson-Gravesite"
-        }
-      ],
-      "note": ""
-    },
-    {
-      "slug": "blind-willie-johnson",
-      "era": "Early country blues",
-      "start": 1927,
-      "focus": "Gospel language, single-line bottleneck and sustained vocal answers",
-      "milestones": [
-        {
-          "date": "1927–1930",
-          "text": "Recorded thirty commercial titles combining sacred subject matter and guitar.",
-          "source": 0
-        },
-        {
-          "date": "Later legacy",
-          "text": "The Library of Congress registry recognises his enduring historical recording significance.",
-          "source": 0
-        }
-      ],
-      "sources": [
-        {
-          "label": "Library of Congress · National Recording Registry",
-          "url": "https://www.loc.gov/programs/national-recording-preservation-board/recording-registry/descriptions-and-essays/african-americans-on-the-recording-registry/"
-        }
-      ],
-      "note": ""
     },
     {
       "slug": "bukka-white",
@@ -166,56 +166,6 @@
       "note": ""
     },
     {
-      "slug": "tampa-red",
-      "era": "Pre-war recording / migration",
-      "start": 1928,
-      "focus": "Single-string slide precision and an urban blues vocabulary",
-      "milestones": [
-        {
-          "date": "1928",
-          "text": "Began a recording career that continued for decades.",
-          "source": 0
-        },
-        {
-          "date": "1930s–1940s",
-          "text": "Became a prominent Chicago blues performer, known for slide technique.",
-          "source": 0
-        }
-      ],
-      "sources": [
-        {
-          "label": "New Georgia Encyclopedia · Tampa Red",
-          "url": "https://www.georgiaencyclopedia.org/articles/arts-culture/tampa-red-whittaker-1904-1981/"
-        }
-      ],
-      "note": "Birth year is reported differently in reference sources."
-    },
-    {
-      "slug": "honeyboy-edwards",
-      "era": "Pre-war recording / migration",
-      "start": 1942,
-      "focus": "Travelling musicians, flexible solo phrasing and oral history",
-      "milestones": [
-        {
-          "date": "1942",
-          "text": "Alan Lomax recorded Edwards for the Library of Congress.",
-          "source": 0
-        },
-        {
-          "date": "1950s onward",
-          "text": "Chicago performances helped connect travelling country blues to later audiences.",
-          "source": 0
-        }
-      ],
-      "sources": [
-        {
-          "label": "National Endowment for the Arts: David “Honeyboy” Edwards",
-          "url": "https://www.arts.gov/honors/heritage/david-honeyboy-edwards"
-        }
-      ],
-      "note": ""
-    },
-    {
       "slug": "robert-nighthawk",
       "era": "Pre-war recording / migration",
       "start": 1931,
@@ -236,6 +186,31 @@
         {
           "label": "Mississippi Blues Trail · Robert Nighthawk",
           "url": "https://msbluestrail.org/blues-trail-markers/robert-nighthawk"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "slug": "robert-johnson",
+      "era": "Early country blues",
+      "start": 1936,
+      "focus": "Bass movement, economy of phrase and recorded-song legacy",
+      "milestones": [
+        {
+          "date": "1936–1937",
+          "text": "Two commercial recording sessions captured 29 distinct songs.",
+          "source": 0
+        },
+        {
+          "date": "After 1938",
+          "text": "Repertoire circulated widely; Elmore James and later blues and rock musicians recorded songs associated with Johnson.",
+          "source": 0
+        }
+      ],
+      "sources": [
+        {
+          "label": "Mississippi Blues Trail · Robert Johnson gravesite",
+          "url": "https://msbluestrail.org/blues-trail-markers/Robert-Johnson-Gravesite"
         }
       ],
       "note": ""
@@ -275,6 +250,81 @@
       "note": ""
     },
     {
+      "slug": "honeyboy-edwards",
+      "era": "Pre-war recording / migration",
+      "start": 1942,
+      "focus": "Travelling musicians, flexible solo phrasing and oral history",
+      "milestones": [
+        {
+          "date": "1942",
+          "text": "Alan Lomax recorded Edwards for the Library of Congress.",
+          "source": 0
+        },
+        {
+          "date": "1950s onward",
+          "text": "Chicago performances helped connect travelling country blues to later audiences.",
+          "source": 0
+        }
+      ],
+      "sources": [
+        {
+          "label": "National Endowment for the Arts: David “Honeyboy” Edwards",
+          "url": "https://www.arts.gov/honors/heritage/david-honeyboy-edwards"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "slug": "lightnin-hopkins",
+      "era": "Post-war electric blues",
+      "start": 1946,
+      "focus": "Thumb-led Texas country-blues pulse and spontaneous phrasing",
+      "milestones": [
+        {
+          "date": "1940s onward",
+          "text": "Developed an extensive recording career in the Houston blues scene.",
+          "source": 0
+        },
+        {
+          "date": "1959",
+          "text": "Folkways recording activity brought his country-blues sound to a broader listening public.",
+          "source": 0
+        }
+      ],
+      "sources": [
+        {
+          "label": "Smithsonian Folkways: Lightnin’ Hopkins",
+          "url": "https://folkways.si.edu/lightnin-hopkins"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "slug": "earl-hooker",
+      "era": "Post-war electric blues",
+      "start": 1947,
+      "focus": "Fluid amplified slide and instrumental phrasing",
+      "milestones": [
+        {
+          "date": "Early 1940s",
+          "text": "Learned guitar and developed his electric bottleneck technique with Robert Nighthawk as mentor.",
+          "source": 0
+        },
+        {
+          "date": "1947",
+          "text": "Worked with Nighthawk on touring and radio performance.",
+          "source": 0
+        }
+      ],
+      "sources": [
+        {
+          "label": "American National Biography · Earl Hooker",
+          "url": "https://academic.oup.com/american-national-biography/reference/63042/reference-article-abstract/570406796"
+        }
+      ],
+      "note": ""
+    },
+    {
       "slug": "john-lee-hooker",
       "era": "Post-war electric blues",
       "start": 1948,
@@ -302,6 +352,89 @@
         }
       ],
       "note": "Birth year varies across references; the NPS and Detroit Historical Society use 1917."
+    },
+    {
+      "slug": "bb-king",
+      "era": "Post-war electric blues",
+      "start": 1949,
+      "focus": "Economical single-note phrasing, articulate vibrato, carefully shaped bends and guitar responses that often sit between vocal lines.",
+      "milestones": [
+        {
+          "date": "Late 1940s",
+          "text": "Worked in Memphis and began recording.",
+          "source": 1
+        },
+        {
+          "date": "2004",
+          "text": "Received the Polar Music Prize, acknowledging his international influence.",
+          "source": 1
+        }
+      ],
+      "sources": [
+        {
+          "label": "National Endowment for the Arts — biography",
+          "url": "https://www.arts.gov/honors/heritage/riley-bb-king"
+        },
+        {
+          "label": "Polar Music Prize — style and career",
+          "url": "https://www.polarmusicprize.org/laureates/b-b-king/"
+        },
+        {
+          "label": "Gibson / Epiphone — Lucille history",
+          "url": "https://www.gibson.com/en-gb/products/epiphone-b-b-king-lucille-ebony"
+        }
+      ],
+      "note": "Career milestones, not birth dates; see artist profile for tuning qualifications."
+    },
+    {
+      "slug": "homesick-james",
+      "era": "Post-war electric blues",
+      "start": 1950,
+      "focus": "Chicago electric slide and ensemble playing",
+      "milestones": [
+        {
+          "date": "Mid-century",
+          "text": "Worked in the Chicago blues network after travelling through the South.",
+          "source": 0
+        },
+        {
+          "date": "1950s onward",
+          "text": "Played in Elmore James’s orbit and later pursued solo work.",
+          "source": 0
+        }
+      ],
+      "sources": [
+        {
+          "label": "AllMusic: Homesick James Williamson",
+          "url": "https://www.allmusic.com/artist/homesick-mn0000825544"
+        }
+      ],
+      "note": "His reported birth dates vary; do not rely on one exact year without corroboration."
+    },
+    {
+      "slug": "jb-hutto",
+      "era": "Post-war electric blues",
+      "start": 1950,
+      "focus": "Gospel-inflected vocals and loud, driving electric slide",
+      "milestones": [
+        {
+          "date": "1940s",
+          "text": "Moved to Chicago and encountered the city’s blues performers.",
+          "source": 0
+        },
+        {
+          "date": "Early career",
+          "text": "His band experience included hearing and playing a guitar in the open D/E family, sometimes called Sebastopol.",
+          "source": 0
+        }
+      ],
+      "sources": [
+        {
+          "label": "American National Biography · J. B. Hutto",
+          "url": "https://academic.oup.com/american-national-biography/reference/63042/reference-article-abstract/570406965"
+        }
+      ],
+      "note": ""
     },
     {
       "slug": "elmore-james",
@@ -358,56 +491,6 @@
       "note": ""
     },
     {
-      "slug": "lightnin-hopkins",
-      "era": "Post-war electric blues",
-      "start": 1946,
-      "focus": "Thumb-led Texas country-blues pulse and spontaneous phrasing",
-      "milestones": [
-        {
-          "date": "1940s onward",
-          "text": "Developed an extensive recording career in the Houston blues scene.",
-          "source": 0
-        },
-        {
-          "date": "1959",
-          "text": "Folkways recording activity brought his country-blues sound to a broader listening public.",
-          "source": 0
-        }
-      ],
-      "sources": [
-        {
-          "label": "Smithsonian Folkways: Lightnin’ Hopkins",
-          "url": "https://folkways.si.edu/lightnin-hopkins"
-        }
-      ],
-      "note": ""
-    },
-    {
-      "slug": "homesick-james",
-      "era": "Post-war electric blues",
-      "start": 1950,
-      "focus": "Chicago electric slide and ensemble playing",
-      "milestones": [
-        {
-          "date": "Mid-century",
-          "text": "Worked in the Chicago blues network after travelling through the South.",
-          "source": 0
-        },
-        {
-          "date": "1950s onward",
-          "text": "Played in Elmore James’s orbit and later pursued solo work.",
-          "source": 0
-        }
-      ],
-      "sources": [
-        {
-          "label": "AllMusic: Homesick James Williamson",
-          "url": "https://www.allmusic.com/artist/homesick-mn0000825544"
-        }
-      ],
-      "note": "His reported birth dates vary; do not rely on one exact year without corroboration."
-    },
-    {
       "slug": "magic-sam",
       "era": "Post-war electric blues",
       "start": 1957,
@@ -433,79 +516,37 @@
       "note": "A blues guitarist rather than primarily a bottleneck specialist; use his profile for electric phrasing."
     },
     {
-      "slug": "earl-hooker",
+      "slug": "buddy-guy",
       "era": "Post-war electric blues",
-      "start": 1947,
-      "focus": "Fluid amplified slide and instrumental phrasing",
+      "start": 1957,
+      "focus": "Explosive shifts in volume and intensity, conversational single-note leads, wide pitch movement and energetic showmanship.",
       "milestones": [
         {
-          "date": "Early 1940s",
-          "text": "Learned guitar and developed his electric bottleneck technique with Robert Nighthawk as mentor.",
+          "date": "1950s",
+          "text": "Moved from Louisiana into the Chicago electric blues scene.",
           "source": 0
         },
         {
-          "date": "1947",
-          "text": "Worked with Nighthawk on touring and radio performance.",
+          "date": "Later career",
+          "text": "Became a widely recognised influence on blues and rock guitarists.",
           "source": 0
         }
       ],
       "sources": [
         {
-          "label": "American National Biography · Earl Hooker",
-          "url": "https://academic.oup.com/american-national-biography/reference/63042/reference-article-abstract/570406796"
-        }
-      ],
-      "note": ""
-    },
-    {
-      "slug": "hound-dog-taylor",
-      "era": "Post-war electric blues",
-      "start": 1971,
-      "focus": "Driving two-guitar band texture and raw electric slide",
-      "milestones": [
-        {
-          "date": "Chicago club years",
-          "text": "Developed a vigorous dance-oriented sound with two guitars and drums.",
-          "source": 0
+          "label": "Buddy Guy’s Legends — biography",
+          "url": "https://buddyguy.com/buddy-guy/"
         },
         {
-          "date": "1970s",
-          "text": "HouseRockers recordings documented his highly distinctive bottleneck attack.",
-          "source": 0
-        }
-      ],
-      "sources": [
-        {
-          "label": "Alligator Records · Hound Dog Taylor",
-          "url": "https://www.alligator.com/artists/Hound-Dog-Taylor/"
-        }
-      ],
-      "note": ""
-    },
-    {
-      "slug": "jb-hutto",
-      "era": "Post-war electric blues",
-      "start": 1950,
-      "focus": "Gospel-inflected vocals and loud, driving electric slide",
-      "milestones": [
-        {
-          "date": "1940s",
-          "text": "Moved to Chicago and encountered the city’s blues performers.",
-          "source": 0
+          "label": "Mississippi Blues Trail",
+          "url": "https://msbluestrail.org/blues-trail-markers/buddy-guy"
         },
         {
-          "date": "Early career",
-          "text": "His band experience included hearing and playing a guitar in the open D/E family, sometimes called Sebastopol.",
-          "source": 0
+          "label": "Fender signature guitar documentation",
+          "url": "https://www.fender.com/articles/instruments/artist-signature-specs-buddy-guy-standard-stratocaster"
         }
       ],
-      "sources": [
-        {
-          "label": "American National Biography · J. B. Hutto",
-          "url": "https://academic.oup.com/american-national-biography/reference/63042/reference-article-abstract/570406965"
-        }
-      ],
-      "note": ""
+      "note": "Career milestones, not birth dates; see artist profile for tuning qualifications."
     },
     {
       "slug": "mississippi-fred-mcdowell",
@@ -537,33 +578,202 @@
       "note": ""
     },
     {
-      "slug": "sam-mitchell",
-      "era": "Revival and transatlantic blues",
-      "start": 1971,
-      "focus": "British bottleneck, resonator articulation and instrumental arrangement",
+      "slug": "freddie-king",
+      "era": "Post-war electric blues",
+      "start": 1960,
+      "focus": "Bright attack from thumb-and-finger picking, strong shuffle feel, memorable instrumental themes and commanding lead tone.",
       "milestones": [
         {
-          "date": "1971",
-          "text": "Contemporary music press described his move from Liverpool to London and work with Long John Baldry.",
+          "date": "Early 1960s",
+          "text": "His guitar instrumentals reached a broad blues and rock audience.",
           "source": 0
         },
         {
-          "date": "1976",
-          "text": "Bear Family catalogue identifies a slide-guitar recording featuring acoustic/electric guitar and Dobro.",
+          "date": "1960s",
+          "text": "British guitarists including Clapton studied his records.",
+          "source": 2
+        }
+      ],
+      "sources": [
+        {
+          "label": "Texas State Historical Association",
+          "url": "https://www.tshaonline.org/handbook/entries/king-freddie"
+        },
+        {
+          "label": "Rock Hall induction essay",
+          "url": "https://rockhall.com/wp-content/uploads/2024/03/Freddie_King_2012.pdf"
+        },
+        {
+          "label": "Vintage Guitar — ES-345 and pick technique",
+          "url": "https://www.vintageguitar.com/33064/freddie-kings-gibson-es-345-keeps-on-playin/"
+        }
+      ],
+      "note": "Career milestones, not birth dates; see artist profile for tuning qualifications."
+    },
+    {
+      "slug": "eric-clapton",
+      "era": "Revival and transatlantic blues",
+      "start": 1963,
+      "focus": "Vocal-like lead phrasing, economical repetition, warm sustaining tone and forceful blues-rock articulation.",
+      "milestones": [
+        {
+          "date": "1963",
+          "text": "Joined the Yardbirds in the London R&B scene.",
+          "source": 0
+        },
+        {
+          "date": "1960s",
+          "text": "Bluesbreakers, Cream and later projects brought blues guitar into the rock mainstream.",
           "source": 1
         }
       ],
       "sources": [
         {
-          "label": "Sounds, 6 November 1971 · contemporary press archive",
-          "url": "https://www.worldradiohistory.com/UK/Sounds/70s/Sounds-1971-11-06.pdf#page=18"
+          "label": "Official biography",
+          "url": "https://ericclapton.com/pages/about/"
         },
         {
-          "label": "Bear Family · Bottleneck – Slide Guitar credits",
-          "url": "https://www.bear-family.com/mitchell-sam-bottleneck-slide-guitar.html"
+          "label": "Rock & Roll Hall of Fame",
+          "url": "https://rockhall.com/inductees/eric-clapton/"
+        },
+        {
+          "label": "Fender signature documentation",
+          "url": "https://www.fender.com/products/eric-clapton-stratocaster"
         }
       ],
-      "note": "Use documented recording and interview dates rather than guessing a definitive guitar or tuning."
+      "note": "Career milestones, not birth dates; see artist profile for tuning qualifications."
+    },
+    {
+      "slug": "jeff-beck",
+      "era": "Revival and transatlantic blues",
+      "start": 1965,
+      "focus": "A highly dynamic electric voice: shifting pitch, finger attack, volume changes, long sustained phrases and abrupt contrasts.",
+      "milestones": [
+        {
+          "date": "1960s",
+          "text": "Played with the Yardbirds and established an individual rock lead voice.",
+          "source": 1
+        },
+        {
+          "date": "2016",
+          "text": "Released Loud Hailer, continuing his wide-ranging electric work.",
+          "source": 0
+        }
+      ],
+      "sources": [
+        {
+          "label": "Official biography",
+          "url": "https://www.jeffbeck.com/bio/"
+        },
+        {
+          "label": "Rock & Roll Hall of Fame",
+          "url": "https://rockhall.com/inductees/jeff-beck/"
+        },
+        {
+          "label": "Fender signature Stratocaster",
+          "url": "https://www.fender.com/products/jeff-beck-signature-stratocaster"
+        }
+      ],
+      "note": "Career milestones, not birth dates; see artist profile for tuning qualifications."
+    },
+    {
+      "slug": "peter-green",
+      "era": "Revival and transatlantic blues",
+      "start": 1966,
+      "focus": "Sparse melodic phrases, sensitive note placement, singing vibrato and subtle tonal changes.",
+      "milestones": [
+        {
+          "date": "1966",
+          "text": "Entered John Mayall’s Bluesbreakers following Eric Clapton.",
+          "source": 1
+        },
+        {
+          "date": "1967",
+          "text": "Founded Fleetwood Mac, bringing his own melodic conception to the blues revival.",
+          "source": 0
+        }
+      ],
+      "sources": [
+        {
+          "label": "Premier Guitar retrospective",
+          "url": "https://www.premierguitar.com/artists/peter-green-1946-2020"
+        },
+        {
+          "label": "Vintage Guitar profile",
+          "url": "https://www.vintageguitar.com/30863/2018-readers-choice-awards/"
+        },
+        {
+          "label": "Greeny instrument history — Gibson",
+          "url": "https://www.gibson.com/en-gb/products/epiphone-kirk-hammett-greeny-1959-les-paul-standard-greeny-burst"
+        }
+      ],
+      "note": "Career milestones, not birth dates; see artist profile for tuning qualifications."
+    },
+    {
+      "slug": "rory-gallagher",
+      "era": "Revival and transatlantic blues",
+      "start": 1966,
+      "focus": "Strong rhythmic drive, percussive picking, dynamic electric leads and direct acoustic slide articulation.",
+      "milestones": [
+        {
+          "date": "1963",
+          "text": "Acquired the used Stratocaster that became his principal electric instrument.",
+          "source": 2
+        },
+        {
+          "date": "1973",
+          "text": "Acquired the National Triolian used on acoustic slide material.",
+          "source": 1
+        }
+      ],
+      "sources": [
+        {
+          "label": "Official artist story",
+          "url": "https://rorygallagher.com/story/"
+        },
+        {
+          "label": "Artist estate — 1932 Triolian resonator",
+          "url": "https://rorygallagher.com/1932-triolian-resonator/"
+        },
+        {
+          "label": "Official site — Stratocaster history",
+          "url": "https://rorygallagher.com/rory-voted-in-to-vintage-guitar-magazines-hall-of-fame/"
+        }
+      ],
+      "note": "Career milestones, not birth dates; see artist profile for tuning qualifications."
+    },
+    {
+      "slug": "albert-king",
+      "era": "Post-war electric blues",
+      "start": 1966,
+      "focus": "Large expressive pitch bends, emphatic attacks, repeated single-note ideas and spacious exchanges with the soul-blues band.",
+      "milestones": [
+        {
+          "date": "1966",
+          "text": "Signed with Stax Records in Memphis.",
+          "source": 1
+        },
+        {
+          "date": "1960s",
+          "text": "His Memphis sound became influential across electric blues and blues-rock.",
+          "source": 2
+        }
+      ],
+      "sources": [
+        {
+          "label": "Encyclopedia of Arkansas",
+          "url": "https://encyclopediaofarkansas.net/entries/albert-king-617/"
+        },
+        {
+          "label": "Memphis Music Hall of Fame",
+          "url": "https://memphismusichalloffame.com/inductee/albertking/"
+        },
+        {
+          "label": "Rock Hall induction essay — guitar and influence",
+          "url": "https://rockhall.com/wp-content/uploads/2024/03/Albert_King_2013.pdf"
+        }
+      ],
+      "note": "Career milestones, not birth dates; see artist profile for tuning qualifications."
     },
     {
       "slug": "ry-cooder",
@@ -593,6 +803,76 @@
         }
       ],
       "note": ""
+    },
+    {
+      "slug": "gary-moore",
+      "era": "Contemporary roots and slide",
+      "start": 1968,
+      "focus": "Long sustained single notes, clear pitch targets, expressive bends, dynamic crescendos and contrasting bursts of speed.",
+      "milestones": [
+        {
+          "date": "1960s",
+          "text": "Began his career in Irish and British rock settings.",
+          "source": 0
+        },
+        {
+          "date": "1995",
+          "text": "Released Blues for Greeny in tribute to his mentor.",
+          "source": 0
+        }
+      ],
+      "sources": [
+        {
+          "label": "Official biography",
+          "url": "https://www.gary-moore.com/about/biography.html"
+        },
+        {
+          "label": "Dictionary of Irish Biography",
+          "url": "https://www.dib.ie/biography/moore-gary-a9879"
+        },
+        {
+          "label": "Gibson — Greeny history",
+          "url": "https://www.gibson.com/en-gb/products/epiphone-kirk-hammett-greeny-1959-les-paul-standard-greeny-burst"
+        }
+      ],
+      "note": "Career milestones, not birth dates; see artist profile for tuning qualifications."
+    },
+    {
+      "slug": "taj-mahal",
+      "era": "Revival and transatlantic blues",
+      "start": 1968,
+      "focus": "Thumb-led acoustic rhythm, relaxed vocal delivery, resonator colour, ensemble groove and an unusually broad roots vocabulary.",
+      "milestones": [
+        {
+          "date": "Late 1960s",
+          "text": "Began releasing recordings rooted in American rural blues.",
+          "source": 1
+        },
+        {
+          "date": "2025",
+          "text": "Interview documented a diverse touring collection including two tricones.",
+          "source": 2
+        }
+      ],
+      "sources": [
+        {
+          "label": "NAMM oral history interview",
+          "url": "https://www.namm.org/library/oral-history/taj-mahal"
+        },
+        {
+          "label": "Concord — artist biography",
+          "url": "https://concord.com/artist/taj-mahal/"
+        },
+        {
+          "label": "Acoustic Guitar — touring guitars and tricones",
+          "url": "https://acousticguitar.com/taj-mahal-and-keb-mo-reunite-to-channel-tradition-tone-and-spirit-into-a-sound-all-their-own/"
+        },
+        {
+          "label": "Guitar Player interview — 12-string and slide",
+          "url": "https://www.guitarplayer.com/players/taj-mahal-part-2"
+        }
+      ],
+      "note": "Career milestones, not birth dates; see artist profile for tuning qualifications."
     },
     {
       "slug": "bonnie-raitt",
@@ -649,6 +929,93 @@
       "note": ""
     },
     {
+      "slug": "hound-dog-taylor",
+      "era": "Post-war electric blues",
+      "start": 1971,
+      "focus": "Driving two-guitar band texture and raw electric slide",
+      "milestones": [
+        {
+          "date": "Chicago club years",
+          "text": "Developed a vigorous dance-oriented sound with two guitars and drums.",
+          "source": 0
+        },
+        {
+          "date": "1970s",
+          "text": "HouseRockers recordings documented his highly distinctive bottleneck attack.",
+          "source": 0
+        }
+      ],
+      "sources": [
+        {
+          "label": "Alligator Records · Hound Dog Taylor",
+          "url": "https://www.alligator.com/artists/Hound-Dog-Taylor/"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "slug": "sam-mitchell",
+      "era": "Revival and transatlantic blues",
+      "start": 1971,
+      "focus": "British bottleneck, resonator articulation and instrumental arrangement",
+      "milestones": [
+        {
+          "date": "1971",
+          "text": "Contemporary music press described his move from Liverpool to London and work with Long John Baldry.",
+          "source": 0
+        },
+        {
+          "date": "1976",
+          "text": "Bear Family catalogue identifies a slide-guitar recording featuring acoustic/electric guitar and Dobro.",
+          "source": 1
+        }
+      ],
+      "sources": [
+        {
+          "label": "Sounds, 6 November 1971 · contemporary press archive",
+          "url": "https://www.worldradiohistory.com/UK/Sounds/70s/Sounds-1971-11-06.pdf#page=18"
+        },
+        {
+          "label": "Bear Family · Bottleneck – Slide Guitar credits",
+          "url": "https://www.bear-family.com/mitchell-sam-bottleneck-slide-guitar.html"
+        }
+      ],
+      "note": "Use documented recording and interview dates rather than guessing a definitive guitar or tuning."
+    },
+    {
+      "slug": "stevie-ray-vaughan",
+      "era": "Contemporary roots and slide",
+      "start": 1983,
+      "focus": "Wide but controlled bends, strongly articulated shuffle rhythms, stinging double-stops, dynamic chord attack and energetic band interplay.",
+      "milestones": [
+        {
+          "date": "1983",
+          "text": "Texas Flood and his work with David Bowie brought widespread recognition.",
+          "source": 0
+        },
+        {
+          "date": "1990",
+          "text": "His career ended with his death at age 35.",
+          "source": 0
+        }
+      ],
+      "sources": [
+        {
+          "label": "Official biography",
+          "url": "https://www.srvofficial.com/biography"
+        },
+        {
+          "label": "Texas State Historical Association",
+          "url": "https://www.tshaonline.org/handbook/entries/vaughan-stevie-ray"
+        },
+        {
+          "label": "Fender Number One model documentation",
+          "url": "https://uk.fender.com/products/stevie-ray-vaughan-stratocaster"
+        }
+      ],
+      "note": "Career milestones, not birth dates; see artist profile for tuning qualifications."
+    },
+    {
       "slug": "sonny-landreth",
       "era": "Contemporary roots and slide",
       "start": 1995,
@@ -678,6 +1045,39 @@
       "note": ""
     },
     {
+      "slug": "kenny-wayne-shepherd",
+      "era": "Contemporary roots and slide",
+      "start": 1995,
+      "focus": "Forceful single-coil guitar sound, strong shuffle and straight-rock rhythm, dynamic lead articulation and song-oriented playing.",
+      "milestones": [
+        {
+          "date": "1990s",
+          "text": "Established a recording career as a young blues-rock guitarist.",
+          "source": 0
+        },
+        {
+          "date": "2014",
+          "text": "Recorded Goin’ Home in Shreveport, revisiting the blues tradition.",
+          "source": 1
+        }
+      ],
+      "sources": [
+        {
+          "label": "Concord media kit — biography",
+          "url": "https://mediakits.concord.com/p/goin-home/bio.html"
+        },
+        {
+          "label": "Grammy interview — Goin’ Home",
+          "url": "https://www.grammy.com/news/kenny-wayne-shepherd-finds-his-way-home/"
+        },
+        {
+          "label": "Fender signature Stratocaster",
+          "url": "https://uk.fender.com/products/kenny-wayne-shepherd-stratocaster"
+        }
+      ],
+      "note": "Career milestones, not birth dates; see artist profile for tuning qualifications."
+    },
+    {
       "slug": "derek-trucks",
       "era": "Contemporary roots and slide",
       "start": 1999,
@@ -705,6 +1105,72 @@
         }
       ],
       "note": ""
+    },
+    {
+      "slug": "joe-bonamassa",
+      "era": "Contemporary roots and slide",
+      "start": 2000,
+      "focus": "Broad sustaining electric tone, articulate repeated ideas, dynamic runs and contrasts between polished acoustic and amplified performances.",
+      "milestones": [
+        {
+          "date": "2000",
+          "text": "Released A New Day Yesterday, his debut studio album.",
+          "source": 0
+        },
+        {
+          "date": "Later career",
+          "text": "Explored vintage guitars and British and American blues traditions through recordings and performances.",
+          "source": 1
+        }
+      ],
+      "sources": [
+        {
+          "label": "Official artist biography and influences",
+          "url": "https://jbonamassa.com/bonamassas-journey-to-becoming-a-leading-blues-player/"
+        },
+        {
+          "label": "Artist interview — Gibson guitar greats",
+          "url": "https://jbonamassa.com/features/2016/gibson-guitar-greats/"
+        },
+        {
+          "label": "Gibson artist series — guitar collection",
+          "url": "https://www.gibson.com/blogs/gibson-tv/murphy-lab-artist-series-joe-bonamassa"
+        }
+      ],
+      "note": "Career milestones, not birth dates; see artist profile for tuning qualifications."
+    },
+    {
+      "slug": "john-mayer",
+      "era": "Contemporary roots and slide",
+      "start": 2005,
+      "focus": "Smooth dynamics, restrained single-note phrasing, clean chord voicings and rhythm-lead integration.",
+      "milestones": [
+        {
+          "date": "2000s",
+          "text": "Became known as both a songwriter and blues-influenced guitarist.",
+          "source": 0
+        },
+        {
+          "date": "2018",
+          "text": "PRS introduced his signature Silver Sky guitar.",
+          "source": 1
+        }
+      ],
+      "sources": [
+        {
+          "label": "Berklee alumni biography",
+          "url": "https://college.berklee.edu/alumni/people/john-mayer"
+        },
+        {
+          "label": "PRS Silver Sky announcement",
+          "url": "https://uk.prsguitars.com/news/story/prs_guitars_announces_new_john_mayer_signature_model_the_silver_sky"
+        },
+        {
+          "label": "Artist interview on blues identity",
+          "url": "https://www.guitarworld.com/news/john-mayer-i-dont-really-consider-myself-a-blues-guitar-player"
+        }
+      ],
+      "note": "Career milestones, not birth dates; see artist profile for tuning qualifications."
     }
   ],
   "connections": [
@@ -797,6 +1263,156 @@
         "label": "Apple Music · Hard Again credits (metadata only)",
         "url": "https://music.apple.com/us/album/hard-again/198155305"
       }
+    },
+    {
+      "to": "eric-clapton",
+      "type": "Documented influence",
+      "detail": "Freddie King’s records were an important reference for Clapton’s early British blues guitar.",
+      "source": {
+        "label": "Vintage Guitar — ES-345 and pick technique",
+        "url": "https://www.vintageguitar.com/33064/freddie-kings-gibson-es-345-keeps-on-playin/"
+      },
+      "from": "freddie-king"
+    },
+    {
+      "to": "stevie-ray-vaughan",
+      "type": "Documented influence",
+      "detail": "Vaughan’s official biography identifies Albert King among his major blues influences.",
+      "source": {
+        "label": "Official biography",
+        "url": "https://www.srvofficial.com/biography"
+      },
+      "from": "albert-king"
+    },
+    {
+      "to": "stevie-ray-vaughan",
+      "type": "Documented influence",
+      "detail": "Vaughan’s official biography names Guy as an influence.",
+      "source": {
+        "label": "Official biography",
+        "url": "https://www.srvofficial.com/biography"
+      },
+      "from": "buddy-guy"
+    },
+    {
+      "to": "eric-clapton",
+      "type": "Documented influence",
+      "detail": "Guy’s official biography identifies Clapton among the guitarists he influenced.",
+      "source": {
+        "label": "Buddy Guy’s Legends — biography",
+        "url": "https://buddyguy.com/buddy-guy/"
+      },
+      "from": "buddy-guy"
+    },
+    {
+      "to": "bb-king",
+      "type": "Family / early listening",
+      "detail": "The NEA biography describes Bukka White as King’s older cousin and his records as part of King’s early listening.",
+      "source": {
+        "label": "National Endowment for the Arts — biography",
+        "url": "https://www.arts.gov/honors/heritage/riley-bb-king"
+      },
+      "from": "bukka-white"
+    },
+    {
+      "to": "peter-green",
+      "type": "Career succession",
+      "detail": "Green succeeded Clapton in John Mayall’s Bluesbreakers; the connection is career succession, not a claim of formal tuition.",
+      "source": {
+        "label": "Vintage Guitar profile",
+        "url": "https://www.vintageguitar.com/30863/2018-readers-choice-awards/"
+      },
+      "from": "eric-clapton"
+    },
+    {
+      "to": "gary-moore",
+      "type": "Mentorship / instrument history",
+      "detail": "Green encouraged Moore’s career and his Les Paul later passed to Moore. Moore recorded a tribute in 1995.",
+      "source": {
+        "label": "Official biography",
+        "url": "https://www.gary-moore.com/about/biography.html"
+      },
+      "from": "peter-green"
+    },
+    {
+      "to": "joe-bonamassa",
+      "type": "Documented influence",
+      "detail": "Bonamassa described Cream-era Clapton as part of his early British blues influences.",
+      "source": {
+        "label": "Artist interview — Gibson guitar greats",
+        "url": "https://jbonamassa.com/features/2016/gibson-guitar-greats/"
+      },
+      "from": "eric-clapton"
+    },
+    {
+      "to": "joe-bonamassa",
+      "type": "Documented influence",
+      "detail": "Bonamassa cites Jeff Beck among the British blues and rock players he studied.",
+      "source": {
+        "label": "Artist interview — Gibson guitar greats",
+        "url": "https://jbonamassa.com/features/2016/gibson-guitar-greats/"
+      },
+      "from": "jeff-beck"
+    },
+    {
+      "to": "john-mayer",
+      "type": "Documented influence",
+      "detail": "Berklee reports a Vaughan cassette sparked Mayer’s early love for blues.",
+      "source": {
+        "label": "Berklee alumni biography",
+        "url": "https://college.berklee.edu/alumni/people/john-mayer"
+      },
+      "from": "stevie-ray-vaughan"
+    },
+    {
+      "to": "john-mayer",
+      "type": "Documented collaboration",
+      "detail": "Berklee notes Mayer’s collaboration with Buddy Guy.",
+      "source": {
+        "label": "Berklee alumni biography",
+        "url": "https://college.berklee.edu/alumni/people/john-mayer"
+      },
+      "from": "buddy-guy"
+    },
+    {
+      "to": "kenny-wayne-shepherd",
+      "type": "Documented touring association",
+      "detail": "Fender’s artist documentation describes Shepherd’s tours with Guy.",
+      "source": {
+        "label": "Fender signature Stratocaster",
+        "url": "https://uk.fender.com/products/kenny-wayne-shepherd-stratocaster"
+      },
+      "from": "buddy-guy"
+    },
+    {
+      "to": "kenny-wayne-shepherd",
+      "type": "Repertoire transmission",
+      "detail": "Shepherd’s Goin’ Home project revisited classic blues by Waters and other artists.",
+      "source": {
+        "label": "Grammy interview — Goin’ Home",
+        "url": "https://www.grammy.com/news/kenny-wayne-shepherd-finds-his-way-home/"
+      },
+      "from": "muddy-waters"
+    },
+    {
+      "to": "kenny-wayne-shepherd",
+      "type": "Repertoire transmission",
+      "detail": "Shepherd’s Goin’ Home project also revisited songs by B.B. King.",
+      "source": {
+        "label": "Grammy interview — Goin’ Home",
+        "url": "https://www.grammy.com/news/kenny-wayne-shepherd-finds-his-way-home/"
+      },
+      "from": "bb-king"
+    },
+    {
+      "to": "buddy-guy",
+      "type": "Documented early listening",
+      "detail": "The Mississippi Blues Trail records that Hooker’s Boogie Chillen was a favourite in Guy’s household.",
+      "source": {
+        "label": "Mississippi Blues Trail",
+        "url": "https://msbluestrail.org/blues-trail-markers/buddy-guy"
+      },
+      "from": "john-lee-hooker"
     }
   ]
 }

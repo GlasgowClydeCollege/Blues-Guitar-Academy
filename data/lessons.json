@@ -82,5 +82,873 @@
       "Open a recovered thumb-led lesson and work through it slowly."
     ],
     "target": "interactive-lesson.html?lesson=lightnin-hopkins-1"
+  },
+  {
+    "id": "eric-clapton-technique-1",
+    "title": "Eric Clapton · Technique lesson 1: Vocal phrasing and sustain and restraint",
+    "level": "Intermediate",
+    "tuning": "Standard · A",
+    "detail": "Compare the artist’s broad technique with two preserved Academy studies: vocal phrasing and sustain and restraint. This is a written technique lesson, not a song transcription.",
+    "steps": [
+      "Listening: use the artist profile to find an official source of “Steppin’ Out”. Listen for the lead’s attack and pauses. Do not try to reproduce its exact melody.",
+      "Setup: prepare the Academy study tuning (Standard · A). Use a comfortable light touch; if applying slide, mute towards the nut with your index finger.",
+      "Exercise A — Vocal phrasing: Play a single fretted note, release it, leave a clear space; repeat with a different attack.",
+      "Open the related archived interactive practice study (Bonnie Raitt · Vocal-style bend phrase). Begin slowly, use its timeline to check placement, then stop and reflect on your articulation.",
+      "Exercise B — Sustain and restraint: Hold an isolated pitch without adding unnecessary notes. For slide, move into pitch and settle before vibrato. The second related study uses Open G; retune only if necessary and comfortable, or practise the isolated technique without retuning.",
+      "Record a short practice attempt or make a written reflection. Check clarity, pitch, timing and silence between sounds. Choose one improvement for the next attempt."
+    ],
+    "target": "interactive-lesson.html?lesson=bonnie-raitt-riff-1",
+    "relatedTargets": [
+      {
+        "title": "Bonnie Raitt · Vocal-style bend phrase",
+        "href": "interactive-lesson.html?lesson=bonnie-raitt-riff-1"
+      },
+      {
+        "title": "Robert Nighthawk · Singing slide line",
+        "href": "interactive-lesson.html?lesson=robert-nighthawk-riff-1"
+      }
+    ],
+    "artist": "eric-clapton",
+    "objectives": [
+      "Demonstrate vocal phrasing with controlled sound.",
+      "Apply sustain and restraint in an independent practice attempt."
+    ]
+  },
+  {
+    "id": "eric-clapton-technique-2",
+    "title": "Eric Clapton · Technique lesson 2: Rhythmic placement and clean ending",
+    "level": "Advanced",
+    "tuning": "Open G",
+    "detail": "Compare the artist’s broad technique with two preserved Academy studies: rhythmic placement and clean ending. This is a written technique lesson, not a song transcription.",
+    "steps": [
+      "Listening: use the artist profile to find an official source of “Crossroads (Cream)”. Listen for the relationship between repeated rhythmic ideas and the band. Do not try to reproduce its exact melody.",
+      "Setup: prepare the Academy study tuning (Open G). Use a comfortable light touch; if applying slide, mute towards the nut with your index finger.",
+      "Exercise A — Rhythmic placement: Tap the pulse first; practise muting the guitar before and after an accent.",
+      "Open the related archived interactive practice study (Muddy Waters · Shuffle pulse and slide punctuation · excerpt 1). Begin slowly, use its timeline to check placement, then stop and reflect on your articulation.",
+      "Exercise B — Clean ending: Listen for the last note and silence; stop the string deliberately before the next attempt. The second related study uses Standard · E; retune only if necessary and comfortable, or practise the isolated technique without retuning.",
+      "Record a short practice attempt or make a written reflection. Check clarity, pitch, timing and silence between sounds. Choose one improvement for the next attempt."
+    ],
+    "target": "interactive-lesson.html?lesson=muddy-waters-2-excerpt-1",
+    "relatedTargets": [
+      {
+        "title": "Muddy Waters · Shuffle pulse and slide punctuation · excerpt 1",
+        "href": "interactive-lesson.html?lesson=muddy-waters-2-excerpt-1"
+      },
+      {
+        "title": "Johnny Winter · Blues-rock turnaround",
+        "href": "interactive-lesson.html?lesson=johnny-winter-riff-4"
+      }
+    ],
+    "artist": "eric-clapton",
+    "objectives": [
+      "Demonstrate rhythmic placement with controlled sound.",
+      "Apply clean ending in an independent practice attempt."
+    ]
+  },
+  {
+    "id": "jeff-beck-technique-1",
+    "title": "Jeff Beck · Technique lesson 1: Pitch landing and attack contrast",
+    "level": "Intermediate",
+    "tuning": "Open G",
+    "detail": "Compare the artist’s broad technique with two preserved Academy studies: pitch landing and attack contrast. This is a written technique lesson, not a song transcription.",
+    "steps": [
+      "Listening: use the artist profile to find an official source of “Beck’s Bolero”. Listen for how sustained ideas emerge from the ensemble. Do not try to reproduce its exact melody.",
+      "Setup: prepare the Academy study tuning (Open G). Use a comfortable light touch; if applying slide, mute towards the nut with your index finger.",
+      "Exercise A — Pitch landing: Use a tuner to arrive at an isolated target note; listen for overshoot before adding vibrato.",
+      "Open the related archived interactive practice study (Earl Hooker · Clean position shift). Begin slowly, use its timeline to check placement, then stop and reflect on your articulation.",
+      "Exercise B — Attack contrast: Play one note with thumb and then finger; match the peak volume without forcing it. The second related study uses Open G; retune only if necessary and comfortable, or practise the isolated technique without retuning.",
+      "Record a short practice attempt or make a written reflection. Check clarity, pitch, timing and silence between sounds. Choose one improvement for the next attempt."
+    ],
+    "target": "interactive-lesson.html?lesson=earl-hooker-riff-1",
+    "relatedTargets": [
+      {
+        "title": "Earl Hooker · Clean position shift",
+        "href": "interactive-lesson.html?lesson=earl-hooker-riff-1"
+      },
+      {
+        "title": "Robert Nighthawk · Space-and-answer phrase",
+        "href": "interactive-lesson.html?lesson=robert-nighthawk-riff-2"
+      }
+    ],
+    "artist": "jeff-beck",
+    "objectives": [
+      "Demonstrate pitch landing with controlled sound.",
+      "Apply attack contrast in an independent practice attempt."
+    ]
+  },
+  {
+    "id": "jeff-beck-technique-2",
+    "title": "Jeff Beck · Technique lesson 2: Wide versus narrow motion and phrase decay",
+    "level": "Advanced",
+    "tuning": "Open G",
+    "detail": "Compare the artist’s broad technique with two preserved Academy studies: wide versus narrow motion and phrase decay. This is a written technique lesson, not a song transcription.",
+    "steps": [
+      "Listening: use the artist profile to find an official source of “People Get Ready”. Listen for vocal-like phrasing and delicate releases. Do not try to reproduce its exact melody.",
+      "Setup: prepare the Academy study tuning (Open G). Use a comfortable light touch; if applying slide, mute towards the nut with your index finger.",
+      "Exercise A — Wide versus narrow motion: Practise vibrato on one sustained pitch, keeping its centre stable.",
+      "Open the related archived interactive practice study (Earl Hooker · Vibrato control). Begin slowly, use its timeline to check placement, then stop and reflect on your articulation.",
+      "Exercise B — Phrase decay: Allow a single note to decay naturally, then damp with intention. The second related study uses Open G; retune only if necessary and comfortable, or practise the isolated technique without retuning.",
+      "Record a short practice attempt or make a written reflection. Check clarity, pitch, timing and silence between sounds. Choose one improvement for the next attempt."
+    ],
+    "target": "interactive-lesson.html?lesson=earl-hooker-riff-3",
+    "relatedTargets": [
+      {
+        "title": "Earl Hooker · Vibrato control",
+        "href": "interactive-lesson.html?lesson=earl-hooker-riff-3"
+      },
+      {
+        "title": "Bonnie Raitt · Slide sustain and release",
+        "href": "interactive-lesson.html?lesson=bonnie-raitt-riff-2"
+      }
+    ],
+    "artist": "jeff-beck",
+    "objectives": [
+      "Demonstrate wide versus narrow motion with controlled sound.",
+      "Apply phrase decay in an independent practice attempt."
+    ]
+  },
+  {
+    "id": "stevie-ray-vaughan-technique-1",
+    "title": "Stevie Ray Vaughan · Technique lesson 1: Shuffle muting and singing pitch",
+    "level": "Intermediate",
+    "tuning": "Standard · E",
+    "detail": "Compare the artist’s broad technique with two preserved Academy studies: shuffle muting and singing pitch. This is a written technique lesson, not a song transcription.",
+    "steps": [
+      "Listening: use the artist profile to find an official source of “Pride and Joy”. Listen for the difference between ringing notes and muted shuffle accents. Do not try to reproduce its exact melody.",
+      "Setup: prepare the Academy study tuning (Standard · E). Use a comfortable light touch; if applying slide, mute towards the nut with your index finger.",
+      "Exercise A — Shuffle muting: Count the shuffle silently; practise a muted stroke alone until the hand is relaxed.",
+      "Open the related archived interactive practice study (Johnny Winter · Shuffle run). Begin slowly, use its timeline to check placement, then stop and reflect on your articulation.",
+      "Exercise B — Singing pitch: Compare a gently bent note with an unbent target fret; never force the string. The second related study uses Standard · A; retune only if necessary and comfortable, or practise the isolated technique without retuning.",
+      "Record a short practice attempt or make a written reflection. Check clarity, pitch, timing and silence between sounds. Choose one improvement for the next attempt."
+    ],
+    "target": "interactive-lesson.html?lesson=johnny-winter-riff-2",
+    "relatedTargets": [
+      {
+        "title": "Johnny Winter · Shuffle run",
+        "href": "interactive-lesson.html?lesson=johnny-winter-riff-2"
+      },
+      {
+        "title": "Bonnie Raitt · Vocal-style bend phrase",
+        "href": "interactive-lesson.html?lesson=bonnie-raitt-riff-1"
+      }
+    ],
+    "artist": "stevie-ray-vaughan",
+    "objectives": [
+      "Demonstrate shuffle muting with controlled sound.",
+      "Apply singing pitch in an independent practice attempt."
+    ]
+  },
+  {
+    "id": "stevie-ray-vaughan-technique-2",
+    "title": "Stevie Ray Vaughan · Technique lesson 2: Double-stop clarity and groove and release",
+    "level": "Advanced",
+    "tuning": "Standard · A",
+    "detail": "Compare the artist’s broad technique with two preserved Academy studies: double-stop clarity and groove and release. This is a written technique lesson, not a song transcription.",
+    "steps": [
+      "Listening: use the artist profile to find an official source of “Lenny”. Listen for light touch and chord colour. Do not try to reproduce its exact melody.",
+      "Setup: prepare the Academy study tuning (Standard · A). Use a comfortable light touch; if applying slide, mute towards the nut with your index finger.",
+      "Exercise A — Double-stop clarity: Sound two strings as an isolated dyad and mute neighbouring strings.",
+      "Open the related archived interactive practice study (Bonnie Raitt · Blues double-stop). Begin slowly, use its timeline to check placement, then stop and reflect on your articulation.",
+      "Exercise B — Groove and release: Use slow playback to distinguish accented and resting moments; damp at the end. The second related study uses Open G; retune only if necessary and comfortable, or practise the isolated technique without retuning.",
+      "Record a short practice attempt or make a written reflection. Check clarity, pitch, timing and silence between sounds. Choose one improvement for the next attempt."
+    ],
+    "target": "interactive-lesson.html?lesson=bonnie-raitt-riff-3",
+    "relatedTargets": [
+      {
+        "title": "Bonnie Raitt · Blues double-stop",
+        "href": "interactive-lesson.html?lesson=bonnie-raitt-riff-3"
+      },
+      {
+        "title": "Lightnin’ Hopkins · Syncopated fills and turnaround · excerpt 1",
+        "href": "interactive-lesson.html?lesson=lightnin-hopkins-2-excerpt-1"
+      }
+    ],
+    "artist": "stevie-ray-vaughan",
+    "objectives": [
+      "Demonstrate double-stop clarity with controlled sound.",
+      "Apply groove and release in an independent practice attempt."
+    ]
+  },
+  {
+    "id": "peter-green-technique-1",
+    "title": "Peter Green · Technique lesson 1: Soft attack and vibrato centre",
+    "level": "Intermediate",
+    "tuning": "Open G",
+    "detail": "Compare the artist’s broad technique with two preserved Academy studies: soft attack and vibrato centre. This is a written technique lesson, not a song transcription.",
+    "steps": [
+      "Listening: use the artist profile to find an official source of “The Super-Natural”. Listen for how sustain and tone give phrases shape. Do not try to reproduce its exact melody.",
+      "Setup: prepare the Academy study tuning (Open G). Use a comfortable light touch; if applying slide, mute towards the nut with your index finger.",
+      "Exercise A — Soft attack: Pick one pitch softly and then firmly; maintain accurate intonation at both volumes.",
+      "Open the related archived interactive practice study (Robert Nighthawk · Space-and-answer phrase). Begin slowly, use its timeline to check placement, then stop and reflect on your articulation.",
+      "Exercise B — Vibrato centre: Begin with a straight note and add a slight, even oscillation around the pitch. The second related study uses Open G; retune only if necessary and comfortable, or practise the isolated technique without retuning.",
+      "Record a short practice attempt or make a written reflection. Check clarity, pitch, timing and silence between sounds. Choose one improvement for the next attempt."
+    ],
+    "target": "interactive-lesson.html?lesson=robert-nighthawk-riff-2",
+    "relatedTargets": [
+      {
+        "title": "Robert Nighthawk · Space-and-answer phrase",
+        "href": "interactive-lesson.html?lesson=robert-nighthawk-riff-2"
+      },
+      {
+        "title": "Earl Hooker · Vibrato control",
+        "href": "interactive-lesson.html?lesson=earl-hooker-riff-3"
+      }
+    ],
+    "artist": "peter-green",
+    "objectives": [
+      "Demonstrate soft attack with controlled sound.",
+      "Apply vibrato centre in an independent practice attempt."
+    ]
+  },
+  {
+    "id": "peter-green-technique-2",
+    "title": "Peter Green · Technique lesson 2: Slow phrase ending and minor colour",
+    "level": "Advanced",
+    "tuning": "Open G",
+    "detail": "Compare the artist’s broad technique with two preserved Academy studies: slow phrase ending and minor colour. This is a written technique lesson, not a song transcription.",
+    "steps": [
+      "Listening: use the artist profile to find an official source of “Albatross”. Listen for the balance of space and repeated melodic textures. Do not try to reproduce its exact melody.",
+      "Setup: prepare the Academy study tuning (Open G). Use a comfortable light touch; if applying slide, mute towards the nut with your index finger.",
+      "Exercise A — Slow phrase ending: Practise a deliberate release, letting silence become part of the exercise.",
+      "Open the related archived interactive practice study (Robert Nighthawk · Slow turnaround). Begin slowly, use its timeline to check placement, then stop and reflect on your articulation.",
+      "Exercise B — Minor colour: Compare the isolated fretted minor third with the major third and describe the difference. The second related study uses Open D modal; retune only if necessary and comfortable, or practise the isolated technique without retuning.",
+      "Record a short practice attempt or make a written reflection. Check clarity, pitch, timing and silence between sounds. Choose one improvement for the next attempt."
+    ],
+    "target": "interactive-lesson.html?lesson=robert-nighthawk-riff-4",
+    "relatedTargets": [
+      {
+        "title": "Robert Nighthawk · Slow turnaround",
+        "href": "interactive-lesson.html?lesson=robert-nighthawk-riff-4"
+      },
+      {
+        "title": "Ry Cooder · Minor-colour phrase",
+        "href": "interactive-lesson.html?lesson=ry-cooder-riff-3"
+      }
+    ],
+    "artist": "peter-green",
+    "objectives": [
+      "Demonstrate slow phrase ending with controlled sound.",
+      "Apply minor colour in an independent practice attempt."
+    ]
+  },
+  {
+    "id": "rory-gallagher-technique-1",
+    "title": "Rory Gallagher · Technique lesson 1: Metal-body response and pinky slide arrival",
+    "level": "Intermediate",
+    "tuning": "Open D",
+    "detail": "Compare the artist’s broad technique with two preserved Academy studies: metal-body response and pinky slide arrival. This is a written technique lesson, not a song transcription.",
+    "steps": [
+      "Listening: use the artist profile to find an official source of “As the Crow Flies (Irish Tour)”. Listen for resonator attack and vocal response. Do not try to reproduce its exact melody.",
+      "Setup: prepare the Academy study tuning (Open D). Use a comfortable light touch; if applying slide, mute towards the nut with your index finger.",
+      "Exercise A — Metal-body response: Play an open string, then a lightly stopped string; compare attack and resonance without pressing the slide down.",
+      "Open the related archived interactive practice study (Sam Mitchell · Acoustic bottleneck articulation · excerpt 1). Begin slowly, use its timeline to check placement, then stop and reflect on your articulation.",
+      "Exercise B — Pinky slide arrival: Glide toward an isolated target fret with index damping and stop cleanly. The second related study uses Open G; retune only if necessary and comfortable, or practise the isolated technique without retuning.",
+      "Record a short practice attempt or make a written reflection. Check clarity, pitch, timing and silence between sounds. Choose one improvement for the next attempt."
+    ],
+    "target": "interactive-lesson.html?lesson=sam-mitchell-1-excerpt-1",
+    "relatedTargets": [
+      {
+        "title": "Sam Mitchell · Acoustic bottleneck articulation · excerpt 1",
+        "href": "interactive-lesson.html?lesson=sam-mitchell-1-excerpt-1"
+      },
+      {
+        "title": "Bukka White · Ragged slide pickup",
+        "href": "interactive-lesson.html?lesson=bukka-white-riff-2"
+      }
+    ],
+    "artist": "rory-gallagher",
+    "objectives": [
+      "Demonstrate metal-body response with controlled sound.",
+      "Apply pinky slide arrival in an independent practice attempt."
+    ]
+  },
+  {
+    "id": "rory-gallagher-technique-2",
+    "title": "Rory Gallagher · Technique lesson 2: Thumb pulse and electric drive",
+    "level": "Advanced",
+    "tuning": "Open G",
+    "detail": "Compare the artist’s broad technique with two preserved Academy studies: thumb pulse and electric drive. This is a written technique lesson, not a song transcription.",
+    "steps": [
+      "Listening: use the artist profile to find an official source of “A Million Miles Away”. Listen for long, shaped melodic lines. Do not try to reproduce its exact melody.",
+      "Setup: prepare the Academy study tuning (Open G). Use a comfortable light touch; if applying slide, mute towards the nut with your index finger.",
+      "Exercise A — Thumb pulse: Alternate a muted and an unmuted bass note, keeping hand movement small.",
+      "Open the related archived interactive practice study (Bukka White · Resonator bass stomp). Begin slowly, use its timeline to check placement, then stop and reflect on your articulation.",
+      "Exercise B — Electric drive: Switch to the electric sound voice for the archived study and compare attack rather than increasing tempo. The second related study uses Standard · E; retune only if necessary and comfortable, or practise the isolated technique without retuning.",
+      "Record a short practice attempt or make a written reflection. Check clarity, pitch, timing and silence between sounds. Choose one improvement for the next attempt."
+    ],
+    "target": "interactive-lesson.html?lesson=bukka-white-riff-1",
+    "relatedTargets": [
+      {
+        "title": "Bukka White · Resonator bass stomp",
+        "href": "interactive-lesson.html?lesson=bukka-white-riff-1"
+      },
+      {
+        "title": "Johnny Winter · Shuffle run",
+        "href": "interactive-lesson.html?lesson=johnny-winter-riff-2"
+      }
+    ],
+    "artist": "rory-gallagher",
+    "objectives": [
+      "Demonstrate thumb pulse with controlled sound.",
+      "Apply electric drive in an independent practice attempt."
+    ]
+  },
+  {
+    "id": "gary-moore-technique-1",
+    "title": "Gary Moore · Technique lesson 1: Sustain control and pitch check",
+    "level": "Intermediate",
+    "tuning": "Open G",
+    "detail": "Compare the artist’s broad technique with two preserved Academy studies: sustain control and pitch check. This is a written technique lesson, not a song transcription.",
+    "steps": [
+      "Listening: use the artist profile to find an official source of “Still Got the Blues”. Listen for the swell, pitch and decay of a held note. Do not try to reproduce its exact melody.",
+      "Setup: prepare the Academy study tuning (Open G). Use a comfortable light touch; if applying slide, mute towards the nut with your index finger.",
+      "Exercise A — Sustain control: Hold a clear note at comfortable volume and listen to decay without adding pressure.",
+      "Open the related archived interactive practice study (Bonnie Raitt · Slide sustain and release). Begin slowly, use its timeline to check placement, then stop and reflect on your articulation.",
+      "Exercise B — Pitch check: Approach a target with a small slide and check it against a tuner before adding vibrato. The second related study uses Open G; retune only if necessary and comfortable, or practise the isolated technique without retuning.",
+      "Record a short practice attempt or make a written reflection. Check clarity, pitch, timing and silence between sounds. Choose one improvement for the next attempt."
+    ],
+    "target": "interactive-lesson.html?lesson=bonnie-raitt-riff-2",
+    "relatedTargets": [
+      {
+        "title": "Bonnie Raitt · Slide sustain and release",
+        "href": "interactive-lesson.html?lesson=bonnie-raitt-riff-2"
+      },
+      {
+        "title": "Robert Nighthawk · Upper-register glide",
+        "href": "interactive-lesson.html?lesson=robert-nighthawk-riff-3"
+      }
+    ],
+    "artist": "gary-moore",
+    "objectives": [
+      "Demonstrate sustain control with controlled sound.",
+      "Apply pitch check in an independent practice attempt."
+    ]
+  },
+  {
+    "id": "gary-moore-technique-2",
+    "title": "Gary Moore · Technique lesson 2: Dynamic build and relaxed quickness",
+    "level": "Advanced",
+    "tuning": "Standard · E",
+    "detail": "Compare the artist’s broad technique with two preserved Academy studies: dynamic build and relaxed quickness. This is a written technique lesson, not a song transcription.",
+    "steps": [
+      "Listening: use the artist profile to find an official source of “Oh Pretty Woman”. Listen for lead responses inside a blues-rock ensemble. Do not try to reproduce its exact melody.",
+      "Setup: prepare the Academy study tuning (Standard · E). Use a comfortable light touch; if applying slide, mute towards the nut with your index finger.",
+      "Exercise A — Dynamic build: Repeat a single note with gradually changing attack while keeping volume safe.",
+      "Open the related archived interactive practice study (Johnny Winter · Blues-rock turnaround). Begin slowly, use its timeline to check placement, then stop and reflect on your articulation.",
+      "Exercise B — Relaxed quickness: Use slow playback; focus on a short clean gesture with no tension instead of maximum speed. The second related study uses Open G; retune only if necessary and comfortable, or practise the isolated technique without retuning.",
+      "Record a short practice attempt or make a written reflection. Check clarity, pitch, timing and silence between sounds. Choose one improvement for the next attempt."
+    ],
+    "target": "interactive-lesson.html?lesson=johnny-winter-riff-4",
+    "relatedTargets": [
+      {
+        "title": "Johnny Winter · Blues-rock turnaround",
+        "href": "interactive-lesson.html?lesson=johnny-winter-riff-4"
+      },
+      {
+        "title": "Earl Hooker · Fast triplet burst",
+        "href": "interactive-lesson.html?lesson=earl-hooker-riff-2"
+      }
+    ],
+    "artist": "gary-moore",
+    "objectives": [
+      "Demonstrate dynamic build with controlled sound.",
+      "Apply relaxed quickness in an independent practice attempt."
+    ]
+  },
+  {
+    "id": "albert-king-technique-1",
+    "title": "Albert King · Technique lesson 1: Target ear and slide transfer",
+    "level": "Intermediate",
+    "tuning": "Standard · A",
+    "detail": "Compare the artist’s broad technique with two preserved Academy studies: target ear and slide transfer. This is a written technique lesson, not a song transcription.",
+    "steps": [
+      "Listening: use the artist profile to find an official source of “Born Under a Bad Sign”. Listen for the space around vocal and guitar answers. Do not try to reproduce its exact melody.",
+      "Setup: prepare the Academy study tuning (Standard · A). Use a comfortable light touch; if applying slide, mute towards the nut with your index finger.",
+      "Exercise A — Target ear: Compare an unaltered note with an adjacent higher fret before attempting a gentle bend.",
+      "Open the related archived interactive practice study (Bonnie Raitt · Vocal-style bend phrase). Begin slowly, use its timeline to check placement, then stop and reflect on your articulation.",
+      "Exercise B — Slide transfer: Move a slide lightly into a single target note instead of forcing a wide string bend. The second related study uses Open G; retune only if necessary and comfortable, or practise the isolated technique without retuning.",
+      "Record a short practice attempt or make a written reflection. Check clarity, pitch, timing and silence between sounds. Choose one improvement for the next attempt."
+    ],
+    "target": "interactive-lesson.html?lesson=bonnie-raitt-riff-1",
+    "relatedTargets": [
+      {
+        "title": "Bonnie Raitt · Vocal-style bend phrase",
+        "href": "interactive-lesson.html?lesson=bonnie-raitt-riff-1"
+      },
+      {
+        "title": "Robert Nighthawk · Upper-register glide",
+        "href": "interactive-lesson.html?lesson=robert-nighthawk-riff-3"
+      }
+    ],
+    "artist": "albert-king",
+    "objectives": [
+      "Demonstrate target ear with controlled sound.",
+      "Apply slide transfer in an independent practice attempt."
+    ]
+  },
+  {
+    "id": "albert-king-technique-2",
+    "title": "Albert King · Technique lesson 2: Room after a note and band awareness",
+    "level": "Advanced",
+    "tuning": "Open G",
+    "detail": "Compare the artist’s broad technique with two preserved Academy studies: room after a note and band awareness. This is a written technique lesson, not a song transcription.",
+    "steps": [
+      "Listening: use the artist profile to find an official source of “As the Years Go Passing By”. Listen for sustained pitch and patient phrasing. Do not try to reproduce its exact melody.",
+      "Setup: prepare the Academy study tuning (Open G). Use a comfortable light touch; if applying slide, mute towards the nut with your index finger.",
+      "Exercise A — Room after a note: Mute the string and count a silent breath before repeating.",
+      "Open the related archived interactive practice study (Robert Nighthawk · Space-and-answer phrase). Begin slowly, use its timeline to check placement, then stop and reflect on your articulation.",
+      "Exercise B — Band awareness: Tap a steady pulse while using the archived study’s accents to notice rhythmic space. The second related study uses Open G; retune only if necessary and comfortable, or practise the isolated technique without retuning.",
+      "Record a short practice attempt or make a written reflection. Check clarity, pitch, timing and silence between sounds. Choose one improvement for the next attempt."
+    ],
+    "target": "interactive-lesson.html?lesson=robert-nighthawk-riff-2",
+    "relatedTargets": [
+      {
+        "title": "Robert Nighthawk · Space-and-answer phrase",
+        "href": "interactive-lesson.html?lesson=robert-nighthawk-riff-2"
+      },
+      {
+        "title": "Muddy Waters · Shuffle pulse and slide punctuation · excerpt 2",
+        "href": "interactive-lesson.html?lesson=muddy-waters-2-excerpt-2"
+      }
+    ],
+    "artist": "albert-king",
+    "objectives": [
+      "Demonstrate room after a note with controlled sound.",
+      "Apply band awareness in an independent practice attempt."
+    ]
+  },
+  {
+    "id": "freddie-king-technique-1",
+    "title": "Freddie King · Technique lesson 1: Thumb and finger contrast and shuffle accents",
+    "level": "Intermediate",
+    "tuning": "Standard · E",
+    "detail": "Compare the artist’s broad technique with two preserved Academy studies: thumb and finger contrast and shuffle accents. This is a written technique lesson, not a song transcription.",
+    "steps": [
+      "Listening: use the artist profile to find an official source of “Hide Away”. Listen for the precision of instrumental articulation. Do not try to reproduce its exact melody.",
+      "Setup: prepare the Academy study tuning (Standard · E). Use a comfortable light touch; if applying slide, mute towards the nut with your index finger.",
+      "Exercise A — Thumb and finger contrast: On a single string compare one thumb stroke with one finger stroke; keep the attacks balanced.",
+      "Open the related archived interactive practice study (Charley Patton · Delta bass-and-chord pulse). Begin slowly, use its timeline to check placement, then stop and reflect on your articulation.",
+      "Exercise B — Shuffle accents: Use muted strings alone to feel the swing before trying the related study. The second related study uses Standard · E; retune only if necessary and comfortable, or practise the isolated technique without retuning.",
+      "Record a short practice attempt or make a written reflection. Check clarity, pitch, timing and silence between sounds. Choose one improvement for the next attempt."
+    ],
+    "target": "interactive-lesson.html?lesson=charley-patton-riff-1",
+    "relatedTargets": [
+      {
+        "title": "Charley Patton · Delta bass-and-chord pulse",
+        "href": "interactive-lesson.html?lesson=charley-patton-riff-1"
+      },
+      {
+        "title": "Johnny Winter · Shuffle run",
+        "href": "interactive-lesson.html?lesson=johnny-winter-riff-2"
+      }
+    ],
+    "artist": "freddie-king",
+    "objectives": [
+      "Demonstrate thumb and finger contrast with controlled sound.",
+      "Apply shuffle accents in an independent practice attempt."
+    ]
+  },
+  {
+    "id": "freddie-king-technique-2",
+    "title": "Freddie King · Technique lesson 2: Turnaround awareness and lead response",
+    "level": "Advanced",
+    "tuning": "Standard · E",
+    "detail": "Compare the artist’s broad technique with two preserved Academy studies: turnaround awareness and lead response. This is a written technique lesson, not a song transcription.",
+    "steps": [
+      "Listening: use the artist profile to find an official source of “Have You Ever Loved a Woman”. Listen for guitar response to the vocal. Do not try to reproduce its exact melody.",
+      "Setup: prepare the Academy study tuning (Standard · E). Use a comfortable light touch; if applying slide, mute towards the nut with your index finger.",
+      "Exercise A — Turnaround awareness: Identify the last phrase’s end in the archived tab, then practise stopping a single note in time.",
+      "Open the related archived interactive practice study (Robert Johnson · Turnaround with bass walk). Begin slowly, use its timeline to check placement, then stop and reflect on your articulation.",
+      "Exercise B — Lead response: Play a short isolated tone, pause and listen for the empty space a vocalist could occupy. The second related study uses Open G; retune only if necessary and comfortable, or practise the isolated technique without retuning.",
+      "Record a short practice attempt or make a written reflection. Check clarity, pitch, timing and silence between sounds. Choose one improvement for the next attempt."
+    ],
+    "target": "interactive-lesson.html?lesson=robert-johnson-riff-4",
+    "relatedTargets": [
+      {
+        "title": "Robert Johnson · Turnaround with bass walk",
+        "href": "interactive-lesson.html?lesson=robert-johnson-riff-4"
+      },
+      {
+        "title": "Muddy Waters · Call-and-response slide phrases · excerpt 1",
+        "href": "interactive-lesson.html?lesson=muddy-waters-1-excerpt-1"
+      }
+    ],
+    "artist": "freddie-king",
+    "objectives": [
+      "Demonstrate turnaround awareness with controlled sound.",
+      "Apply lead response in an independent practice attempt."
+    ]
+  },
+  {
+    "id": "buddy-guy-technique-1",
+    "title": "Buddy Guy · Technique lesson 1: Dynamic range and intentional space",
+    "level": "Intermediate",
+    "tuning": "Open G",
+    "detail": "Compare the artist’s broad technique with two preserved Academy studies: dynamic range and intentional space. This is a written technique lesson, not a song transcription.",
+    "steps": [
+      "Listening: use the artist profile to find an official source of “Stone Crazy”. Listen for the movement from restraint to intensity. Do not try to reproduce its exact melody.",
+      "Setup: prepare the Academy study tuning (Open G). Use a comfortable light touch; if applying slide, mute towards the nut with your index finger.",
+      "Exercise A — Dynamic range: Play a single pitch softly and moderately loudly at safe volume; record the two attacks.",
+      "Open the related archived interactive practice study (John Lee Hooker · Riff variations and dynamics · excerpt 1). Begin slowly, use its timeline to check placement, then stop and reflect on your articulation.",
+      "Exercise B — Intentional space: Mute fully before leaving a deliberate rest. The second related study uses Open G; retune only if necessary and comfortable, or practise the isolated technique without retuning.",
+      "Record a short practice attempt or make a written reflection. Check clarity, pitch, timing and silence between sounds. Choose one improvement for the next attempt."
+    ],
+    "target": "interactive-lesson.html?lesson=john-lee-hooker-2-excerpt-1",
+    "relatedTargets": [
+      {
+        "title": "John Lee Hooker · Riff variations and dynamics · excerpt 1",
+        "href": "interactive-lesson.html?lesson=john-lee-hooker-2-excerpt-1"
+      },
+      {
+        "title": "Robert Nighthawk · Space-and-answer phrase",
+        "href": "interactive-lesson.html?lesson=robert-nighthawk-riff-2"
+      }
+    ],
+    "artist": "buddy-guy",
+    "objectives": [
+      "Demonstrate dynamic range with controlled sound.",
+      "Apply intentional space in an independent practice attempt."
+    ]
+  },
+  {
+    "id": "buddy-guy-technique-2",
+    "title": "Buddy Guy · Technique lesson 2: Strong articulation and vocal response",
+    "level": "Advanced",
+    "tuning": "Open G",
+    "detail": "Compare the artist’s broad technique with two preserved Academy studies: strong articulation and vocal response. This is a written technique lesson, not a song transcription.",
+    "steps": [
+      "Listening: use the artist profile to find an official source of “Feels Like Rain”. Listen for the space around the sound. Do not try to reproduce its exact melody.",
+      "Setup: prepare the Academy study tuning (Open G). Use a comfortable light touch; if applying slide, mute towards the nut with your index finger.",
+      "Exercise A — Strong articulation: Use the archived study slowly and keep the fretting/picking hands relaxed between accents.",
+      "Open the related archived interactive practice study (J.B. Hutto · Aggressive slide shout). Begin slowly, use its timeline to check placement, then stop and reflect on your articulation.",
+      "Exercise B — Vocal response: Sing or hum a single target pitch, then match it on the guitar by ear. The second related study uses Open G; retune only if necessary and comfortable, or practise the isolated technique without retuning.",
+      "Record a short practice attempt or make a written reflection. Check clarity, pitch, timing and silence between sounds. Choose one improvement for the next attempt."
+    ],
+    "target": "interactive-lesson.html?lesson=jb-hutto-riff-1",
+    "relatedTargets": [
+      {
+        "title": "J.B. Hutto · Aggressive slide shout",
+        "href": "interactive-lesson.html?lesson=jb-hutto-riff-1"
+      },
+      {
+        "title": "Muddy Waters · Call-and-response slide phrases · excerpt 2",
+        "href": "interactive-lesson.html?lesson=muddy-waters-1-excerpt-2"
+      }
+    ],
+    "artist": "buddy-guy",
+    "objectives": [
+      "Demonstrate strong articulation with controlled sound.",
+      "Apply vocal response in an independent practice attempt."
+    ]
+  },
+  {
+    "id": "bb-king-technique-1",
+    "title": "B.B. King · Technique lesson 1: Pitch centre and answer with silence",
+    "level": "Intermediate",
+    "tuning": "Open G",
+    "detail": "Compare the artist’s broad technique with two preserved Academy studies: pitch centre and answer with silence. This is a written technique lesson, not a song transcription.",
+    "steps": [
+      "Listening: use the artist profile to find an official source of “The Thrill Is Gone”. Listen for the balance between long notes and silence. Do not try to reproduce its exact melody.",
+      "Setup: prepare the Academy study tuning (Open G). Use a comfortable light touch; if applying slide, mute towards the nut with your index finger.",
+      "Exercise A — Pitch centre: Play a steady fretted pitch; hold it through a complete decay without adding vibrato.",
+      "Open the related archived interactive practice study (Earl Hooker · Vibrato control). Begin slowly, use its timeline to check placement, then stop and reflect on your articulation.",
+      "Exercise B — Answer with silence: Leave a clear pause after an expressive single note before sounding the next. The second related study uses Open G; retune only if necessary and comfortable, or practise the isolated technique without retuning.",
+      "Record a short practice attempt or make a written reflection. Check clarity, pitch, timing and silence between sounds. Choose one improvement for the next attempt."
+    ],
+    "target": "interactive-lesson.html?lesson=earl-hooker-riff-3",
+    "relatedTargets": [
+      {
+        "title": "Earl Hooker · Vibrato control",
+        "href": "interactive-lesson.html?lesson=earl-hooker-riff-3"
+      },
+      {
+        "title": "Robert Nighthawk · Space-and-answer phrase",
+        "href": "interactive-lesson.html?lesson=robert-nighthawk-riff-2"
+      }
+    ],
+    "artist": "bb-king",
+    "objectives": [
+      "Demonstrate pitch centre with controlled sound.",
+      "Apply answer with silence in an independent practice attempt."
+    ]
+  },
+  {
+    "id": "bb-king-technique-2",
+    "title": "B.B. King · Technique lesson 2: Gentle bend and vocal contour",
+    "level": "Advanced",
+    "tuning": "Standard · A",
+    "detail": "Compare the artist’s broad technique with two preserved Academy studies: gentle bend and vocal contour. This is a written technique lesson, not a song transcription.",
+    "steps": [
+      "Listening: use the artist profile to find an official source of “Sweet Little Angel”. Listen for the shape of vocal responses. Do not try to reproduce its exact melody.",
+      "Setup: prepare the Academy study tuning (Standard · A). Use a comfortable light touch; if applying slide, mute towards the nut with your index finger.",
+      "Exercise A — Gentle bend: Match a bent or glided note to a reference note in comfortable range.",
+      "Open the related archived interactive practice study (Bonnie Raitt · Vocal-style bend phrase). Begin slowly, use its timeline to check placement, then stop and reflect on your articulation.",
+      "Exercise B — Vocal contour: Listen to a vocal inflection and describe its direction; use an isolated pitch glide to explore the contour. The second related study uses Open G; retune only if necessary and comfortable, or practise the isolated technique without retuning.",
+      "Record a short practice attempt or make a written reflection. Check clarity, pitch, timing and silence between sounds. Choose one improvement for the next attempt."
+    ],
+    "target": "interactive-lesson.html?lesson=bonnie-raitt-riff-1",
+    "relatedTargets": [
+      {
+        "title": "Bonnie Raitt · Vocal-style bend phrase",
+        "href": "interactive-lesson.html?lesson=bonnie-raitt-riff-1"
+      },
+      {
+        "title": "Robert Nighthawk · Singing slide line",
+        "href": "interactive-lesson.html?lesson=robert-nighthawk-riff-1"
+      }
+    ],
+    "artist": "bb-king",
+    "objectives": [
+      "Demonstrate gentle bend with controlled sound.",
+      "Apply vocal contour in an independent practice attempt."
+    ]
+  },
+  {
+    "id": "taj-mahal-technique-1",
+    "title": "Taj Mahal · Technique lesson 1: Thumb pulse and tricone sustain",
+    "level": "Intermediate",
+    "tuning": "Open G",
+    "detail": "Compare the artist’s broad technique with two preserved Academy studies: thumb pulse and tricone sustain. This is a written technique lesson, not a song transcription.",
+    "steps": [
+      "Listening: use the artist profile to find an official source of “Statesboro Blues”. Listen for how acoustic roots vocabulary is adapted to an ensemble. Do not try to reproduce its exact melody.",
+      "Setup: prepare the Academy study tuning (Open G). Use a comfortable light touch; if applying slide, mute towards the nut with your index finger.",
+      "Exercise A — Thumb pulse: Practise alternating isolated bass strings with a relaxed thumb, keeping volume matched.",
+      "Open the related archived interactive practice study (Lightnin’ Hopkins · Thumb-led Texas pulse · excerpt 1). Begin slowly, use its timeline to check placement, then stop and reflect on your articulation.",
+      "Exercise B — Tricone sustain: Select the tricone sound in the related open-D guide; compare light single-note release. The second related study uses Open D; retune only if necessary and comfortable, or practise the isolated technique without retuning.",
+      "Record a short practice attempt or make a written reflection. Check clarity, pitch, timing and silence between sounds. Choose one improvement for the next attempt."
+    ],
+    "target": "interactive-lesson.html?lesson=lightnin-hopkins-1-excerpt-1",
+    "relatedTargets": [
+      {
+        "title": "Lightnin’ Hopkins · Thumb-led Texas pulse · excerpt 1",
+        "href": "interactive-lesson.html?lesson=lightnin-hopkins-1-excerpt-1"
+      },
+      {
+        "title": "Ry Cooder · Resonator melody over drone",
+        "href": "interactive-lesson.html?lesson=ry-cooder-riff-1"
+      }
+    ],
+    "artist": "taj-mahal",
+    "objectives": [
+      "Demonstrate thumb pulse with controlled sound.",
+      "Apply tricone sustain in an independent practice attempt."
+    ]
+  },
+  {
+    "id": "taj-mahal-technique-2",
+    "title": "Taj Mahal · Technique lesson 2: Bottleneck clarity and acoustic dynamics",
+    "level": "Advanced",
+    "tuning": "Open D",
+    "detail": "Compare the artist’s broad technique with two preserved Academy studies: bottleneck clarity and acoustic dynamics. This is a written technique lesson, not a song transcription.",
+    "steps": [
+      "Listening: use the artist profile to find an official source of “Fishin’ Blues”. Listen for the relaxed pulse and acoustic articulation. Do not try to reproduce its exact melody.",
+      "Setup: prepare the Academy study tuning (Open D). Use a comfortable light touch; if applying slide, mute towards the nut with your index finger.",
+      "Exercise A — Bottleneck clarity: Mute behind the slide on the nut side while landing above the fretwire.",
+      "Open the related archived interactive practice study (Sam Mitchell · Acoustic bottleneck articulation · excerpt 2). Begin slowly, use its timeline to check placement, then stop and reflect on your articulation.",
+      "Exercise B — Acoustic dynamics: Play one open note with thumb and finger separately; let each decay before repeating. The second related study uses Open D; retune only if necessary and comfortable, or practise the isolated technique without retuning.",
+      "Record a short practice attempt or make a written reflection. Check clarity, pitch, timing and silence between sounds. Choose one improvement for the next attempt."
+    ],
+    "target": "interactive-lesson.html?lesson=sam-mitchell-1-excerpt-2",
+    "relatedTargets": [
+      {
+        "title": "Sam Mitchell · Acoustic bottleneck articulation · excerpt 2",
+        "href": "interactive-lesson.html?lesson=sam-mitchell-1-excerpt-2"
+      },
+      {
+        "title": "Blind Willie Johnson · Alternating bass hymn pulse",
+        "href": "interactive-lesson.html?lesson=blind-willie-johnson-riff-3"
+      }
+    ],
+    "artist": "taj-mahal",
+    "objectives": [
+      "Demonstrate bottleneck clarity with controlled sound.",
+      "Apply acoustic dynamics in an independent practice attempt."
+    ]
+  },
+  {
+    "id": "joe-bonamassa-technique-1",
+    "title": "Joe Bonamassa · Technique lesson 1: Measured sustain and clean faster attack",
+    "level": "Intermediate",
+    "tuning": "Open G",
+    "detail": "Compare the artist’s broad technique with two preserved Academy studies: measured sustain and clean faster attack. This is a written technique lesson, not a song transcription.",
+    "steps": [
+      "Listening: use the artist profile to find an official source of “Sloe Gin”. Listen for the shaping of long phrases. Do not try to reproduce its exact melody.",
+      "Setup: prepare the Academy study tuning (Open G). Use a comfortable light touch; if applying slide, mute towards the nut with your index finger.",
+      "Exercise A — Measured sustain: Hold a single note, checking pitch before increasing gain or vibrato.",
+      "Open the related archived interactive practice study (Bonnie Raitt · Slide sustain and release). Begin slowly, use its timeline to check placement, then stop and reflect on your articulation.",
+      "Exercise B — Clean faster attack: Use reduced tempo on the existing guide, focusing on relaxation between attacks. The second related study uses Open G; retune only if necessary and comfortable, or practise the isolated technique without retuning.",
+      "Record a short practice attempt or make a written reflection. Check clarity, pitch, timing and silence between sounds. Choose one improvement for the next attempt."
+    ],
+    "target": "interactive-lesson.html?lesson=bonnie-raitt-riff-2",
+    "relatedTargets": [
+      {
+        "title": "Bonnie Raitt · Slide sustain and release",
+        "href": "interactive-lesson.html?lesson=bonnie-raitt-riff-2"
+      },
+      {
+        "title": "Earl Hooker · Fast triplet burst",
+        "href": "interactive-lesson.html?lesson=earl-hooker-riff-2"
+      }
+    ],
+    "artist": "joe-bonamassa",
+    "objectives": [
+      "Demonstrate measured sustain with controlled sound.",
+      "Apply clean faster attack in an independent practice attempt."
+    ]
+  },
+  {
+    "id": "joe-bonamassa-technique-2",
+    "title": "Joe Bonamassa · Technique lesson 2: Pickup and touch and purposeful ending",
+    "level": "Advanced",
+    "tuning": "Standard · E",
+    "detail": "Compare the artist’s broad technique with two preserved Academy studies: pickup and touch and purposeful ending. This is a written technique lesson, not a song transcription.",
+    "steps": [
+      "Listening: use the artist profile to find an official source of “The Ballad of John Henry”. Listen for the contrast between rhythm and lead articulation. Do not try to reproduce its exact melody.",
+      "Setup: prepare the Academy study tuning (Standard · E). Use a comfortable light touch; if applying slide, mute towards the nut with your index finger.",
+      "Exercise A — Pickup and touch: Change the attack of one note before changing equipment; compare the sound.",
+      "Open the related archived interactive practice study (Johnny Winter · Shuffle run). Begin slowly, use its timeline to check placement, then stop and reflect on your articulation.",
+      "Exercise B — Purposeful ending: Stop one sustained note deliberately, then let a silent count pass. The second related study uses Standard · E; retune only if necessary and comfortable, or practise the isolated technique without retuning.",
+      "Record a short practice attempt or make a written reflection. Check clarity, pitch, timing and silence between sounds. Choose one improvement for the next attempt."
+    ],
+    "target": "interactive-lesson.html?lesson=johnny-winter-riff-2",
+    "relatedTargets": [
+      {
+        "title": "Johnny Winter · Shuffle run",
+        "href": "interactive-lesson.html?lesson=johnny-winter-riff-2"
+      },
+      {
+        "title": "Johnny Winter · Blues-rock turnaround",
+        "href": "interactive-lesson.html?lesson=johnny-winter-riff-4"
+      }
+    ],
+    "artist": "joe-bonamassa",
+    "objectives": [
+      "Demonstrate pickup and touch with controlled sound.",
+      "Apply purposeful ending in an independent practice attempt."
+    ]
+  },
+  {
+    "id": "john-mayer-technique-1",
+    "title": "John Mayer · Technique lesson 1: Selective muting and light touch",
+    "level": "Intermediate",
+    "tuning": "Standard · A",
+    "detail": "Compare the artist’s broad technique with two preserved Academy studies: selective muting and light touch. This is a written technique lesson, not a song transcription.",
+    "steps": [
+      "Listening: use the artist profile to find an official source of “Slow Dancing in a Burning Room”. Listen for the blend of fretted melody with harmony. Do not try to reproduce its exact melody.",
+      "Setup: prepare the Academy study tuning (Standard · A). Use a comfortable light touch; if applying slide, mute towards the nut with your index finger.",
+      "Exercise A — Selective muting: Pluck an isolated note and keep all adjacent strings silent before releasing.",
+      "Open the related archived interactive practice study (Bonnie Raitt · Blues double-stop). Begin slowly, use its timeline to check placement, then stop and reflect on your articulation.",
+      "Exercise B — Light touch: Play one note with a relaxed hand at low volume; check clarity without amplification. The second related study uses Open G; retune only if necessary and comfortable, or practise the isolated technique without retuning.",
+      "Record a short practice attempt or make a written reflection. Check clarity, pitch, timing and silence between sounds. Choose one improvement for the next attempt."
+    ],
+    "target": "interactive-lesson.html?lesson=bonnie-raitt-riff-3",
+    "relatedTargets": [
+      {
+        "title": "Bonnie Raitt · Blues double-stop",
+        "href": "interactive-lesson.html?lesson=bonnie-raitt-riff-3"
+      },
+      {
+        "title": "Robert Nighthawk · Space-and-answer phrase",
+        "href": "interactive-lesson.html?lesson=robert-nighthawk-riff-2"
+      }
+    ],
+    "artist": "john-mayer",
+    "objectives": [
+      "Demonstrate selective muting with controlled sound.",
+      "Apply light touch in an independent practice attempt."
+    ]
+  },
+  {
+    "id": "john-mayer-technique-2",
+    "title": "John Mayer · Technique lesson 2: Chord-tone recognition and groove awareness",
+    "level": "Advanced",
+    "tuning": "Standard · E",
+    "detail": "Compare the artist’s broad technique with two preserved Academy studies: chord-tone recognition and groove awareness. This is a written technique lesson, not a song transcription.",
+    "steps": [
+      "Listening: use the artist profile to find an official source of “Who Did You Think I Was”. Listen for the contrast between rhythm and lead attack. Do not try to reproduce its exact melody.",
+      "Setup: prepare the Academy study tuning (Standard · E). Use a comfortable light touch; if applying slide, mute towards the nut with your index finger.",
+      "Exercise A — Chord-tone recognition: Use the chord library to locate the root and third as isolated notes in the current tuning.",
+      "Open the related archived interactive practice study (Sonny Landreth · Hybrid-picked chord tone). Begin slowly, use its timeline to check placement, then stop and reflect on your articulation.",
+      "Exercise B — Groove awareness: Practise muted timekeeping while listening to the archived guide; aim for an even relaxed pulse. The second related study uses Open G; retune only if necessary and comfortable, or practise the isolated technique without retuning.",
+      "Record a short practice attempt or make a written reflection. Check clarity, pitch, timing and silence between sounds. Choose one improvement for the next attempt."
+    ],
+    "target": "interactive-lesson.html?lesson=sonny-landreth-riff-2",
+    "relatedTargets": [
+      {
+        "title": "Sonny Landreth · Hybrid-picked chord tone",
+        "href": "interactive-lesson.html?lesson=sonny-landreth-riff-2"
+      },
+      {
+        "title": "Lightnin’ Hopkins · Syncopated fills and turnaround · excerpt 2",
+        "href": "interactive-lesson.html?lesson=lightnin-hopkins-2-excerpt-2"
+      }
+    ],
+    "artist": "john-mayer",
+    "objectives": [
+      "Demonstrate chord-tone recognition with controlled sound.",
+      "Apply groove awareness in an independent practice attempt."
+    ]
+  },
+  {
+    "id": "kenny-wayne-shepherd-technique-1",
+    "title": "Kenny Wayne Shepherd · Technique lesson 1: Rhythm drive and controlled attack",
+    "level": "Intermediate",
+    "tuning": "Open G",
+    "detail": "Compare the artist’s broad technique with two preserved Academy studies: rhythm drive and controlled attack. This is a written technique lesson, not a song transcription.",
+    "steps": [
+      "Listening: use the artist profile to find an official source of “Blue on Black”. Listen for the contrast between verse space and heavier guitar texture. Do not try to reproduce its exact melody.",
+      "Setup: prepare the Academy study tuning (Open G). Use a comfortable light touch; if applying slide, mute towards the nut with your index finger.",
+      "Exercise A — Rhythm drive: Mute strings lightly and tap an even pulse, avoiding excessive force.",
+      "Open the related archived interactive practice study (Hound Dog Taylor · Driving boogie riff). Begin slowly, use its timeline to check placement, then stop and reflect on your articulation.",
+      "Exercise B — Controlled attack: Practise the existing shuffle guide slowly at a consistent volume. The second related study uses Standard · E; retune only if necessary and comfortable, or practise the isolated technique without retuning.",
+      "Record a short practice attempt or make a written reflection. Check clarity, pitch, timing and silence between sounds. Choose one improvement for the next attempt."
+    ],
+    "target": "interactive-lesson.html?lesson=hound-dog-taylor-riff-1",
+    "relatedTargets": [
+      {
+        "title": "Hound Dog Taylor · Driving boogie riff",
+        "href": "interactive-lesson.html?lesson=hound-dog-taylor-riff-1"
+      },
+      {
+        "title": "Johnny Winter · Shuffle run",
+        "href": "interactive-lesson.html?lesson=johnny-winter-riff-2"
+      }
+    ],
+    "artist": "kenny-wayne-shepherd",
+    "objectives": [
+      "Demonstrate rhythm drive with controlled sound.",
+      "Apply controlled attack in an independent practice attempt."
+    ]
+  },
+  {
+    "id": "kenny-wayne-shepherd-technique-2",
+    "title": "Kenny Wayne Shepherd · Technique lesson 2: Lead and rhythm contrast and clean turnaround",
+    "level": "Advanced",
+    "tuning": "Standard · A",
+    "detail": "Compare the artist’s broad technique with two preserved Academy studies: lead and rhythm contrast and clean turnaround. This is a written technique lesson, not a song transcription.",
+    "steps": [
+      "Listening: use the artist profile to find an official source of “Somehow, Somewhere, Someway”. Listen for lead and rhythm interplay. Do not try to reproduce its exact melody.",
+      "Setup: prepare the Academy study tuning (Standard · A). Use a comfortable light touch; if applying slide, mute towards the nut with your index finger.",
+      "Exercise A — Lead and rhythm contrast: Sound an isolated chord gently then a single note; separate their release cleanly.",
+      "Open the related archived interactive practice study (Bonnie Raitt · Blues double-stop). Begin slowly, use its timeline to check placement, then stop and reflect on your articulation.",
+      "Exercise B — Clean turnaround: Slow the existing study and practise leaving the final release silent. The second related study uses Standard · E; retune only if necessary and comfortable, or practise the isolated technique without retuning.",
+      "Record a short practice attempt or make a written reflection. Check clarity, pitch, timing and silence between sounds. Choose one improvement for the next attempt."
+    ],
+    "target": "interactive-lesson.html?lesson=bonnie-raitt-riff-3",
+    "relatedTargets": [
+      {
+        "title": "Bonnie Raitt · Blues double-stop",
+        "href": "interactive-lesson.html?lesson=bonnie-raitt-riff-3"
+      },
+      {
+        "title": "Johnny Winter · Blues-rock turnaround",
+        "href": "interactive-lesson.html?lesson=johnny-winter-riff-4"
+      }
+    ],
+    "artist": "kenny-wayne-shepherd",
+    "objectives": [
+      "Demonstrate lead and rhythm contrast with controlled sound.",
+      "Apply clean turnaround in an independent practice attempt."
+    ]
   }
 ]

@@ -1,3 +1,29 @@
+# Blues Guitar Academy — Stage 4: Artist expansion
+
+**Cumulative release — 24 December 2026**
+
+## Deploy to GitHub Pages
+
+Back up the existing repository and export My Progress before upgrading. Extract the ZIP. Upload all contents of the archive directly to the configured GitHub Pages publishing folder (including the hidden .nojekyll file). Do not upload the ZIP itself. Commit, let Pages deploy and refresh. If an old page is cached, open a private window. The Stage 4 service worker supersedes prior scoped caches. Local progress uses the same storage key as Stage 3.
+
+## New content
+
+- 40 illustrated artist profiles (26 preserved + Eric Clapton, Jeff Beck, Stevie Ray Vaughan, Peter Green, Rory Gallagher, Gary Moore, Albert King, Freddie King, Buddy Guy, B.B. King, Taj Mahal, Joe Bonamassa, John Mayer, Kenny Wayne Shepherd).
+- 14 new blue-background pencil/charcoal-style generated portrait illustrations. These are interpretive likenesses, not archival photographs or verified exact portraits.
+- Researched biographies, historical gear and tuning notes, distinction between fretted and bottleneck approaches, listening references, practice guidance, comparison links and source bibliography.
+- Four distinct written technique drills for each addition (56 total), each linked to a relevant, **existing** interactive Academy tab. These are not newly composed artist-specific riffs or transcriptions; no new note sequences are added.
+- Two step-by-step written technique lessons per addition (28 new lessons), with objectives, six practical steps, two related playable study links, a two-question knowledge check and browser-local progress tracking.
+- Four recommended UK price-bracket criteria per new artist, plus a filtered buying guide deep link. Current prices/stock are not guaranteed. Instrument and tuning claims are qualified.
+- Search by name (including SRV and BB King), era, technique, release and suggested practice instrument; sort and reset controls. All 40 artists available in side-by-side comparison, with listening focus and direct links.
+- Expanded influence timeline with 81 career milestones and 24 documented relationships (influence, family, mentorship, succession, collaboration, repertoire and touring).
+- 56 external listening recommendations for new profiles and source references. No protected or uncleared artist recordings, audio downloads or embeds are supplied.
+- Retains the 31 pages, 105 archived interactive timelines, six generated sample voices, public-domain composition catalogue metadata, 18 teaching modules, chord reference, teacher resources and all prior progress. The 28 new written lessons bring selectable written foundation/technique lessons to 34, and total trackable lessons/studies to 139.
+- Entirely static HTML/CSS/JS, no backend.
+
+Stage 5 remains the proposed expansion to eight riffs per artist. The original Stage 4 ambition of four new playable original riffs for each addition is not fulfilled by this release: the new profile drills link to preserved tabs instead. Any new musical material should come from properly cleared source material or an authorised original-audio workflow with accurate transcription and verification.
+
+## Prior release documentation
+
 # Blues Guitar Academy — Stage 3: expanded teaching resources
 
 This cumulative archive includes all Stage 1 and Stage 2 files and their previous features. To deploy, back up your repository, extract the ZIP and upload **all contents** directly to your GitHub Pages publishing directory (not an enclosing folder or the ZIP). Keep .nojekyll. Wait for deployment and refresh. An older cached release may require opening the site in a private browser window. Do not delete browser storage before exporting your progress.
@@ -12,7 +38,7 @@ This cumulative archive includes all Stage 1 and Stage 2 files and their previou
 - Equipment comparison: seven guitar families, four slide materials, four existing budget bands and situational family guidance. No guarantee of current price, stock, or fixed instrument sound. Previous buying links remain.
 - Artist influence timeline: all 26 artists, 53 career milestones and nine labelled, source-backed relationships; chronological milestones are not necessarily birth years. Existing profiles retain original biographies, links and study content, with a supplemental historical section. Distinguishes documented influence, mentorship, collaboration and repertoire transmission.
 - Six sampled audio approximations and original lesson data are unchanged. No new recordings are added. Stage 2 sounds are generated isolated-note approximations; use your own genuine note or lesson recordings if desired. The original song catalogue remains catalogue metadata: no full historical transcriptions were added in this stage.
-- All HTML/CSS/JS; fully static GitHub Pages website. Stage 4 artist expansion, Stage 5 eight-riff expansion and Stage 8 circle of fifths have not been implemented.
+- All HTML/CSS/JS; fully static GitHub Pages website. This paragraph describes the former Stage 3 release; see current Stage 4 notes above.
 
 ## Prior release notes
 # Blues Guitar Academy — Stage 2: Sampled Guitar Audio

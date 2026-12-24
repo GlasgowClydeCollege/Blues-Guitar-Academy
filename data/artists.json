@@ -116,7 +116,11 @@
     "lessonIds": [
       "muddy-waters-1",
       "muddy-waters-2"
-    ]
+    ],
+    "stage": 1,
+    "era": "Post-war electric blues",
+    "category": "Slide and fretted",
+    "family": 6
   },
   {
     "slug": "elmore-james",
@@ -231,7 +235,11 @@
     "lessonIds": [
       "elmore-james-1",
       "elmore-james-2"
-    ]
+    ],
+    "stage": 1,
+    "era": "Post-war electric blues",
+    "category": "Slide focus",
+    "family": 6
   },
   {
     "slug": "skip-james",
@@ -350,7 +358,11 @@
     "lessonIds": [
       "skip-james-1",
       "skip-james-2"
-    ]
+    ],
+    "stage": 1,
+    "era": "Early country blues",
+    "category": "Other blues / roots",
+    "family": 5
   },
   {
     "slug": "john-lee-hooker",
@@ -461,7 +473,11 @@
     "lessonIds": [
       "john-lee-hooker-1",
       "john-lee-hooker-2"
-    ]
+    ],
+    "stage": 1,
+    "era": "Post-war electric blues",
+    "category": "Other blues / roots",
+    "family": 6
   },
   {
     "slug": "howlin-wolf",
@@ -580,7 +596,11 @@
     "lessonIds": [
       "howlin-wolf-1",
       "howlin-wolf-2"
-    ]
+    ],
+    "stage": 1,
+    "era": "Post-war electric blues",
+    "category": "Other blues / roots",
+    "family": 6
   },
   {
     "slug": "sam-mitchell",
@@ -703,7 +723,11 @@
     "lessonIds": [
       "sam-mitchell-1",
       "sam-mitchell-2"
-    ]
+    ],
+    "stage": 1,
+    "era": "Revival and transatlantic blues",
+    "category": "Slide focus",
+    "family": 0
   },
   {
     "slug": "lightnin-hopkins",
@@ -822,7 +846,11 @@
     "lessonIds": [
       "lightnin-hopkins-1",
       "lightnin-hopkins-2"
-    ]
+    ],
+    "stage": 1,
+    "era": "Post-war electric blues",
+    "category": "Other blues / roots",
+    "family": 5
   },
   {
     "slug": "mississippi-fred-mcdowell",
@@ -937,7 +965,11 @@
     "lessonIds": [
       "mississippi-fred-mcdowell-1",
       "mississippi-fred-mcdowell-2"
-    ]
+    ],
+    "stage": 1,
+    "era": "Revival and transatlantic blues",
+    "category": "Slide focus",
+    "family": 5
   },
   {
     "slug": "tampa-red",
@@ -1050,7 +1082,11 @@
         "guidance": "A short original slide response over a steady implied bass."
       }
     ],
-    "relatedOnly": true
+    "relatedOnly": true,
+    "stage": 1,
+    "era": "Pre-war recording / migration",
+    "category": "Slide focus",
+    "family": 0
   },
   {
     "slug": "honeyboy-edwards",
@@ -1167,7 +1203,11 @@
         "guidance": "Keep the thumb independent while the treble voice answers the imagined vocal."
       }
     ],
-    "relatedOnly": true
+    "relatedOnly": true,
+    "stage": 1,
+    "era": "Pre-war recording / migration",
+    "category": "Slide and fretted",
+    "family": 0
   },
   {
     "slug": "homesick-james",
@@ -1280,7 +1320,11 @@
         "guidance": "Lean into triplet subdivision and finish with a short vocal-response slide."
       }
     ],
-    "relatedOnly": true
+    "relatedOnly": true,
+    "stage": 1,
+    "era": "Post-war electric blues",
+    "category": "Slide focus",
+    "family": 6
   },
   {
     "slug": "magic-sam",
@@ -1393,7 +1437,11 @@
         "guidance": "Practise slowly with a metronome before increasing speed."
       }
     ],
-    "relatedOnly": true
+    "relatedOnly": true,
+    "stage": 1,
+    "era": "Post-war electric blues",
+    "category": "Other blues / roots",
+    "family": 6
   },
   {
     "slug": "son-house",
@@ -1492,7 +1540,11 @@
         "sourceLabel": "Archived riff · approximate visual pacing"
       }
     ],
-    "lessonIds": []
+    "lessonIds": [],
+    "stage": 1,
+    "era": "Early country blues",
+    "category": "Slide focus",
+    "family": 0
   },
   {
     "slug": "robert-johnson",
@@ -1591,7 +1643,11 @@
         "sourceLabel": "Archived riff · approximate visual pacing"
       }
     ],
-    "lessonIds": []
+    "lessonIds": [],
+    "stage": 1,
+    "era": "Early country blues",
+    "category": "Slide and fretted",
+    "family": 5
   },
   {
     "slug": "blind-willie-johnson",
@@ -1690,7 +1746,11 @@
         "sourceLabel": "Archived riff · approximate visual pacing"
       }
     ],
-    "lessonIds": []
+    "lessonIds": [],
+    "stage": 1,
+    "era": "Early country blues",
+    "category": "Slide focus",
+    "family": 0
   },
   {
     "slug": "bukka-white",
@@ -1789,7 +1849,11 @@
         "sourceLabel": "Archived riff · approximate visual pacing"
       }
     ],
-    "lessonIds": []
+    "lessonIds": [],
+    "stage": 1,
+    "era": "Early country blues",
+    "category": "Slide focus",
+    "family": 0
   },
   {
     "slug": "charley-patton",
@@ -1888,7 +1952,11 @@
         "sourceLabel": "Archived riff · approximate visual pacing"
       }
     ],
-    "lessonIds": []
+    "lessonIds": [],
+    "stage": 1,
+    "era": "Early country blues",
+    "category": "Slide and fretted",
+    "family": 5
   },
   {
     "slug": "robert-nighthawk",
@@ -1987,7 +2055,11 @@
         "sourceLabel": "Archived riff · approximate visual pacing"
       }
     ],
-    "lessonIds": []
+    "lessonIds": [],
+    "stage": 1,
+    "era": "Pre-war recording / migration",
+    "category": "Slide focus",
+    "family": 6
   },
   {
     "slug": "earl-hooker",
@@ -2086,7 +2158,11 @@
         "sourceLabel": "Archived riff · approximate visual pacing"
       }
     ],
-    "lessonIds": []
+    "lessonIds": [],
+    "stage": 1,
+    "era": "Post-war electric blues",
+    "category": "Slide focus",
+    "family": 6
   },
   {
     "slug": "hound-dog-taylor",
@@ -2185,7 +2261,11 @@
         "sourceLabel": "Archived riff · approximate visual pacing"
       }
     ],
-    "lessonIds": []
+    "lessonIds": [],
+    "stage": 1,
+    "era": "Post-war electric blues",
+    "category": "Slide focus",
+    "family": 6
   },
   {
     "slug": "jb-hutto",
@@ -2284,7 +2364,11 @@
         "sourceLabel": "Archived riff · approximate visual pacing"
       }
     ],
-    "lessonIds": []
+    "lessonIds": [],
+    "stage": 1,
+    "era": "Post-war electric blues",
+    "category": "Slide focus",
+    "family": 6
   },
   {
     "slug": "ry-cooder",
@@ -2383,7 +2467,11 @@
         "sourceLabel": "Archived riff · approximate visual pacing"
       }
     ],
-    "lessonIds": []
+    "lessonIds": [],
+    "stage": 1,
+    "era": "Revival and transatlantic blues",
+    "category": "Slide and fretted",
+    "family": 6
   },
   {
     "slug": "bonnie-raitt",
@@ -2482,7 +2570,11 @@
         "sourceLabel": "Archived riff · approximate visual pacing"
       }
     ],
-    "lessonIds": []
+    "lessonIds": [],
+    "stage": 1,
+    "era": "Revival and transatlantic blues",
+    "category": "Slide and fretted",
+    "family": 6
   },
   {
     "slug": "johnny-winter",
@@ -2581,7 +2673,11 @@
         "sourceLabel": "Archived riff · approximate visual pacing"
       }
     ],
-    "lessonIds": []
+    "lessonIds": [],
+    "stage": 1,
+    "era": "Revival and transatlantic blues",
+    "category": "Slide and fretted",
+    "family": 6
   },
   {
     "slug": "derek-trucks",
@@ -2680,7 +2776,11 @@
         "sourceLabel": "Archived riff · approximate visual pacing"
       }
     ],
-    "lessonIds": []
+    "lessonIds": [],
+    "stage": 1,
+    "era": "Contemporary roots and slide",
+    "category": "Slide focus",
+    "family": 6
   },
   {
     "slug": "sonny-landreth",
@@ -2779,6 +2879,1638 @@
         "sourceLabel": "Archived riff · approximate visual pacing"
       }
     ],
-    "lessonIds": []
+    "lessonIds": [],
+    "stage": 1,
+    "era": "Contemporary roots and slide",
+    "category": "Slide focus",
+    "family": 6
+  },
+  {
+    "slug": "eric-clapton",
+    "name": "Eric Clapton",
+    "dates": "1945–",
+    "style": "British blues revival and blues-rock",
+    "region": "Surrey and London → international blues-rock",
+    "bio": "Clapton joined the Yardbirds in 1963, then made his name with John Mayall’s Bluesbreakers, Cream and Derek and the Dominos. His early record collections and arena-level performances brought American electric blues to large rock audiences. His later solo work also returned repeatedly to acoustic and electric blues.",
+    "sound": "Vocal-like lead phrasing, economical repetition, warm sustaining tone and forceful blues-rock articulation.",
+    "technique": "Primarily a fretted lead guitarist; bends, controlled vibrato and space are the transferable skills. Do not mistake every lead glide for bottleneck slide. Compare his acoustic playing with early country blues.",
+    "tuning": "Standard tuning is the starting point for fretted lead work. Open G or Open D is an Academy adaptation for pinky slide, not a claim about a particular record.",
+    "guitar": "Early Gibson Les Paul associated with the Bluesbreakers; later Fender Stratocasters including Blackie. Acoustic guitars feature in his unplugged work.",
+    "gear": "Clean-to-crunch solid-body electric; try neck or bridge pickup at restrained gain. A round-neck acoustic is a useful alternative for studying phrasing acoustically.",
+    "evidence": "See the cited biographies, interviews and instrument documentation. Historical tunings vary by performance.",
+    "facts": "The named instruments describe documented associations, not an exclusive lifetime setup. Practice studies are transferable Academy exercises, not performances, transcriptions or new riffs by this artist.",
+    "avatar": "assets/images/artists/eric-clapton.webp",
+    "sources": [
+      [
+        "Official biography",
+        "https://ericclapton.com/pages/about/"
+      ],
+      [
+        "Rock & Roll Hall of Fame",
+        "https://rockhall.com/inductees/eric-clapton/"
+      ],
+      [
+        "Fender signature documentation",
+        "https://www.fender.com/products/eric-clapton-stratocaster"
+      ]
+    ],
+    "listen": [
+      [
+        "Steppin’ Out",
+        "the lead’s attack and pauses"
+      ],
+      [
+        "Have You Heard",
+        "sustain and the way phrases answer a vocal"
+      ],
+      [
+        "Crossroads (Cream)",
+        "the relationship between repeated rhythmic ideas and the band"
+      ],
+      [
+        "Unplugged — Before You Accuse Me",
+        "acoustic articulation and ensemble balance"
+      ]
+    ],
+    "comparison": {
+      "artist": "freddie-king",
+      "focus": "Compare the American electric blues instrumental tradition with its British interpretation; focus on attack and rests."
+    },
+    "listeningMedia": {
+      "status": "external-recommendations",
+      "cleared": false
+    },
+    "relatedOnly": true,
+    "stage": 4,
+    "era": "Revival and transatlantic blues",
+    "category": "Fretted electric lead",
+    "family": 6,
+    "riffs": [
+      {
+        "title": "Vocal phrasing",
+        "tuning": "Standard · A",
+        "guidance": "Play a single fretted note, release it, leave a clear space; repeat with a different attack.",
+        "sourceLabel": "Related Academy tab — Bonnie Raitt · Vocal-style bend phrase (archived; not this artist’s music)",
+        "lessonId": "bonnie-raitt-riff-1"
+      },
+      {
+        "title": "Sustain and restraint",
+        "tuning": "Open G",
+        "guidance": "Hold an isolated pitch without adding unnecessary notes. For slide, move into pitch and settle before vibrato.",
+        "sourceLabel": "Related Academy tab — Robert Nighthawk · Singing slide line (archived; not this artist’s music)",
+        "lessonId": "robert-nighthawk-riff-1"
+      },
+      {
+        "title": "Rhythmic placement",
+        "tuning": "Open G",
+        "guidance": "Tap the pulse first; practise muting the guitar before and after an accent.",
+        "sourceLabel": "Related Academy tab — Muddy Waters · Shuffle pulse and slide punctuation · excerpt 1 (archived; not this artist’s music)",
+        "lessonId": "muddy-waters-2-excerpt-1"
+      },
+      {
+        "title": "Clean ending",
+        "tuning": "Standard · E",
+        "guidance": "Listen for the last note and silence; stop the string deliberately before the next attempt.",
+        "sourceLabel": "Related Academy tab — Johnny Winter · Blues-rock turnaround (archived; not this artist’s music)",
+        "lessonId": "johnny-winter-riff-4"
+      }
+    ],
+    "lessonIds": [
+      "eric-clapton-technique-1",
+      "eric-clapton-technique-2"
+    ],
+    "studies": [
+      {
+        "title": "Eric Clapton · Technique lesson 1: Vocal phrasing and sustain and restraint",
+        "level": "Intermediate",
+        "tuning": "Standard · A",
+        "detail": "Play a single fretted note, release it, leave a clear space; repeat with a different attack. Hold an isolated pitch without adding unnecessary notes. For slide, move into pitch and settle before vibrato."
+      },
+      {
+        "title": "Eric Clapton · Technique lesson 2: Rhythmic placement and clean ending",
+        "level": "Advanced",
+        "tuning": "Open G",
+        "detail": "Tap the pulse first; practise muting the guitar before and after an accent. Listen for the last note and silence; stop the string deliberately before the next attempt."
+      }
+    ],
+    "practice": "Work through the two guided lessons below. For bottleneck transfer, keep the guitar in standard round-neck playing position, wear the slide on the pinky and damp toward the nut with the index finger. Study the cited artist primarily as a listening comparison; choose an appropriate tuning for your own instrument.",
+    "alternativeTiers": [
+      "Entry-level S-style solid-body with comfortable action and serviceable single coils.",
+      "Better-set-up S-style electric with stable tuners and a clear neck pickup.",
+      "Performance-grade single-coil instrument; choose tremolo only if you intend to study it.",
+      "Premium or signature S-style electric; prioritise feel and reliability over collectability."
+    ]
+  },
+  {
+    "slug": "jeff-beck",
+    "name": "Jeff Beck",
+    "dates": "1944–2023",
+    "style": "Expressive electric guitar and blues-rock fusion",
+    "region": "South London → British invasion → instrumental rock and fusion",
+    "bio": "Beck succeeded Clapton in the Yardbirds, led the Jeff Beck Group and pushed electric guitar into instrumental rock and fusion. His work expanded from blues-rooted phrasing to a rich vocabulary of touch, pitch movement and unconventional timbre.",
+    "sound": "A highly dynamic electric voice: shifting pitch, finger attack, volume changes, long sustained phrases and abrupt contrasts.",
+    "technique": "Mostly fretted electric playing, often using fingers and tremolo arm rather than a bottleneck. The sonic resemblance to a sliding note is useful for ear training, but the physical mechanisms differ.",
+    "tuning": "Standard tuning is useful for learning his fretted vocabulary; Open D or Open G is an alternative for practising comparable slide pitch control.",
+    "guitar": "Early career included Gibson Les Paul and Fender Telecaster/Esquire-type guitars; later Fender Stratocaster was central to his electric sound.",
+    "gear": "A vibrato-equipped solid-body electric suits original techniques. A resonator cannot reproduce the tremolo-arm mechanism; use it to study controlled glides.",
+    "evidence": "See the cited biographies, interviews and instrument documentation. Historical tunings vary by performance.",
+    "facts": "The named instruments describe documented associations, not an exclusive lifetime setup. Practice studies are transferable Academy exercises, not performances, transcriptions or new riffs by this artist.",
+    "avatar": "assets/images/artists/jeff-beck.webp",
+    "sources": [
+      [
+        "Official biography",
+        "https://www.jeffbeck.com/bio/"
+      ],
+      [
+        "Rock & Roll Hall of Fame",
+        "https://rockhall.com/inductees/jeff-beck/"
+      ],
+      [
+        "Fender signature Stratocaster",
+        "https://www.fender.com/products/jeff-beck-signature-stratocaster"
+      ]
+    ],
+    "listen": [
+      [
+        "Beck’s Bolero",
+        "how sustained ideas emerge from the ensemble"
+      ],
+      [
+        "Cause We’ve Ended as Lovers",
+        "the dynamic shape of long notes"
+      ],
+      [
+        "People Get Ready",
+        "vocal-like phrasing and delicate releases"
+      ],
+      [
+        "Where Were You",
+        "pitch control and the character of sustained harmonics"
+      ]
+    ],
+    "comparison": {
+      "artist": "derek-trucks",
+      "focus": "Compare long, singing pitch movement: Beck’s tremolo/hand articulation versus Trucks’s physical slide."
+    },
+    "listeningMedia": {
+      "status": "external-recommendations",
+      "cleared": false
+    },
+    "relatedOnly": true,
+    "stage": 4,
+    "era": "Revival and transatlantic blues",
+    "category": "Fretted electric lead",
+    "family": 6,
+    "riffs": [
+      {
+        "title": "Pitch landing",
+        "tuning": "Open G",
+        "guidance": "Use a tuner to arrive at an isolated target note; listen for overshoot before adding vibrato.",
+        "sourceLabel": "Related Academy tab — Earl Hooker · Clean position shift (archived; not this artist’s music)",
+        "lessonId": "earl-hooker-riff-1"
+      },
+      {
+        "title": "Attack contrast",
+        "tuning": "Open G",
+        "guidance": "Play one note with thumb and then finger; match the peak volume without forcing it.",
+        "sourceLabel": "Related Academy tab — Robert Nighthawk · Space-and-answer phrase (archived; not this artist’s music)",
+        "lessonId": "robert-nighthawk-riff-2"
+      },
+      {
+        "title": "Wide versus narrow motion",
+        "tuning": "Open G",
+        "guidance": "Practise vibrato on one sustained pitch, keeping its centre stable.",
+        "sourceLabel": "Related Academy tab — Earl Hooker · Vibrato control (archived; not this artist’s music)",
+        "lessonId": "earl-hooker-riff-3"
+      },
+      {
+        "title": "Phrase decay",
+        "tuning": "Open G",
+        "guidance": "Allow a single note to decay naturally, then damp with intention.",
+        "sourceLabel": "Related Academy tab — Bonnie Raitt · Slide sustain and release (archived; not this artist’s music)",
+        "lessonId": "bonnie-raitt-riff-2"
+      }
+    ],
+    "lessonIds": [
+      "jeff-beck-technique-1",
+      "jeff-beck-technique-2"
+    ],
+    "studies": [
+      {
+        "title": "Jeff Beck · Technique lesson 1: Pitch landing and attack contrast",
+        "level": "Intermediate",
+        "tuning": "Open G",
+        "detail": "Use a tuner to arrive at an isolated target note; listen for overshoot before adding vibrato. Play one note with thumb and then finger; match the peak volume without forcing it."
+      },
+      {
+        "title": "Jeff Beck · Technique lesson 2: Wide versus narrow motion and phrase decay",
+        "level": "Advanced",
+        "tuning": "Open G",
+        "detail": "Practise vibrato on one sustained pitch, keeping its centre stable. Allow a single note to decay naturally, then damp with intention."
+      }
+    ],
+    "practice": "Work through the two guided lessons below. For bottleneck transfer, keep the guitar in standard round-neck playing position, wear the slide on the pinky and damp toward the nut with the index finger. Study the cited artist primarily as a listening comparison; choose an appropriate tuning for your own instrument.",
+    "alternativeTiers": [
+      "Entry-level S-style solid-body with comfortable action and serviceable single coils.",
+      "Better-set-up S-style electric with stable tuners and a clear neck pickup.",
+      "Electric with reliable tremolo return-to-pitch for tremolo-arm study.",
+      "Premium or signature tremolo-equipped guitar; accurate pitch and subtle control matter most."
+    ]
+  },
+  {
+    "slug": "stevie-ray-vaughan",
+    "name": "Stevie Ray Vaughan",
+    "dates": "1954–1990",
+    "style": "Texas electric blues revival",
+    "region": "Dallas and Austin, Texas → international touring",
+    "bio": "Vaughan developed in Texas clubs and performed with Double Trouble. His 1983 debut Texas Flood helped renew mainstream attention to blues. His influences ranged from Albert King and Buddy Guy to jazz guitarists and rock players.",
+    "sound": "Wide but controlled bends, strongly articulated shuffle rhythms, stinging double-stops, dynamic chord attack and energetic band interplay.",
+    "technique": "A fretted guitarist above all, not primarily a bottleneck specialist. Learn relaxed pick control and bending intonation; use a separate slide adaptation rather than trying to duplicate heavy-string bends.",
+    "tuning": "Frequently associated with tuning a semitone below standard (E♭–A♭–D♭–G♭–B♭–E♭). Use ordinary standard for these written drills or Open G as a slide adaptation.",
+    "guitar": "Fender Stratocaster, notably the heavily worn “Number One”.",
+    "gear": "Single-coil electric and clean-to-driven amplifier. Choose comfortable strings; heavy gauges are not required for effective blues phrasing.",
+    "evidence": "See the cited biographies, interviews and instrument documentation. Historical tunings vary by performance.",
+    "facts": "The named instruments describe documented associations, not an exclusive lifetime setup. Practice studies are transferable Academy exercises, not performances, transcriptions or new riffs by this artist.",
+    "avatar": "assets/images/artists/stevie-ray-vaughan.webp",
+    "sources": [
+      [
+        "Official biography",
+        "https://www.srvofficial.com/biography"
+      ],
+      [
+        "Texas State Historical Association",
+        "https://www.tshaonline.org/handbook/entries/vaughan-stevie-ray"
+      ],
+      [
+        "Fender Number One model documentation",
+        "https://uk.fender.com/products/stevie-ray-vaughan-stratocaster"
+      ]
+    ],
+    "listen": [
+      [
+        "Pride and Joy",
+        "the difference between ringing notes and muted shuffle accents"
+      ],
+      [
+        "Texas Flood",
+        "sustained bends and how the rhythm section leaves room"
+      ],
+      [
+        "Lenny",
+        "light touch and chord colour"
+      ],
+      [
+        "Cold Shot",
+        "the steadiness of the repeating groove"
+      ]
+    ],
+    "comparison": {
+      "artist": "albert-king",
+      "focus": "Compare Albert King’s spacious note bending with Vaughan’s more rhythmically assertive Texas vocabulary."
+    },
+    "listeningMedia": {
+      "status": "external-recommendations",
+      "cleared": false
+    },
+    "relatedOnly": true,
+    "stage": 4,
+    "era": "Contemporary roots and slide",
+    "category": "Fretted electric lead",
+    "family": 6,
+    "riffs": [
+      {
+        "title": "Shuffle muting",
+        "tuning": "Standard · E",
+        "guidance": "Count the shuffle silently; practise a muted stroke alone until the hand is relaxed.",
+        "sourceLabel": "Related Academy tab — Johnny Winter · Shuffle run (archived; not this artist’s music)",
+        "lessonId": "johnny-winter-riff-2"
+      },
+      {
+        "title": "Singing pitch",
+        "tuning": "Standard · A",
+        "guidance": "Compare a gently bent note with an unbent target fret; never force the string.",
+        "sourceLabel": "Related Academy tab — Bonnie Raitt · Vocal-style bend phrase (archived; not this artist’s music)",
+        "lessonId": "bonnie-raitt-riff-1"
+      },
+      {
+        "title": "Double-stop clarity",
+        "tuning": "Standard · A",
+        "guidance": "Sound two strings as an isolated dyad and mute neighbouring strings.",
+        "sourceLabel": "Related Academy tab — Bonnie Raitt · Blues double-stop (archived; not this artist’s music)",
+        "lessonId": "bonnie-raitt-riff-3"
+      },
+      {
+        "title": "Groove and release",
+        "tuning": "Open G",
+        "guidance": "Use slow playback to distinguish accented and resting moments; damp at the end.",
+        "sourceLabel": "Related Academy tab — Lightnin’ Hopkins · Syncopated fills and turnaround · excerpt 1 (archived; not this artist’s music)",
+        "lessonId": "lightnin-hopkins-2-excerpt-1"
+      }
+    ],
+    "lessonIds": [
+      "stevie-ray-vaughan-technique-1",
+      "stevie-ray-vaughan-technique-2"
+    ],
+    "studies": [
+      {
+        "title": "Stevie Ray Vaughan · Technique lesson 1: Shuffle muting and singing pitch",
+        "level": "Intermediate",
+        "tuning": "Standard · E",
+        "detail": "Count the shuffle silently; practise a muted stroke alone until the hand is relaxed. Compare a gently bent note with an unbent target fret; never force the string."
+      },
+      {
+        "title": "Stevie Ray Vaughan · Technique lesson 2: Double-stop clarity and groove and release",
+        "level": "Advanced",
+        "tuning": "Standard · A",
+        "detail": "Sound two strings as an isolated dyad and mute neighbouring strings. Use slow playback to distinguish accented and resting moments; damp at the end."
+      }
+    ],
+    "practice": "Work through the two guided lessons below. For bottleneck transfer, keep the guitar in standard round-neck playing position, wear the slide on the pinky and damp toward the nut with the index finger. Study the cited artist primarily as a listening comparison; choose an appropriate tuning for your own instrument.",
+    "alternativeTiers": [
+      "Entry-level S-style solid-body with comfortable action and serviceable single coils.",
+      "Better-set-up S-style electric with stable tuners and a clear neck pickup.",
+      "Performance-grade single-coil instrument; choose tremolo only if you intend to study it.",
+      "Premium or signature S-style electric; prioritise feel and reliability over collectability."
+    ]
+  },
+  {
+    "slug": "peter-green",
+    "name": "Peter Green",
+    "dates": "1946–2020",
+    "style": "British blues revival and melodic electric blues",
+    "region": "London → John Mayall’s Bluesbreakers → Fleetwood Mac",
+    "bio": "Green followed Clapton into the Bluesbreakers and founded Fleetwood Mac in 1967. His early recordings balanced American electric blues roots with an increasingly atmospheric, individual approach to melody.",
+    "sound": "Sparse melodic phrases, sensitive note placement, singing vibrato and subtle tonal changes.",
+    "technique": "Primarily fretted electric guitar. Work on soft attack, accurate pitch and phrasing that leaves room for a singer; in slide study aim for the same clarity rather than a copy of his recorded solos.",
+    "tuning": "Standard for fretted study; Open D is one useful slide adaptation. Do not infer the historic tuning from the Academy exercise.",
+    "guitar": "1959 Gibson Les Paul Standard known as Greeny, later owned by Gary Moore.",
+    "gear": "Two-pickup electric with warm clear tone; Greeny’s unusual middle-position pickup sound is documented, but specialised wiring is not a prerequisite.",
+    "evidence": "See the cited biographies, interviews and instrument documentation. Historical tunings vary by performance.",
+    "facts": "The named instruments describe documented associations, not an exclusive lifetime setup. Practice studies are transferable Academy exercises, not performances, transcriptions or new riffs by this artist.",
+    "avatar": "assets/images/artists/peter-green.webp",
+    "sources": [
+      [
+        "Premier Guitar retrospective",
+        "https://www.premierguitar.com/artists/peter-green-1946-2020"
+      ],
+      [
+        "Vintage Guitar profile",
+        "https://www.vintageguitar.com/30863/2018-readers-choice-awards/"
+      ],
+      [
+        "Greeny instrument history — Gibson",
+        "https://www.gibson.com/en-gb/products/epiphone-kirk-hammett-greeny-1959-les-paul-standard-greeny-burst"
+      ]
+    ],
+    "listen": [
+      [
+        "The Super-Natural",
+        "how sustain and tone give phrases shape"
+      ],
+      [
+        "Need Your Love So Bad",
+        "small melodic gestures between singing lines"
+      ],
+      [
+        "Albatross",
+        "the balance of space and repeated melodic textures"
+      ],
+      [
+        "Black Magic Woman",
+        "the contrast between guitar and voice"
+      ]
+    ],
+    "comparison": {
+      "artist": "gary-moore",
+      "focus": "Compare Green’s economical phrasing and Moore’s later sustained electric sound; their shared guitar history is documented."
+    },
+    "listeningMedia": {
+      "status": "external-recommendations",
+      "cleared": false
+    },
+    "relatedOnly": true,
+    "stage": 4,
+    "era": "Revival and transatlantic blues",
+    "category": "Fretted electric lead",
+    "family": 6,
+    "riffs": [
+      {
+        "title": "Soft attack",
+        "tuning": "Open G",
+        "guidance": "Pick one pitch softly and then firmly; maintain accurate intonation at both volumes.",
+        "sourceLabel": "Related Academy tab — Robert Nighthawk · Space-and-answer phrase (archived; not this artist’s music)",
+        "lessonId": "robert-nighthawk-riff-2"
+      },
+      {
+        "title": "Vibrato centre",
+        "tuning": "Open G",
+        "guidance": "Begin with a straight note and add a slight, even oscillation around the pitch.",
+        "sourceLabel": "Related Academy tab — Earl Hooker · Vibrato control (archived; not this artist’s music)",
+        "lessonId": "earl-hooker-riff-3"
+      },
+      {
+        "title": "Slow phrase ending",
+        "tuning": "Open G",
+        "guidance": "Practise a deliberate release, letting silence become part of the exercise.",
+        "sourceLabel": "Related Academy tab — Robert Nighthawk · Slow turnaround (archived; not this artist’s music)",
+        "lessonId": "robert-nighthawk-riff-4"
+      },
+      {
+        "title": "Minor colour",
+        "tuning": "Open D modal",
+        "guidance": "Compare the isolated fretted minor third with the major third and describe the difference.",
+        "sourceLabel": "Related Academy tab — Ry Cooder · Minor-colour phrase (archived; not this artist’s music)",
+        "lessonId": "ry-cooder-riff-3"
+      }
+    ],
+    "lessonIds": [
+      "peter-green-technique-1",
+      "peter-green-technique-2"
+    ],
+    "studies": [
+      {
+        "title": "Peter Green · Technique lesson 1: Soft attack and vibrato centre",
+        "level": "Intermediate",
+        "tuning": "Open G",
+        "detail": "Pick one pitch softly and then firmly; maintain accurate intonation at both volumes. Begin with a straight note and add a slight, even oscillation around the pitch."
+      },
+      {
+        "title": "Peter Green · Technique lesson 2: Slow phrase ending and minor colour",
+        "level": "Advanced",
+        "tuning": "Open G",
+        "detail": "Practise a deliberate release, letting silence become part of the exercise. Compare the isolated fretted minor third with the major third and describe the difference."
+      }
+    ],
+    "practice": "Work through the two guided lessons below. For bottleneck transfer, keep the guitar in standard round-neck playing position, wear the slide on the pinky and damp toward the nut with the index finger. Study the cited artist primarily as a listening comparison; choose an appropriate tuning for your own instrument.",
+    "alternativeTiers": [
+      "Affordable dual-humbucker solid-body with a comfortable neck.",
+      "Well-set-up LP-style or V-style electric; check weight and balance.",
+      "Performance-grade dual-humbucker guitar with dependable electronics and hardware.",
+      "Premium set-neck or artist-associated model; a vintage instrument is optional, not necessary."
+    ]
+  },
+  {
+    "slug": "rory-gallagher",
+    "name": "Rory Gallagher",
+    "dates": "1948–1995",
+    "style": "Irish blues-rock and acoustic bottleneck",
+    "region": "Ballyshannon and Cork, Ireland → international blues-rock",
+    "bio": "Gallagher led Taste before developing a solo career that combined electric blues-rock with folk and acoustic roots. His energetic live performances also made room for acoustic bottleneck playing on resonator guitar.",
+    "sound": "Strong rhythmic drive, percussive picking, dynamic electric leads and direct acoustic slide articulation.",
+    "technique": "A particularly relevant crossover artist for this Academy: listen to his resonator slide, then compare the attack and volume of his fretted electric playing. Keep the round-neck slide light and accurately positioned.",
+    "tuning": "Standard for electric fretted work. Use Open G or Open D for Academy slide drills; check a particular recording before attributing a tuning.",
+    "guitar": "His main heavily worn Stratocaster was acquired in 1963. His estate documents a 1932 National Triolian resonator, acquired in 1973, used for acoustic slide.",
+    "gear": "A round-neck biscuit resonator is especially useful for the acoustic study; a Strat-style electric suits contrasting amplified phrases.",
+    "evidence": "See the cited biographies, interviews and instrument documentation. Historical tunings vary by performance.",
+    "facts": "The named instruments describe documented associations, not an exclusive lifetime setup. Practice studies are transferable Academy exercises, not performances, transcriptions or new riffs by this artist.",
+    "avatar": "assets/images/artists/rory-gallagher.webp",
+    "sources": [
+      [
+        "Official artist story",
+        "https://rorygallagher.com/story/"
+      ],
+      [
+        "Artist estate — 1932 Triolian resonator",
+        "https://rorygallagher.com/1932-triolian-resonator/"
+      ],
+      [
+        "Official site — Stratocaster history",
+        "https://rorygallagher.com/rory-voted-in-to-vintage-guitar-magazines-hall-of-fame/"
+      ]
+    ],
+    "listen": [
+      [
+        "As the Crow Flies (Irish Tour)",
+        "resonator attack and vocal response"
+      ],
+      [
+        "Tattoo’d Lady",
+        "dynamic electric rhythm and lead contrast"
+      ],
+      [
+        "A Million Miles Away",
+        "long, shaped melodic lines"
+      ],
+      [
+        "Bullfrog Blues (live)",
+        "boogie drive and ensemble dynamics"
+      ]
+    ],
+    "comparison": {
+      "artist": "sam-mitchell",
+      "focus": "Compare acoustic bottleneck clarity and melodic phrasing in two British and Irish blues revival approaches."
+    },
+    "listeningMedia": {
+      "status": "external-recommendations",
+      "cleared": false
+    },
+    "relatedOnly": true,
+    "stage": 4,
+    "era": "Revival and transatlantic blues",
+    "category": "Slide and fretted",
+    "family": 0,
+    "riffs": [
+      {
+        "title": "Metal-body response",
+        "tuning": "Open D",
+        "guidance": "Play an open string, then a lightly stopped string; compare attack and resonance without pressing the slide down.",
+        "sourceLabel": "Related Academy tab — Sam Mitchell · Acoustic bottleneck articulation · excerpt 1 (archived; not this artist’s music)",
+        "lessonId": "sam-mitchell-1-excerpt-1"
+      },
+      {
+        "title": "Pinky slide arrival",
+        "tuning": "Open G",
+        "guidance": "Glide toward an isolated target fret with index damping and stop cleanly.",
+        "sourceLabel": "Related Academy tab — Bukka White · Ragged slide pickup (archived; not this artist’s music)",
+        "lessonId": "bukka-white-riff-2"
+      },
+      {
+        "title": "Thumb pulse",
+        "tuning": "Open G",
+        "guidance": "Alternate a muted and an unmuted bass note, keeping hand movement small.",
+        "sourceLabel": "Related Academy tab — Bukka White · Resonator bass stomp (archived; not this artist’s music)",
+        "lessonId": "bukka-white-riff-1"
+      },
+      {
+        "title": "Electric drive",
+        "tuning": "Standard · E",
+        "guidance": "Switch to the electric sound voice for the archived study and compare attack rather than increasing tempo.",
+        "sourceLabel": "Related Academy tab — Johnny Winter · Shuffle run (archived; not this artist’s music)",
+        "lessonId": "johnny-winter-riff-2"
+      }
+    ],
+    "lessonIds": [
+      "rory-gallagher-technique-1",
+      "rory-gallagher-technique-2"
+    ],
+    "studies": [
+      {
+        "title": "Rory Gallagher · Technique lesson 1: Metal-body response and pinky slide arrival",
+        "level": "Intermediate",
+        "tuning": "Open D",
+        "detail": "Play an open string, then a lightly stopped string; compare attack and resonance without pressing the slide down. Glide toward an isolated target fret with index damping and stop cleanly."
+      },
+      {
+        "title": "Rory Gallagher · Technique lesson 2: Thumb pulse and electric drive",
+        "level": "Advanced",
+        "tuning": "Open G",
+        "detail": "Alternate a muted and an unmuted bass note, keeping hand movement small. Switch to the electric sound voice for the archived study and compare attack rather than increasing tempo."
+      }
+    ],
+    "practice": "Work through the two guided lessons below. For bottleneck transfer, keep the guitar in standard round-neck playing position, wear the slide on the pinky and damp toward the nut with the index finger. Study the cited artist primarily as a listening comparison; choose an appropriate tuning for your own instrument.",
+    "alternativeTiers": [
+      "Entry-level round-neck single-cone or a used instrument with a healthy cone.",
+      "Well-set-up round-neck metal/wood-body biscuit resonator.",
+      "Professional biscuit-bridge resonator with stable cone and neck setup.",
+      "Handcrafted National-style round-neck single cone; a Strat-style electric is a separate electric study choice."
+    ]
+  },
+  {
+    "slug": "gary-moore",
+    "name": "Gary Moore",
+    "dates": "1952–2011",
+    "style": "Irish blues-rock and electric sustain",
+    "region": "Belfast → Irish and British rock → blues-rock solo career",
+    "bio": "Moore played in several rock groups including Skid Row and Thin Lizzy before his solo work expanded into blues-rock. Peter Green supported his early career; Moore later honoured him on Blues for Greeny.",
+    "sound": "Long sustained single notes, clear pitch targets, expressive bends, dynamic crescendos and contrasting bursts of speed.",
+    "technique": "Primarily fretted electric guitar. Study sustain and bend accuracy first; the Academy’s slide version substitutes light target-note glides for physically demanding bends.",
+    "tuning": "Standard is a useful practice tuning. Open G or D is a transfer choice for resonator, not a recording-specific claim.",
+    "guitar": "Gibson Les Paul guitars including Peter Green’s former 1959 Greeny, documented by Gibson; other instruments also appear across his career.",
+    "gear": "Humbucker-equipped guitar, responsive amp and modest overdrive are practical for long-note study. Avoid using excess gain to conceal inaccurate pitch.",
+    "evidence": "See the cited biographies, interviews and instrument documentation. Historical tunings vary by performance.",
+    "facts": "The named instruments describe documented associations, not an exclusive lifetime setup. Practice studies are transferable Academy exercises, not performances, transcriptions or new riffs by this artist.",
+    "avatar": "assets/images/artists/gary-moore.webp",
+    "sources": [
+      [
+        "Official biography",
+        "https://www.gary-moore.com/about/biography.html"
+      ],
+      [
+        "Dictionary of Irish Biography",
+        "https://www.dib.ie/biography/moore-gary-a9879"
+      ],
+      [
+        "Gibson — Greeny history",
+        "https://www.gibson.com/en-gb/products/epiphone-kirk-hammett-greeny-1959-les-paul-standard-greeny-burst"
+      ]
+    ],
+    "listen": [
+      [
+        "Still Got the Blues",
+        "the swell, pitch and decay of a held note"
+      ],
+      [
+        "Parisienne Walkways",
+        "how long sustain carries a melodic idea"
+      ],
+      [
+        "Oh Pretty Woman",
+        "lead responses inside a blues-rock ensemble"
+      ],
+      [
+        "Blues for Greeny (album)",
+        "the relationship between Moore’s phrasing and Green’s repertoire"
+      ]
+    ],
+    "comparison": {
+      "artist": "peter-green",
+      "focus": "Compare the shared Greeny guitar history against their very different control of dynamics and sustain."
+    },
+    "listeningMedia": {
+      "status": "external-recommendations",
+      "cleared": false
+    },
+    "relatedOnly": true,
+    "stage": 4,
+    "era": "Contemporary roots and slide",
+    "category": "Fretted electric lead",
+    "family": 6,
+    "riffs": [
+      {
+        "title": "Sustain control",
+        "tuning": "Open G",
+        "guidance": "Hold a clear note at comfortable volume and listen to decay without adding pressure.",
+        "sourceLabel": "Related Academy tab — Bonnie Raitt · Slide sustain and release (archived; not this artist’s music)",
+        "lessonId": "bonnie-raitt-riff-2"
+      },
+      {
+        "title": "Pitch check",
+        "tuning": "Open G",
+        "guidance": "Approach a target with a small slide and check it against a tuner before adding vibrato.",
+        "sourceLabel": "Related Academy tab — Robert Nighthawk · Upper-register glide (archived; not this artist’s music)",
+        "lessonId": "robert-nighthawk-riff-3"
+      },
+      {
+        "title": "Dynamic build",
+        "tuning": "Standard · E",
+        "guidance": "Repeat a single note with gradually changing attack while keeping volume safe.",
+        "sourceLabel": "Related Academy tab — Johnny Winter · Blues-rock turnaround (archived; not this artist’s music)",
+        "lessonId": "johnny-winter-riff-4"
+      },
+      {
+        "title": "Relaxed quickness",
+        "tuning": "Open G",
+        "guidance": "Use slow playback; focus on a short clean gesture with no tension instead of maximum speed.",
+        "sourceLabel": "Related Academy tab — Earl Hooker · Fast triplet burst (archived; not this artist’s music)",
+        "lessonId": "earl-hooker-riff-2"
+      }
+    ],
+    "lessonIds": [
+      "gary-moore-technique-1",
+      "gary-moore-technique-2"
+    ],
+    "studies": [
+      {
+        "title": "Gary Moore · Technique lesson 1: Sustain control and pitch check",
+        "level": "Intermediate",
+        "tuning": "Open G",
+        "detail": "Hold a clear note at comfortable volume and listen to decay without adding pressure. Approach a target with a small slide and check it against a tuner before adding vibrato."
+      },
+      {
+        "title": "Gary Moore · Technique lesson 2: Dynamic build and relaxed quickness",
+        "level": "Advanced",
+        "tuning": "Standard · E",
+        "detail": "Repeat a single note with gradually changing attack while keeping volume safe. Use slow playback; focus on a short clean gesture with no tension instead of maximum speed."
+      }
+    ],
+    "practice": "Work through the two guided lessons below. For bottleneck transfer, keep the guitar in standard round-neck playing position, wear the slide on the pinky and damp toward the nut with the index finger. Study the cited artist primarily as a listening comparison; choose an appropriate tuning for your own instrument.",
+    "alternativeTiers": [
+      "Affordable dual-humbucker solid-body with a comfortable neck.",
+      "Well-set-up LP-style or V-style electric; check weight and balance.",
+      "Performance-grade dual-humbucker guitar with dependable electronics and hardware.",
+      "Premium set-neck or artist-associated model; a vintage instrument is optional, not necessary."
+    ]
+  },
+  {
+    "slug": "albert-king",
+    "name": "Albert King",
+    "dates": "1923–1992",
+    "style": "Memphis soul-blues and expressive bending",
+    "region": "Mississippi and Arkansas → St Louis → Memphis",
+    "bio": "Born Albert Nelson in Mississippi, King established a major career in electric blues and reached a broad audience through Stax. His forceful, spacious guitar voice profoundly influenced later electric players.",
+    "sound": "Large expressive pitch bends, emphatic attacks, repeated single-note ideas and spacious exchanges with the soul-blues band.",
+    "technique": "Left-handed, often playing guitars with string order inverted. His unusually wide bends came from a distinct physical setup. Learn pitch recognition and economical phrasing; do not copy extreme bends on heavy strings.",
+    "tuning": "Unusual tunings and reversed string order are associated with King; sources vary across recordings. Use standard for fretted ear training or Open G/D for a safe slide comparison.",
+    "guitar": "Gibson Flying V and other V-shaped electric instruments; the Rock Hall describes his upside-down left-handed guitar approach.",
+    "gear": "Comfortable solid-body electric; the body shape is not necessary to learn the phrasing. A resonator can explore continuous pitch without reproducing his setup.",
+    "evidence": "See the cited biographies, interviews and instrument documentation. Historical tunings vary by performance.",
+    "facts": "The named instruments describe documented associations, not an exclusive lifetime setup. Practice studies are transferable Academy exercises, not performances, transcriptions or new riffs by this artist.",
+    "avatar": "assets/images/artists/albert-king.webp",
+    "sources": [
+      [
+        "Encyclopedia of Arkansas",
+        "https://encyclopediaofarkansas.net/entries/albert-king-617/"
+      ],
+      [
+        "Memphis Music Hall of Fame",
+        "https://memphismusichalloffame.com/inductee/albertking/"
+      ],
+      [
+        "Rock Hall induction essay — guitar and influence",
+        "https://rockhall.com/wp-content/uploads/2024/03/Albert_King_2013.pdf"
+      ]
+    ],
+    "listen": [
+      [
+        "Born Under a Bad Sign",
+        "the space around vocal and guitar answers"
+      ],
+      [
+        "Crosscut Saw",
+        "the relationship between the rhythm section and lead accents"
+      ],
+      [
+        "As the Years Go Passing By",
+        "sustained pitch and patient phrasing"
+      ],
+      [
+        "Blues Power",
+        "large dynamic and expressive contrasts"
+      ]
+    ],
+    "comparison": {
+      "artist": "stevie-ray-vaughan",
+      "focus": "Hear Albert’s measured single-note answers and compare Vaughan’s Texas interpretation and more aggressive rhythmic attack."
+    },
+    "listeningMedia": {
+      "status": "external-recommendations",
+      "cleared": false
+    },
+    "relatedOnly": true,
+    "stage": 4,
+    "era": "Post-war electric blues",
+    "category": "Fretted electric lead",
+    "family": 6,
+    "riffs": [
+      {
+        "title": "Target ear",
+        "tuning": "Standard · A",
+        "guidance": "Compare an unaltered note with an adjacent higher fret before attempting a gentle bend.",
+        "sourceLabel": "Related Academy tab — Bonnie Raitt · Vocal-style bend phrase (archived; not this artist’s music)",
+        "lessonId": "bonnie-raitt-riff-1"
+      },
+      {
+        "title": "Slide transfer",
+        "tuning": "Open G",
+        "guidance": "Move a slide lightly into a single target note instead of forcing a wide string bend.",
+        "sourceLabel": "Related Academy tab — Robert Nighthawk · Upper-register glide (archived; not this artist’s music)",
+        "lessonId": "robert-nighthawk-riff-3"
+      },
+      {
+        "title": "Room after a note",
+        "tuning": "Open G",
+        "guidance": "Mute the string and count a silent breath before repeating.",
+        "sourceLabel": "Related Academy tab — Robert Nighthawk · Space-and-answer phrase (archived; not this artist’s music)",
+        "lessonId": "robert-nighthawk-riff-2"
+      },
+      {
+        "title": "Band awareness",
+        "tuning": "Open G",
+        "guidance": "Tap a steady pulse while using the archived study’s accents to notice rhythmic space.",
+        "sourceLabel": "Related Academy tab — Muddy Waters · Shuffle pulse and slide punctuation · excerpt 2 (archived; not this artist’s music)",
+        "lessonId": "muddy-waters-2-excerpt-2"
+      }
+    ],
+    "lessonIds": [
+      "albert-king-technique-1",
+      "albert-king-technique-2"
+    ],
+    "studies": [
+      {
+        "title": "Albert King · Technique lesson 1: Target ear and slide transfer",
+        "level": "Intermediate",
+        "tuning": "Standard · A",
+        "detail": "Compare an unaltered note with an adjacent higher fret before attempting a gentle bend. Move a slide lightly into a single target note instead of forcing a wide string bend."
+      },
+      {
+        "title": "Albert King · Technique lesson 2: Room after a note and band awareness",
+        "level": "Advanced",
+        "tuning": "Open G",
+        "detail": "Mute the string and count a silent breath before repeating. Tap a steady pulse while using the archived study’s accents to notice rhythmic space."
+      }
+    ],
+    "practice": "Work through the two guided lessons below. For bottleneck transfer, keep the guitar in standard round-neck playing position, wear the slide on the pinky and damp toward the nut with the index finger. Study the cited artist primarily as a listening comparison; choose an appropriate tuning for your own instrument.",
+    "alternativeTiers": [
+      "Affordable dual-humbucker solid-body with a comfortable neck.",
+      "Well-set-up LP-style or V-style electric; check weight and balance.",
+      "Performance-grade dual-humbucker guitar with dependable electronics and hardware.",
+      "Premium V-style electric or other comfortable solid-body; do not replicate his inverted string setup just to learn his phrasing."
+    ]
+  },
+  {
+    "slug": "freddie-king",
+    "name": "Freddie King",
+    "dates": "1934–1976",
+    "style": "Texas-born Chicago electric blues and instrumentals",
+    "region": "Gilmer, Texas → Chicago West Side → international blues-rock audiences",
+    "bio": "King moved from Texas to Chicago and built a reputation through powerful vocals and guitar. His instrumentals crossed over to rock musicians in the 1960s, especially in Britain.",
+    "sound": "Bright attack from thumb-and-finger picking, strong shuffle feel, memorable instrumental themes and commanding lead tone.",
+    "technique": "Fretted lead guitarist; the thumbpick and metal fingerpick technique is documented. Begin with a comfortable thumb and finger or ordinary plectrum; keep attack even and unused strings quiet.",
+    "tuning": "Standard tuning for fretted work; Open G is an optional bottleneck transfer rather than an asserted historical tuning.",
+    "guitar": "Gibson ES-345 is documented in later playing; early Les Paul association is also well known.",
+    "gear": "Semi-hollow or solid-body humbucker electric provides a practical comparison; attack and muting matter more than copying his equipment.",
+    "evidence": "See the cited biographies, interviews and instrument documentation. Historical tunings vary by performance.",
+    "facts": "The named instruments describe documented associations, not an exclusive lifetime setup. Practice studies are transferable Academy exercises, not performances, transcriptions or new riffs by this artist.",
+    "avatar": "assets/images/artists/freddie-king.webp",
+    "sources": [
+      [
+        "Texas State Historical Association",
+        "https://www.tshaonline.org/handbook/entries/king-freddie"
+      ],
+      [
+        "Rock Hall induction essay",
+        "https://rockhall.com/wp-content/uploads/2024/03/Freddie_King_2012.pdf"
+      ],
+      [
+        "Vintage Guitar — ES-345 and pick technique",
+        "https://www.vintageguitar.com/33064/freddie-kings-gibson-es-345-keeps-on-playin/"
+      ]
+    ],
+    "listen": [
+      [
+        "Hide Away",
+        "the precision of instrumental articulation"
+      ],
+      [
+        "San-Ho-Zay",
+        "strong rhythmic punctuation"
+      ],
+      [
+        "Have You Ever Loved a Woman",
+        "guitar response to the vocal"
+      ],
+      [
+        "Going Down",
+        "the force of ensemble accents"
+      ]
+    ],
+    "comparison": {
+      "artist": "eric-clapton",
+      "focus": "Compare instrumental attack, timing and vocal answers between King and the British blues revival."
+    },
+    "listeningMedia": {
+      "status": "external-recommendations",
+      "cleared": false
+    },
+    "relatedOnly": true,
+    "stage": 4,
+    "era": "Post-war electric blues",
+    "category": "Fretted electric lead",
+    "family": 6,
+    "riffs": [
+      {
+        "title": "Thumb and finger contrast",
+        "tuning": "Standard · E",
+        "guidance": "On a single string compare one thumb stroke with one finger stroke; keep the attacks balanced.",
+        "sourceLabel": "Related Academy tab — Charley Patton · Delta bass-and-chord pulse (archived; not this artist’s music)",
+        "lessonId": "charley-patton-riff-1"
+      },
+      {
+        "title": "Shuffle accents",
+        "tuning": "Standard · E",
+        "guidance": "Use muted strings alone to feel the swing before trying the related study.",
+        "sourceLabel": "Related Academy tab — Johnny Winter · Shuffle run (archived; not this artist’s music)",
+        "lessonId": "johnny-winter-riff-2"
+      },
+      {
+        "title": "Turnaround awareness",
+        "tuning": "Standard · E",
+        "guidance": "Identify the last phrase’s end in the archived tab, then practise stopping a single note in time.",
+        "sourceLabel": "Related Academy tab — Robert Johnson · Turnaround with bass walk (archived; not this artist’s music)",
+        "lessonId": "robert-johnson-riff-4"
+      },
+      {
+        "title": "Lead response",
+        "tuning": "Open G",
+        "guidance": "Play a short isolated tone, pause and listen for the empty space a vocalist could occupy.",
+        "sourceLabel": "Related Academy tab — Muddy Waters · Call-and-response slide phrases · excerpt 1 (archived; not this artist’s music)",
+        "lessonId": "muddy-waters-1-excerpt-1"
+      }
+    ],
+    "lessonIds": [
+      "freddie-king-technique-1",
+      "freddie-king-technique-2"
+    ],
+    "studies": [
+      {
+        "title": "Freddie King · Technique lesson 1: Thumb and finger contrast and shuffle accents",
+        "level": "Intermediate",
+        "tuning": "Standard · E",
+        "detail": "On a single string compare one thumb stroke with one finger stroke; keep the attacks balanced. Use muted strings alone to feel the swing before trying the related study."
+      },
+      {
+        "title": "Freddie King · Technique lesson 2: Turnaround awareness and lead response",
+        "level": "Advanced",
+        "tuning": "Standard · E",
+        "detail": "Identify the last phrase’s end in the archived tab, then practise stopping a single note in time. Play a short isolated tone, pause and listen for the empty space a vocalist could occupy."
+      }
+    ],
+    "practice": "Work through the two guided lessons below. For bottleneck transfer, keep the guitar in standard round-neck playing position, wear the slide on the pinky and damp toward the nut with the index finger. Study the cited artist primarily as a listening comparison; choose an appropriate tuning for your own instrument.",
+    "alternativeTiers": [
+      "Entry-level solid-body with warm pickup sound; used semi-hollow if available.",
+      "ES-style semi-hollow with comfortable setup and stable electronics.",
+      "Stage-grade semi-hollow with reliable hardware and managed feedback.",
+      "Premium ES-style electric or artist-associated Lucille-type instrument."
+    ]
+  },
+  {
+    "slug": "buddy-guy",
+    "name": "Buddy Guy",
+    "dates": "1936–",
+    "style": "Chicago West Side electric blues",
+    "region": "Lettsworth, Louisiana → Baton Rouge → Chicago",
+    "bio": "Guy developed in Louisiana before becoming a Chicago club and recording artist. His performances combined the city’s amplified blues vocabulary with theatrical dynamics and passionate singing, influencing generations of electric guitarists.",
+    "sound": "Explosive shifts in volume and intensity, conversational single-note leads, wide pitch movement and energetic showmanship.",
+    "technique": "Primarily fretted lead guitar. Study the contrast between a softly picked note and a harder attack, without using excessive amplifier volume or physical tension.",
+    "tuning": "Standard tuning for study; slide transfer in Open G uses the same principle of controlled dynamics, not the same fingering or historical tuning.",
+    "guitar": "Long association with Fender Stratocaster guitars, including his polka-dot signature models.",
+    "gear": "A clean-to-crunch single-coil electric suits his broad dynamic contrasts; a resonator’s touch-sensitive acoustic response is a useful comparison.",
+    "evidence": "See the cited biographies, interviews and instrument documentation. Historical tunings vary by performance.",
+    "facts": "The named instruments describe documented associations, not an exclusive lifetime setup. Practice studies are transferable Academy exercises, not performances, transcriptions or new riffs by this artist.",
+    "avatar": "assets/images/artists/buddy-guy.webp",
+    "sources": [
+      [
+        "Buddy Guy’s Legends — biography",
+        "https://buddyguy.com/buddy-guy/"
+      ],
+      [
+        "Mississippi Blues Trail",
+        "https://msbluestrail.org/blues-trail-markers/buddy-guy"
+      ],
+      [
+        "Fender signature guitar documentation",
+        "https://www.fender.com/articles/instruments/artist-signature-specs-buddy-guy-standard-stratocaster"
+      ]
+    ],
+    "listen": [
+      [
+        "Stone Crazy",
+        "the movement from restraint to intensity"
+      ],
+      [
+        "Damn Right, I’ve Got the Blues",
+        "vocal-answer phrasing"
+      ],
+      [
+        "Feels Like Rain",
+        "the space around the sound"
+      ],
+      [
+        "Five Long Years",
+        "contrasting quiet and strong attacks"
+      ]
+    ],
+    "comparison": {
+      "artist": "muddy-waters",
+      "focus": "Compare band call-and-response in Chicago with Guy’s more volatile changes in intensity."
+    },
+    "listeningMedia": {
+      "status": "external-recommendations",
+      "cleared": false
+    },
+    "relatedOnly": true,
+    "stage": 4,
+    "era": "Post-war electric blues",
+    "category": "Fretted electric lead",
+    "family": 6,
+    "riffs": [
+      {
+        "title": "Dynamic range",
+        "tuning": "Open G",
+        "guidance": "Play a single pitch softly and moderately loudly at safe volume; record the two attacks.",
+        "sourceLabel": "Related Academy tab — John Lee Hooker · Riff variations and dynamics · excerpt 1 (archived; not this artist’s music)",
+        "lessonId": "john-lee-hooker-2-excerpt-1"
+      },
+      {
+        "title": "Intentional space",
+        "tuning": "Open G",
+        "guidance": "Mute fully before leaving a deliberate rest.",
+        "sourceLabel": "Related Academy tab — Robert Nighthawk · Space-and-answer phrase (archived; not this artist’s music)",
+        "lessonId": "robert-nighthawk-riff-2"
+      },
+      {
+        "title": "Strong articulation",
+        "tuning": "Open G",
+        "guidance": "Use the archived study slowly and keep the fretting/picking hands relaxed between accents.",
+        "sourceLabel": "Related Academy tab — J.B. Hutto · Aggressive slide shout (archived; not this artist’s music)",
+        "lessonId": "jb-hutto-riff-1"
+      },
+      {
+        "title": "Vocal response",
+        "tuning": "Open G",
+        "guidance": "Sing or hum a single target pitch, then match it on the guitar by ear.",
+        "sourceLabel": "Related Academy tab — Muddy Waters · Call-and-response slide phrases · excerpt 2 (archived; not this artist’s music)",
+        "lessonId": "muddy-waters-1-excerpt-2"
+      }
+    ],
+    "lessonIds": [
+      "buddy-guy-technique-1",
+      "buddy-guy-technique-2"
+    ],
+    "studies": [
+      {
+        "title": "Buddy Guy · Technique lesson 1: Dynamic range and intentional space",
+        "level": "Intermediate",
+        "tuning": "Open G",
+        "detail": "Play a single pitch softly and moderately loudly at safe volume; record the two attacks. Mute fully before leaving a deliberate rest."
+      },
+      {
+        "title": "Buddy Guy · Technique lesson 2: Strong articulation and vocal response",
+        "level": "Advanced",
+        "tuning": "Open G",
+        "detail": "Use the archived study slowly and keep the fretting/picking hands relaxed between accents. Sing or hum a single target pitch, then match it on the guitar by ear."
+      }
+    ],
+    "practice": "Work through the two guided lessons below. For bottleneck transfer, keep the guitar in standard round-neck playing position, wear the slide on the pinky and damp toward the nut with the index finger. Study the cited artist primarily as a listening comparison; choose an appropriate tuning for your own instrument.",
+    "alternativeTiers": [
+      "Entry-level S-style solid-body with comfortable action and serviceable single coils.",
+      "Better-set-up S-style electric with stable tuners and a clear neck pickup.",
+      "Performance-grade single-coil instrument; choose tremolo only if you intend to study it.",
+      "Premium or signature S-style electric; prioritise feel and reliability over collectability."
+    ]
+  },
+  {
+    "slug": "bb-king",
+    "name": "B.B. King",
+    "dates": "1925–2015",
+    "style": "Mississippi-born electric blues and vocal lead phrasing",
+    "region": "Mississippi Delta → Memphis → worldwide",
+    "bio": "Riley King developed in Mississippi and Memphis, where his radio work helped establish the name B.B. King. His career made the electric blues a worldwide language, with a particularly recognisable voice and guitar dialogue.",
+    "sound": "Economical single-note phrasing, articulate vibrato, carefully shaped bends and guitar responses that often sit between vocal lines.",
+    "technique": "Fretted guitar, not primarily bottleneck. His distinctive hand vibrato is unlike slide vibrato; the transferable objective is a stable pitch centre and clean, expressive release.",
+    "tuning": "Standard tuning is the starting point for fretted study; open-tuned slide exercises are comparisons only.",
+    "guitar": "Gibson ES instruments named Lucille, including his signature model based on the ES family.",
+    "gear": "A semi-hollow style electric with a clear, round tone is useful; the lesson works on any guitar.",
+    "evidence": "See the cited biographies, interviews and instrument documentation. Historical tunings vary by performance.",
+    "facts": "The named instruments describe documented associations, not an exclusive lifetime setup. Practice studies are transferable Academy exercises, not performances, transcriptions or new riffs by this artist.",
+    "avatar": "assets/images/artists/bb-king.webp",
+    "sources": [
+      [
+        "National Endowment for the Arts — biography",
+        "https://www.arts.gov/honors/heritage/riley-bb-king"
+      ],
+      [
+        "Polar Music Prize — style and career",
+        "https://www.polarmusicprize.org/laureates/b-b-king/"
+      ],
+      [
+        "Gibson / Epiphone — Lucille history",
+        "https://www.gibson.com/en-gb/products/epiphone-b-b-king-lucille-ebony"
+      ]
+    ],
+    "listen": [
+      [
+        "The Thrill Is Gone",
+        "the balance between long notes and silence"
+      ],
+      [
+        "Every Day I Have the Blues",
+        "the relationship between voice and guitar"
+      ],
+      [
+        "Sweet Little Angel",
+        "the shape of vocal responses"
+      ],
+      [
+        "How Blue Can You Get",
+        "timing and dynamic emphasis"
+      ]
+    ],
+    "comparison": {
+      "artist": "bukka-white",
+      "focus": "Trace King’s documented family link to Bukka White and contrast fretted electric vibrato with resonator bottleneck."
+    },
+    "listeningMedia": {
+      "status": "external-recommendations",
+      "cleared": false
+    },
+    "relatedOnly": true,
+    "stage": 4,
+    "era": "Post-war electric blues",
+    "category": "Fretted electric lead",
+    "family": 6,
+    "riffs": [
+      {
+        "title": "Pitch centre",
+        "tuning": "Open G",
+        "guidance": "Play a steady fretted pitch; hold it through a complete decay without adding vibrato.",
+        "sourceLabel": "Related Academy tab — Earl Hooker · Vibrato control (archived; not this artist’s music)",
+        "lessonId": "earl-hooker-riff-3"
+      },
+      {
+        "title": "Answer with silence",
+        "tuning": "Open G",
+        "guidance": "Leave a clear pause after an expressive single note before sounding the next.",
+        "sourceLabel": "Related Academy tab — Robert Nighthawk · Space-and-answer phrase (archived; not this artist’s music)",
+        "lessonId": "robert-nighthawk-riff-2"
+      },
+      {
+        "title": "Gentle bend",
+        "tuning": "Standard · A",
+        "guidance": "Match a bent or glided note to a reference note in comfortable range.",
+        "sourceLabel": "Related Academy tab — Bonnie Raitt · Vocal-style bend phrase (archived; not this artist’s music)",
+        "lessonId": "bonnie-raitt-riff-1"
+      },
+      {
+        "title": "Vocal contour",
+        "tuning": "Open G",
+        "guidance": "Listen to a vocal inflection and describe its direction; use an isolated pitch glide to explore the contour.",
+        "sourceLabel": "Related Academy tab — Robert Nighthawk · Singing slide line (archived; not this artist’s music)",
+        "lessonId": "robert-nighthawk-riff-1"
+      }
+    ],
+    "lessonIds": [
+      "bb-king-technique-1",
+      "bb-king-technique-2"
+    ],
+    "studies": [
+      {
+        "title": "B.B. King · Technique lesson 1: Pitch centre and answer with silence",
+        "level": "Intermediate",
+        "tuning": "Open G",
+        "detail": "Play a steady fretted pitch; hold it through a complete decay without adding vibrato. Leave a clear pause after an expressive single note before sounding the next."
+      },
+      {
+        "title": "B.B. King · Technique lesson 2: Gentle bend and vocal contour",
+        "level": "Advanced",
+        "tuning": "Standard · A",
+        "detail": "Match a bent or glided note to a reference note in comfortable range. Listen to a vocal inflection and describe its direction; use an isolated pitch glide to explore the contour."
+      }
+    ],
+    "practice": "Work through the two guided lessons below. For bottleneck transfer, keep the guitar in standard round-neck playing position, wear the slide on the pinky and damp toward the nut with the index finger. Study the cited artist primarily as a listening comparison; choose an appropriate tuning for your own instrument.",
+    "alternativeTiers": [
+      "Entry-level solid-body with warm pickup sound; used semi-hollow if available.",
+      "ES-style semi-hollow with comfortable setup and stable electronics.",
+      "Stage-grade semi-hollow with reliable hardware and managed feedback.",
+      "Premium ES-style electric or artist-associated Lucille-type instrument."
+    ]
+  },
+  {
+    "slug": "taj-mahal",
+    "name": "Taj Mahal",
+    "dates": "1942–",
+    "style": "Roots blues, acoustic slide and global traditions",
+    "region": "Born in New York; Massachusetts upbringing → California → global roots traditions",
+    "bio": "Henry St. Claire Fredericks became known as Taj Mahal, drawing on blues, Caribbean family heritage and African diasporic traditions. His recordings brought rural acoustic styles, electric blues and a widening range of global musical influences into conversation.",
+    "sound": "Thumb-led acoustic rhythm, relaxed vocal delivery, resonator colour, ensemble groove and an unusually broad roots vocabulary.",
+    "technique": "Multi-instrumentalist with acoustic and electric blues techniques, including real slide playing. Compare thumb pulse, damped notes and sustained bottleneck voices with percussion and voice.",
+    "tuning": "Uses a range of instruments and tunings; Open G and Open D are the Academy’s practical starting choices for acoustic bottleneck rather than an attempt to catalogue every tuning he used.",
+    "guitar": "Acoustic and electric guitars, 12-string instruments, banjo and resonators. A 2025 interview documents Regal and Recording King RM-991 tricones among his touring instruments.",
+    "gear": "Explore the tricone’s smooth ringing sustain and a small-body acoustic’s dry pulse. His diverse sound is not tied to one guitar.",
+    "evidence": "See the cited biographies, interviews and instrument documentation. Historical tunings vary by performance.",
+    "facts": "The named instruments describe documented associations, not an exclusive lifetime setup. Practice studies are transferable Academy exercises, not performances, transcriptions or new riffs by this artist.",
+    "avatar": "assets/images/artists/taj-mahal.webp",
+    "sources": [
+      [
+        "NAMM oral history interview",
+        "https://www.namm.org/library/oral-history/taj-mahal"
+      ],
+      [
+        "Concord — artist biography",
+        "https://concord.com/artist/taj-mahal/"
+      ],
+      [
+        "Acoustic Guitar — touring guitars and tricones",
+        "https://acousticguitar.com/taj-mahal-and-keb-mo-reunite-to-channel-tradition-tone-and-spirit-into-a-sound-all-their-own/"
+      ],
+      [
+        "Guitar Player interview — 12-string and slide",
+        "https://www.guitarplayer.com/players/taj-mahal-part-2"
+      ]
+    ],
+    "listen": [
+      [
+        "Statesboro Blues",
+        "how acoustic roots vocabulary is adapted to an ensemble"
+      ],
+      [
+        "Leaving Trunk",
+        "the relationship between the groove and vocal delivery"
+      ],
+      [
+        "Fishin’ Blues",
+        "the relaxed pulse and acoustic articulation"
+      ],
+      [
+        "Corinna",
+        "the guitar and vocal relationship"
+      ]
+    ],
+    "comparison": {
+      "artist": "ry-cooder",
+      "focus": "Compare acoustic roots and international musical curiosity, especially how slide tone interacts with a steady pulse."
+    },
+    "listeningMedia": {
+      "status": "external-recommendations",
+      "cleared": false
+    },
+    "relatedOnly": true,
+    "stage": 4,
+    "era": "Revival and transatlantic blues",
+    "category": "Slide and fretted",
+    "family": 2,
+    "riffs": [
+      {
+        "title": "Thumb pulse",
+        "tuning": "Open G",
+        "guidance": "Practise alternating isolated bass strings with a relaxed thumb, keeping volume matched.",
+        "sourceLabel": "Related Academy tab — Lightnin’ Hopkins · Thumb-led Texas pulse · excerpt 1 (archived; not this artist’s music)",
+        "lessonId": "lightnin-hopkins-1-excerpt-1"
+      },
+      {
+        "title": "Tricone sustain",
+        "tuning": "Open D",
+        "guidance": "Select the tricone sound in the related open-D guide; compare light single-note release.",
+        "sourceLabel": "Related Academy tab — Ry Cooder · Resonator melody over drone (archived; not this artist’s music)",
+        "lessonId": "ry-cooder-riff-1"
+      },
+      {
+        "title": "Bottleneck clarity",
+        "tuning": "Open D",
+        "guidance": "Mute behind the slide on the nut side while landing above the fretwire.",
+        "sourceLabel": "Related Academy tab — Sam Mitchell · Acoustic bottleneck articulation · excerpt 2 (archived; not this artist’s music)",
+        "lessonId": "sam-mitchell-1-excerpt-2"
+      },
+      {
+        "title": "Acoustic dynamics",
+        "tuning": "Open D",
+        "guidance": "Play one open note with thumb and finger separately; let each decay before repeating.",
+        "sourceLabel": "Related Academy tab — Blind Willie Johnson · Alternating bass hymn pulse (archived; not this artist’s music)",
+        "lessonId": "blind-willie-johnson-riff-3"
+      }
+    ],
+    "lessonIds": [
+      "taj-mahal-technique-1",
+      "taj-mahal-technique-2"
+    ],
+    "studies": [
+      {
+        "title": "Taj Mahal · Technique lesson 1: Thumb pulse and tricone sustain",
+        "level": "Intermediate",
+        "tuning": "Open G",
+        "detail": "Practise alternating isolated bass strings with a relaxed thumb, keeping volume matched. Select the tricone sound in the related open-D guide; compare light single-note release."
+      },
+      {
+        "title": "Taj Mahal · Technique lesson 2: Bottleneck clarity and acoustic dynamics",
+        "level": "Advanced",
+        "tuning": "Open D",
+        "detail": "Mute behind the slide on the nut side while landing above the fretwire. Play one open note with thumb and finger separately; let each decay before repeating."
+      }
+    ],
+    "practice": "Work through the two guided lessons below. For bottleneck transfer, keep the guitar in standard round-neck playing position, wear the slide on the pinky and damp toward the nut with the index finger. Study the cited artist primarily as a listening comparison; choose an appropriate tuning for your own instrument.",
+    "alternativeTiers": [
+      "Used tricone if available; a small six-string acoustic is an affordable alternative.",
+      "Round-neck tricone where budget permits; inspect cone and neck condition.",
+      "Stage/recording-grade metal-body tricone, with accessible string action.",
+      "Handcrafted tricone; select 12-string or parlour acoustic separately for different textures."
+    ]
+  },
+  {
+    "slug": "joe-bonamassa",
+    "name": "Joe Bonamassa",
+    "dates": "1977–",
+    "style": "Contemporary blues-rock and electric guitar revival",
+    "region": "Upstate New York → international blues-rock",
+    "bio": "Bonamassa began performing young and released his first studio album in 2000. He brought British blues-rock influences together with a growing appreciation of foundational American blues and has supported blues education and artists through his work.",
+    "sound": "Broad sustaining electric tone, articulate repeated ideas, dynamic runs and contrasts between polished acoustic and amplified performances.",
+    "technique": "Primarily fretted lead guitar. Practise clean pitch, measured articulation and dynamics at slow speed before studying fast lines. The resonator adaptation is deliberately more economical.",
+    "tuning": "Standard tuning for these fretted studies; Open G/D used for separate slide exercises. No claim that all his tracks share a tuning.",
+    "guitar": "Many vintage guitars; especially associated with Gibson Les Paul instruments, including 1959 examples, and other solid-body electrics.",
+    "gear": "Humbucker-equipped solid-body and responsive gain staging; start with less overdrive to hear intonation. An acoustic is useful for touch study.",
+    "evidence": "See the cited biographies, interviews and instrument documentation. Historical tunings vary by performance.",
+    "facts": "The named instruments describe documented associations, not an exclusive lifetime setup. Practice studies are transferable Academy exercises, not performances, transcriptions or new riffs by this artist.",
+    "avatar": "assets/images/artists/joe-bonamassa.webp",
+    "sources": [
+      [
+        "Official artist biography and influences",
+        "https://jbonamassa.com/bonamassas-journey-to-becoming-a-leading-blues-player/"
+      ],
+      [
+        "Artist interview — Gibson guitar greats",
+        "https://jbonamassa.com/features/2016/gibson-guitar-greats/"
+      ],
+      [
+        "Gibson artist series — guitar collection",
+        "https://www.gibson.com/blogs/gibson-tv/murphy-lab-artist-series-joe-bonamassa"
+      ]
+    ],
+    "listen": [
+      [
+        "Sloe Gin",
+        "the shaping of long phrases"
+      ],
+      [
+        "Driving Towards the Daylight",
+        "how a lead line is spaced against the backing"
+      ],
+      [
+        "The Ballad of John Henry",
+        "the contrast between rhythm and lead articulation"
+      ],
+      [
+        "Blues Deluxe",
+        "dynamic variation and sustain"
+      ]
+    ],
+    "comparison": {
+      "artist": "eric-clapton",
+      "focus": "Compare the British blues-rock influence in Bonamassa’s music with Clapton’s original revival-era role."
+    },
+    "listeningMedia": {
+      "status": "external-recommendations",
+      "cleared": false
+    },
+    "relatedOnly": true,
+    "stage": 4,
+    "era": "Contemporary roots and slide",
+    "category": "Fretted electric lead",
+    "family": 6,
+    "riffs": [
+      {
+        "title": "Measured sustain",
+        "tuning": "Open G",
+        "guidance": "Hold a single note, checking pitch before increasing gain or vibrato.",
+        "sourceLabel": "Related Academy tab — Bonnie Raitt · Slide sustain and release (archived; not this artist’s music)",
+        "lessonId": "bonnie-raitt-riff-2"
+      },
+      {
+        "title": "Clean faster attack",
+        "tuning": "Open G",
+        "guidance": "Use reduced tempo on the existing guide, focusing on relaxation between attacks.",
+        "sourceLabel": "Related Academy tab — Earl Hooker · Fast triplet burst (archived; not this artist’s music)",
+        "lessonId": "earl-hooker-riff-2"
+      },
+      {
+        "title": "Pickup and touch",
+        "tuning": "Standard · E",
+        "guidance": "Change the attack of one note before changing equipment; compare the sound.",
+        "sourceLabel": "Related Academy tab — Johnny Winter · Shuffle run (archived; not this artist’s music)",
+        "lessonId": "johnny-winter-riff-2"
+      },
+      {
+        "title": "Purposeful ending",
+        "tuning": "Standard · E",
+        "guidance": "Stop one sustained note deliberately, then let a silent count pass.",
+        "sourceLabel": "Related Academy tab — Johnny Winter · Blues-rock turnaround (archived; not this artist’s music)",
+        "lessonId": "johnny-winter-riff-4"
+      }
+    ],
+    "lessonIds": [
+      "joe-bonamassa-technique-1",
+      "joe-bonamassa-technique-2"
+    ],
+    "studies": [
+      {
+        "title": "Joe Bonamassa · Technique lesson 1: Measured sustain and clean faster attack",
+        "level": "Intermediate",
+        "tuning": "Open G",
+        "detail": "Hold a single note, checking pitch before increasing gain or vibrato. Use reduced tempo on the existing guide, focusing on relaxation between attacks."
+      },
+      {
+        "title": "Joe Bonamassa · Technique lesson 2: Pickup and touch and purposeful ending",
+        "level": "Advanced",
+        "tuning": "Standard · E",
+        "detail": "Change the attack of one note before changing equipment; compare the sound. Stop one sustained note deliberately, then let a silent count pass."
+      }
+    ],
+    "practice": "Work through the two guided lessons below. For bottleneck transfer, keep the guitar in standard round-neck playing position, wear the slide on the pinky and damp toward the nut with the index finger. Study the cited artist primarily as a listening comparison; choose an appropriate tuning for your own instrument.",
+    "alternativeTiers": [
+      "Affordable dual-humbucker solid-body with a comfortable neck.",
+      "Well-set-up LP-style or V-style electric; check weight and balance.",
+      "Performance-grade dual-humbucker guitar with dependable electronics and hardware.",
+      "Premium set-neck or artist-associated model; a vintage instrument is optional, not necessary."
+    ]
+  },
+  {
+    "slug": "john-mayer",
+    "name": "John Mayer",
+    "dates": "1977–",
+    "style": "Contemporary blues-influenced pop and electric roots",
+    "region": "Connecticut and Boston → contemporary American blues-influenced recording",
+    "bio": "Mayer studied at Berklee and developed a career spanning pop songwriting and electric guitar. His early blues interest came in part from Stevie Ray Vaughan; the John Mayer Trio made his electric blues vocabulary particularly visible.",
+    "sound": "Smooth dynamics, restrained single-note phrasing, clean chord voicings and rhythm-lead integration.",
+    "technique": "Primarily a fretted guitarist rather than a bottleneck specialist. Develop selective muting, a light attack and clear chord-tone awareness. Use the resonator for pitch and sustain comparisons.",
+    "tuning": "Standard tuning is a useful starting point. Some recordings use other setups, so treat Open G/D in this Academy as an adaptation.",
+    "guitar": "Known for Stratocaster-style single-coil instruments; PRS released his signature Silver Sky in 2018.",
+    "gear": "Clean single-coil electric tone with manageable volume. A well-set-up affordable guitar can teach the same articulation.",
+    "evidence": "See the cited biographies, interviews and instrument documentation. Historical tunings vary by performance.",
+    "facts": "The named instruments describe documented associations, not an exclusive lifetime setup. Practice studies are transferable Academy exercises, not performances, transcriptions or new riffs by this artist.",
+    "avatar": "assets/images/artists/john-mayer.webp",
+    "sources": [
+      [
+        "Berklee alumni biography",
+        "https://college.berklee.edu/alumni/people/john-mayer"
+      ],
+      [
+        "PRS Silver Sky announcement",
+        "https://uk.prsguitars.com/news/story/prs_guitars_announces_new_john_mayer_signature_model_the_silver_sky"
+      ],
+      [
+        "Artist interview on blues identity",
+        "https://www.guitarworld.com/news/john-mayer-i-dont-really-consider-myself-a-blues-guitar-player"
+      ]
+    ],
+    "listen": [
+      [
+        "Slow Dancing in a Burning Room",
+        "the blend of fretted melody with harmony"
+      ],
+      [
+        "Gravity",
+        "how carefully placed notes relate to the groove"
+      ],
+      [
+        "Who Did You Think I Was",
+        "the contrast between rhythm and lead attack"
+      ],
+      [
+        "Out of My Mind (Where the Light Is)",
+        "patient blues phrasing and dynamic contrast"
+      ]
+    ],
+    "comparison": {
+      "artist": "stevie-ray-vaughan",
+      "focus": "Compare the documented early influence of Vaughan with Mayer’s cleaner dynamic and chordal emphasis."
+    },
+    "listeningMedia": {
+      "status": "external-recommendations",
+      "cleared": false
+    },
+    "relatedOnly": true,
+    "stage": 4,
+    "era": "Contemporary roots and slide",
+    "category": "Fretted electric lead",
+    "family": 6,
+    "riffs": [
+      {
+        "title": "Selective muting",
+        "tuning": "Standard · A",
+        "guidance": "Pluck an isolated note and keep all adjacent strings silent before releasing.",
+        "sourceLabel": "Related Academy tab — Bonnie Raitt · Blues double-stop (archived; not this artist’s music)",
+        "lessonId": "bonnie-raitt-riff-3"
+      },
+      {
+        "title": "Light touch",
+        "tuning": "Open G",
+        "guidance": "Play one note with a relaxed hand at low volume; check clarity without amplification.",
+        "sourceLabel": "Related Academy tab — Robert Nighthawk · Space-and-answer phrase (archived; not this artist’s music)",
+        "lessonId": "robert-nighthawk-riff-2"
+      },
+      {
+        "title": "Chord-tone recognition",
+        "tuning": "Standard · E",
+        "guidance": "Use the chord library to locate the root and third as isolated notes in the current tuning.",
+        "sourceLabel": "Related Academy tab — Sonny Landreth · Hybrid-picked chord tone (archived; not this artist’s music)",
+        "lessonId": "sonny-landreth-riff-2"
+      },
+      {
+        "title": "Groove awareness",
+        "tuning": "Open G",
+        "guidance": "Practise muted timekeeping while listening to the archived guide; aim for an even relaxed pulse.",
+        "sourceLabel": "Related Academy tab — Lightnin’ Hopkins · Syncopated fills and turnaround · excerpt 2 (archived; not this artist’s music)",
+        "lessonId": "lightnin-hopkins-2-excerpt-2"
+      }
+    ],
+    "lessonIds": [
+      "john-mayer-technique-1",
+      "john-mayer-technique-2"
+    ],
+    "studies": [
+      {
+        "title": "John Mayer · Technique lesson 1: Selective muting and light touch",
+        "level": "Intermediate",
+        "tuning": "Standard · A",
+        "detail": "Pluck an isolated note and keep all adjacent strings silent before releasing. Play one note with a relaxed hand at low volume; check clarity without amplification."
+      },
+      {
+        "title": "John Mayer · Technique lesson 2: Chord-tone recognition and groove awareness",
+        "level": "Advanced",
+        "tuning": "Standard · E",
+        "detail": "Use the chord library to locate the root and third as isolated notes in the current tuning. Practise muted timekeeping while listening to the archived guide; aim for an even relaxed pulse."
+      }
+    ],
+    "practice": "Work through the two guided lessons below. For bottleneck transfer, keep the guitar in standard round-neck playing position, wear the slide on the pinky and damp toward the nut with the index finger. Study the cited artist primarily as a listening comparison; choose an appropriate tuning for your own instrument.",
+    "alternativeTiers": [
+      "Entry-level S-style solid-body with comfortable action and serviceable single coils.",
+      "Better-set-up S-style electric with stable tuners and a clear neck pickup.",
+      "Performance-grade vintage-style single-coil or PRS SE/Silver Sky family candidate; compare current prices.",
+      "Premium single-coil instrument or PRS Silver Sky family model where available."
+    ]
+  },
+  {
+    "slug": "kenny-wayne-shepherd",
+    "name": "Kenny Wayne Shepherd",
+    "dates": "1977–",
+    "style": "Contemporary Louisiana blues-rock",
+    "region": "Shreveport, Louisiana → international blues-rock",
+    "bio": "Shepherd began recording as a teenager and developed a band-led electric blues-rock career. His Goin’ Home project revisited blues material by earlier artists in his Louisiana hometown.",
+    "sound": "Forceful single-coil guitar sound, strong shuffle and straight-rock rhythm, dynamic lead articulation and song-oriented playing.",
+    "technique": "Primarily fretted electric lead. Work on right-hand rhythm, muting and pitch-centred lead notes. Do not attempt fast or forceful bends before basic control.",
+    "tuning": "Standard tuning is the practice default; Open G or Open D is a resonator transfer option rather than a claim about his track tunings.",
+    "guitar": "Fender Stratocaster is a prominent association; Fender produces a Kenny Wayne Shepherd signature instrument.",
+    "gear": "A solid-body single-coil electric suits his band style. A resonator can teach rhythmic attack and selective muting at lower volume.",
+    "evidence": "See the cited biographies, interviews and instrument documentation. Historical tunings vary by performance.",
+    "facts": "The named instruments describe documented associations, not an exclusive lifetime setup. Practice studies are transferable Academy exercises, not performances, transcriptions or new riffs by this artist.",
+    "avatar": "assets/images/artists/kenny-wayne-shepherd.webp",
+    "sources": [
+      [
+        "Concord media kit — biography",
+        "https://mediakits.concord.com/p/goin-home/bio.html"
+      ],
+      [
+        "Grammy interview — Goin’ Home",
+        "https://www.grammy.com/news/kenny-wayne-shepherd-finds-his-way-home/"
+      ],
+      [
+        "Fender signature Stratocaster",
+        "https://uk.fender.com/products/kenny-wayne-shepherd-stratocaster"
+      ]
+    ],
+    "listen": [
+      [
+        "Blue on Black",
+        "the contrast between verse space and heavier guitar texture"
+      ],
+      [
+        "Deja Voodoo",
+        "the placement of rhythmic accents"
+      ],
+      [
+        "Somehow, Somewhere, Someway",
+        "lead and rhythm interplay"
+      ],
+      [
+        "Goin’ Home (album)",
+        "how earlier blues repertoire is approached by a modern band"
+      ]
+    ],
+    "comparison": {
+      "artist": "buddy-guy",
+      "focus": "Compare the documented touring connection and how each guitarist employs dramatic shifts in attack and dynamics."
+    },
+    "listeningMedia": {
+      "status": "external-recommendations",
+      "cleared": false
+    },
+    "relatedOnly": true,
+    "stage": 4,
+    "era": "Contemporary roots and slide",
+    "category": "Fretted electric lead",
+    "family": 6,
+    "riffs": [
+      {
+        "title": "Rhythm drive",
+        "tuning": "Open G",
+        "guidance": "Mute strings lightly and tap an even pulse, avoiding excessive force.",
+        "sourceLabel": "Related Academy tab — Hound Dog Taylor · Driving boogie riff (archived; not this artist’s music)",
+        "lessonId": "hound-dog-taylor-riff-1"
+      },
+      {
+        "title": "Controlled attack",
+        "tuning": "Standard · E",
+        "guidance": "Practise the existing shuffle guide slowly at a consistent volume.",
+        "sourceLabel": "Related Academy tab — Johnny Winter · Shuffle run (archived; not this artist’s music)",
+        "lessonId": "johnny-winter-riff-2"
+      },
+      {
+        "title": "Lead and rhythm contrast",
+        "tuning": "Standard · A",
+        "guidance": "Sound an isolated chord gently then a single note; separate their release cleanly.",
+        "sourceLabel": "Related Academy tab — Bonnie Raitt · Blues double-stop (archived; not this artist’s music)",
+        "lessonId": "bonnie-raitt-riff-3"
+      },
+      {
+        "title": "Clean turnaround",
+        "tuning": "Standard · E",
+        "guidance": "Slow the existing study and practise leaving the final release silent.",
+        "sourceLabel": "Related Academy tab — Johnny Winter · Blues-rock turnaround (archived; not this artist’s music)",
+        "lessonId": "johnny-winter-riff-4"
+      }
+    ],
+    "lessonIds": [
+      "kenny-wayne-shepherd-technique-1",
+      "kenny-wayne-shepherd-technique-2"
+    ],
+    "studies": [
+      {
+        "title": "Kenny Wayne Shepherd · Technique lesson 1: Rhythm drive and controlled attack",
+        "level": "Intermediate",
+        "tuning": "Open G",
+        "detail": "Mute strings lightly and tap an even pulse, avoiding excessive force. Practise the existing shuffle guide slowly at a consistent volume."
+      },
+      {
+        "title": "Kenny Wayne Shepherd · Technique lesson 2: Lead and rhythm contrast and clean turnaround",
+        "level": "Advanced",
+        "tuning": "Standard · A",
+        "detail": "Sound an isolated chord gently then a single note; separate their release cleanly. Slow the existing study and practise leaving the final release silent."
+      }
+    ],
+    "practice": "Work through the two guided lessons below. For bottleneck transfer, keep the guitar in standard round-neck playing position, wear the slide on the pinky and damp toward the nut with the index finger. Study the cited artist primarily as a listening comparison; choose an appropriate tuning for your own instrument.",
+    "alternativeTiers": [
+      "Entry-level S-style solid-body with comfortable action and serviceable single coils.",
+      "Better-set-up S-style electric with stable tuners and a clear neck pickup.",
+      "Performance-grade single-coil instrument; choose tremolo only if you intend to study it.",
+      "Premium or signature S-style electric; prioritise feel and reliability over collectability."
+    ]
   }
 ]

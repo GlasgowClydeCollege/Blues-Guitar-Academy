@@ -1,0 +1,11 @@
+# Stage 4 validation — 24 December 2026
+
+- 31 HTML pages, 1,260 local static/data links and 100 cached assets verified. All resources and representative dynamic routes returned HTTP 200 when served from a project subdirectory.
+- 40 profile objects, 40 local portrait images (14 new generated sketches), 40 recording-rights status entries, 81 career milestones and 24 source-linked relationships validated. Portraits are illustrative, not archived photographs.
+- 28 new written artist-technique lessons and 56 written technique drills linked to the existing 105 timed tablature studies. All artist profile and lesson route IDs resolved. 34 written lessons + 105 tab studies = 139 progress-trackable items.
+- Simulated DOM: all 40 artist profiles render with sources, listening cards and practice links; new-cohort, name/SRV/BB King, technique and instrument filters, sorting controls and reset wired; course filter, comparison links and buying guide family deep links exercised.
+- All 28 new written lesson pages render both related study links and return-to-profile links. All 28 self-check and practice controls exercised against browser-storage mock; existing learning path, module quiz, progress backup and merge, rubric and printable resource controls retested.
+- Stage 3 chord reference, equipment comparison, teacher content, song catalogue, original lesson timelines and sample audio bytes unchanged. Playback mock: six voices, 35 decoded samples, 1,407 existing note events, 8,454 scheduled mock sources, 810 pitch ramps; verified transport play through 100%, pause, seek, restart, looping and silent mode. No new musical sequence created.
+- Syntax checks for all JavaScript, data bundle/JSON consistency, ZIP integrity and root-level deployment layout.
+- Local browser executable was not available, so DOM and audio were simulated; actual device playback, appearance in a real Android browser, public GitHub deployment, subjective sound quality, artwork likeness accuracy and long-term external-link availability are not verified.
+- The planned four new original artist-specific riffs per addition were not produced; these are four profile-specific written technique drills per artist, linked to existing interactive studies. No protected recording or artist-song transcription was added. Stage 5 is the proposed riff expansion.
