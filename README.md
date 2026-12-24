@@ -1,3 +1,26 @@
+# Blues Guitar Academy — Stage 6.1: Artist portrait refresh
+
+**Cumulative Stage 6 release — 24 December 2026**
+
+This is an artwork-only refresh before Stage 7. Use it in place of the previous Stage 6 ZIP. The entire static website, including backing-band recordings, all 40 artist profiles and all lessons, is included.
+
+## Portrait consistency
+
+- Retained the 11 original light-blue pencil-sketch portraits without modification.
+- Redrew the other 29 avatars to match the original reference style: black/white graphite and charcoal contours and crosshatching, white paper highlights, pale powder-blue coloured-pencil backgrounds.
+- Sam Mitchell's portrait was redrawn directly from the supplied historical reference photograph and an enlarged reference crop; the revised likeness was approved.
+- All 40 portraits use the same 744 × 492 landscape image proportions. Existing paths are unchanged; the directory, profile and comparison views use the same updated assets.
+- Interpretive, AI-generated illustrations based on the existing reference portraits and Sam Mitchell's supplied photo; they are not independently verified historical likenesses or documentary photos.
+- No changes to lesson data, tabs, audio recordings, JavaScript logic or browser progress data. The responsive portrait framing uses a new CSS filename, and the Stage 6 cache revision has been raised.
+
+## Updating an existing GitHub Pages deployment
+
+Back up the repository and export progress. Extract this ZIP and copy its **contents** into the existing GitHub Pages publishing folder, overwriting the previous release. Include all folders and the hidden `.nojekyll`. Commit and wait for deployment. Reload the site; if necessary, refresh again or open the site in a private tab to confirm the cache is updated. Stage 7 and Stage 8 are not included.
+
+See the previous Stage 6 release notes below for instructions on the backing-band studio.
+
+---
+
 # Blues Guitar Academy — Stage 6: Blues backing band
 
 **Cumulative release — 24 December 2026**
