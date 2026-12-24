@@ -1,0 +1,48 @@
+<!doctype html><html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#183653"><link rel="manifest" href="manifest.json"><link rel="stylesheet" href="css/style-stage6.css"><title>Backing Band | Complete Blues Guitar Academy</title></head><body><header><div class="top"><a class="brand" href="index.html">The Complete Blues Guitar Academy<small>Explore · Learn · Play</small></a></div><nav class="nav"><a href="index.html">Home</a><a href="courses.html">Guitar School</a><a href="riff-library.html">Riff Library</a><a href="interactive-lesson.html">Lesson Player</a><a href="sound-lab.html">Sound Lab</a><a href="artists.html">Artists</a><a href="timeline.html">Timeline</a><a href="compare-artists.html">Compare</a><a href="song-library.html">Songs</a><a href="practice-studio.html">Practice</a><a href="backing-band.html" aria-current="page">Backing Band</a><a href="fretboard-lab.html">Fretboard</a><a href="ear-training.html">Ear Training</a><a href="slide-techniques.html">Slide Lab</a><a href="slide-essentials.html">Slide Essentials</a><a href="resonator-workshop.html">Resonators</a><a href="guitar-buying-guide.html">Buying Guide</a><a href="tuning-lab.html">Tunings</a><a href="rhythm-lab.html">Rhythm</a><a href="blues-geography.html">Geography</a><a href="recording-studio.html">Recording</a><a href="composition-studio.html">Composition</a><a href="maintenance.html">Maintenance</a><a href="journal.html">Journal</a></nav><nav class="learn-nav" aria-label="Learning resources"><a href="learning-paths.html">Learning Paths</a><a href="assessments.html">Assessments</a><a href="progress.html">My Progress</a><a href="chord-reference.html">Chord Reference</a><a href="teacher-resources.html">Teacher Resources</a></nav></header><main class="band-page">
+ <section class="band-hero"><div><p class="eyebrow">Practice studio · Backing band</p><h1>Find your groove.</h1><p>Play bottleneck slide, fingerstyle or lead guitar against a blues rhythm section. Choose a groove, set the key and tempo, then make room for your own playing.</p></div><div class="band-hero-meta"><strong>7</strong><span>backing styles</span><strong>12</strong><span>target keys</span><strong>3</strong><span>meter choices</span></div></section>
+ <div id="bandApp" class="band-layout">
+  <section class="tool band-control">
+   <h2>Build your backing</h2>
+   <div class="band-selects">
+    <label for="bandMeter">Time signature<select id="bandMeter"></select></label>
+    <label for="bandStyle">Backing style<select id="bandStyle"></select></label>
+    <label for="bandKey">Target key<select id="bandKey"></select></label>
+    <label for="bandTuning">Your guitar tuning<select id="bandTuning"></select></label>
+   </div>
+   <div class="band-tempo"><div class="band-control-heading"><label for="bandTempo">Tempo</label><strong id="bandTempoReadout"></strong></div><input id="bandTempo" type="range" min="60" max="140" value="96"><button type="button" class="secondary" id="bandResetTempo">Original tempo</button><p class="small muted">Tempo changes preserve pitch approximately. The key control transposes bass and chord audio; drum pitch stays unchanged.</p></div>
+   <div class="band-source" id="bandSource"></div>
+   <p class="small muted">Meter filters recordings made for that feel; it does not turn a 4/4 recording into 3/4.</p>
+  </section>
+  <section class="tool band-transport">
+   <div class="band-control-heading"><h2>Transport</h2><span id="bandPosition">Take 1</span></div>
+   <div class="band-progress-wrap"><div class="band-progress-track" aria-hidden="true"><div id="bandProgress"></div></div><label for="bandSeek" class="band-sr">Playback position</label><input type="range" id="bandSeek" min="0" max="30" step="0.01" value="0"><p id="bandTime" class="band-time">0:00 / 0:30</p></div>
+   <div class="band-transport-buttons"><button type="button" id="bandPlay">▶ Play backing</button><button type="button" class="secondary" id="bandPause" disabled>Pause</button><button type="button" class="secondary" id="bandStop" disabled>Stop</button></div>
+   <label class="band-repeat"><input type="checkbox" id="bandLoop" checked> Repeat backing take</label>
+   <div class="band-pulse-display"><span class="small muted">Approximate guide pulse</span><div id="bandPulse" aria-hidden="true"></div><span id="bandCurrent" class="small"></span></div>
+   <p id="bandStatus" role="status" aria-live="polite" class="band-status">Choose a backing and press Play.</p>
+   <div class="band-export"><button type="button" class="secondary" id="bandExport">Export one mixed take (WAV)</button><button type="button" class="band-link-button" id="bandReload">Reload sound files</button></div>
+   <p class="small muted">If the browser blocks audio, tap Play again. For local testing use a static HTTP server, not file://.</p>
+  </section>
+  <section class="tool band-mixer">
+   <div class="band-control-heading"><h2>Mix your band</h2><button type="button" class="secondary" id="bandResetMixer">Reset mixer</button></div>
+   <div id="bandBusMixer"></div>
+   <div class="band-master"><label for="bandMaster"><b>Master volume</b></label><input type="range" id="bandMaster" min="0" max="100" value="85"><strong id="bandMasterReadout">85%</strong></div>
+   <p class="small muted">Three approximate components are separated from the same generated recording using signal processing. Some instruments overlap between buses; these are <strong>not independent studio multitracks</strong>. Mute or solo to reduce accompaniment rather than perfectly isolate a musician.</p>
+  </section>
+  <section class="tool band-form">
+   <h2>Harmony reference</h2><div id="bandGuide"></div><p id="bandGuideNote" class="small"></p>
+   <h3>Find the chords in your tuning</h3><div id="bandChordLinks"></div>
+   <p class="small muted">All six academy tunings are supported by the existing chord reference. Straight bottleneck positions work best for the matching open chord quality; use selective strings for other qualities.</p>
+  </section>
+ </div>
+ <section class="band-study">
+  <h2>Use it with your lessons</h2>
+  <div class="grid">
+   <article class="card"><h3>Open G bottleneck</h3><p>Set G, select country blues and a comfortable tempo. Centre the slide over the fret wire, damp behind it with your index finger, and alternate playing with listening.</p><a href="riff-library.html?technique=slide">Slide riff library →</a></article>
+   <article class="card"><h3>Open D slow blues</h3><p>Set D and select slow twelve-eight. Practise accurate intonation and controlled vibrato; leave space for the rhythm section to respond.</p><a href="chord-reference.html?tuning=open-d&root=2&quality=maj">Open D chord diagrams →</a></article>
+   <article class="card"><h3>Improve your timing</h3><p>Reduce the rhythm accompaniment, listen to bass and percussion, then restore the full mix. Record your practice separately for review.</p><a href="rhythm-lab.html">Rhythm laboratory →</a></article>
+  </div>
+ </section>
+ <details class="tool band-details"><summary>About these backing recordings</summary><p>The accompaniment is original AI-generated audio created specifically as practice material. It contains no fetched commercial recordings. Tempo and tonic estimates were checked with signal analysis; musical meter, exact chord quality and bar-to-bar performance have not been independently auditioned or transcribed. The harmony card is a teaching reference, not a note-for-note transcription. Changes retain the source material using pitch shifting and time scaling; larger edits can introduce audible artefacts. One recorded take can repeat, or be exported as a WAV. The studio does not generate arbitrary new chord progressions or arrangements from scratch.</p></details>
+</main>
+<footer><div><b>The Complete Blues Guitar Academy</b><p class="small">Static HTML, CSS and JavaScript learning resource. Verify historical claims and product availability before publication.</p><p class="small">© <span id="year"></span> · GitHub Pages ready · <a href="README.md">README</a></p></div></footer><script src="js/data-stage5.js"></script><script src="js/app-stage5.js"></script><script src="js/backing-data-stage6.js"></script><script src="js/backing-dsp-stage6.js"></script><script src="js/backing-band-stage6.js"></script><script src="js/register-stage6.js"></script></body></html>

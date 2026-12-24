@@ -1,3 +1,51 @@
+# Blues Guitar Academy — Stage 6: Blues backing band
+
+**Cumulative release — 24 December 2026**
+
+## Deploy to GitHub Pages
+
+1. Back up the current repository. On the current site, use **My Progress → Export backup** before replacing files.
+2. Extract this ZIP. Upload **the contents**, including all folders and the hidden `.nojekyll`, directly into the configured GitHub Pages publishing root. Do not upload just the ZIP or an enclosing Stage 6 directory.
+3. Commit, wait for GitHub Pages to publish, then open `index.html`. The navigation includes **Backing Band**; the direct page is `backing-band.html`.
+4. If the browser is still showing the old release, refresh, try a private window or clear the site's cached files. The Stage 6 service worker replaces only earlier caches belonging to this hosting scope. The existing browser progress storage key is unchanged.
+5. For local testing, run `python -m http.server 8000` from the extracted folder (Python is only a convenient **development server**, not a production requirement), then open `http://localhost:8000/`. Opening the page with `file://` may block audio fetches, Web Workers and offline caching.
+
+The complete site uses static HTML, CSS, JavaScript and included MP3 assets. No database, application server, API key, external sound library or build step is required.
+
+## Stage 6 studio
+
+| Accompaniment | Requested source meter | Nominal BPM | Requested/estimated tonic |
+| --- | --- | ---: | --- |
+| Chicago shuffle | 4/4 | 96 | G |
+| Slow twelve-eight blues | 12/8, dotted-quarter pulses | 60 | D |
+| Acoustic country blues | 4/4 | 84 | G |
+| Texas straight blues | 4/4 | 108 | E |
+| Minor blues | 4/4 | 80 | D minor |
+| Blues waltz | 3/4 | 90 | G |
+| One-chord boogie | 4/4 | 100 | A |
+
+- Choose the meter/style, one of **12 chromatic target keys**, and tempo within approximately 65–150% of the source's nominal BPM. Changing meter selects a recording in that meter rather than changing the rhythmic meter of the existing recording.
+- Three independently adjustable buses: drums/percussion, bass/low notes, piano/rhythm-guitar/upper harmony. Each supports volume, mute and solo; master volume and mixer reset are included. These are approximate components separated from a single recording, not isolated acoustic multitracks.
+- Play, pause, seek, stop, repeat, elapsed time, take counter, guide pulse and harmony reference. One source take repeats; the chart is a teaching guide rather than a transcription of the recording.
+- Bass and chord components are pitch-shifted together with octave-nearest transpositions of −6 to +5 semitones. Percussion retains its source pitch. Tempo edits use recording-based time scaling in a Web Worker when available; unmodified audio is played directly.
+- Export the presently selected key, tempo and mixer levels as one mono PCM WAV take (not an indefinite loop).
+- Six supported chord-reference tunings: Standard E, Open G, Open D, Open D minor, Open E, Open A. In the harmony panel, select a tuning and choose the I, IV or V chord to open the existing calculated chord diagrams at the correct root and quality. The 720 chord combinations and existing diagrams are preserved.
+- Style, tuning and key may be deep-linked, e.g. `backing-band.html?style=delta-g&tuning=open-g&key=7` (key is a pitch-class index 0=C through 11=B). The existing chord reference accepts `tuning`, `root` and `quality` query parameters.
+
+### Audio provenance and limitations
+
+The seven backing takes were generated as original instrumental practice audio for this academy (an alternate Chicago shuffle was selected after analysis). Each take was edited into three complementary approximate components using harmonic/percussive and frequency masks. All 21 mono MP3 files are included; there are no external recordings needed to run this studio. The source audio is generated, not captured from a real band. Some drums, bass and chords will leak between components. Large tempo/pitch shifts may alter tone or timing. Key and pulse values are estimates confirmed by signal analysis; exact chord quality, meter subdivision, and note-for-note bar alignment have not been independently auditioned or transcribed. The guide changes at nominal pulse positions only. Do not treat it as a verified arrangement. This is a *recording-based backing-track configurator*, not an arbitrary new chord-sequence composer.
+
+For a review of checks and limitations see [VALIDATION-STAGE6.md](VALIDATION-STAGE6.md).
+
+## Earlier release features retained
+
+40 artist profiles, 320 artist study placements (eight per artist including 141 slide-focused placements), 173 playable tab studies, 34 written lessons, 207 trackable items, 6 sampled guitar voices, 21 song catalogue records, reference pages and artist artwork. Earlier limitations from Stage 5 and prior versions still apply. Stage 7 performance analysis / equipment laboratory and Stage 8 circle of fifths are not part of this update.
+
+---
+
+## Earlier Stage 5 release notes (archived)
+
 # Blues Guitar Academy — Stage 5: Riff and slide library
 
 **Cumulative release — 24 December 2026**
