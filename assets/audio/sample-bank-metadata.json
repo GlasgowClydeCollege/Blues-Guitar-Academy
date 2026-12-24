@@ -1,0 +1,192 @@
+{
+  "notice": "AI-generated isolated-note approximations. Pitch measured from source and derived anchors. No real recording, no artist recording, no protected music fetched.",
+  "instruments": {
+    "biscuit": [
+      {
+        "root": 39.998,
+        "duration": 2.298,
+        "kind": "pitch-shifted derivative"
+      },
+      {
+        "root": 50.062,
+        "duration": 2.298,
+        "kind": "trimmed source"
+      },
+      {
+        "root": 55.063,
+        "duration": 1.02,
+        "kind": "trimmed source"
+      },
+      {
+        "root": 60.996,
+        "duration": 1.02,
+        "kind": "pitch-shifted derivative"
+      },
+      {
+        "root": 67.96,
+        "duration": 1.014,
+        "kind": "pitch-shifted derivative"
+      },
+      {
+        "root": 73.898,
+        "duration": 1.02,
+        "kind": "pitch-shifted derivative"
+      }
+    ],
+    "spider": [
+      {
+        "root": 40.016,
+        "duration": 2.301,
+        "kind": "pitch-shifted derivative"
+      },
+      {
+        "root": 49.988,
+        "duration": 2.301,
+        "kind": "trimmed source"
+      },
+      {
+        "root": 53.998,
+        "duration": 2.301,
+        "kind": "pitch-shifted derivative"
+      },
+      {
+        "root": 60.994,
+        "duration": 2.301,
+        "kind": "pitch-shifted derivative"
+      },
+      {
+        "root": 67.992,
+        "duration": 2.288,
+        "kind": "pitch-shifted derivative"
+      },
+      {
+        "root": 73.988,
+        "duration": 2.281,
+        "kind": "pitch-shifted derivative"
+      }
+    ],
+    "tricone": [
+      {
+        "root": 40.0,
+        "duration": 2.282,
+        "kind": "pitch-shifted derivative"
+      },
+      {
+        "root": 49.999,
+        "duration": 2.282,
+        "kind": "trimmed source"
+      },
+      {
+        "root": 54.997,
+        "duration": 2.561,
+        "kind": "trimmed source"
+      },
+      {
+        "root": 61.001,
+        "duration": 2.561,
+        "kind": "pitch-shifted derivative"
+      },
+      {
+        "root": 68.003,
+        "duration": 2.552,
+        "kind": "pitch-shifted derivative"
+      },
+      {
+        "root": 74.005,
+        "duration": 2.56,
+        "kind": "pitch-shifted derivative"
+      }
+    ],
+    "parlour": [
+      {
+        "root": 38.053,
+        "duration": 2.361,
+        "kind": "trimmed source"
+      },
+      {
+        "root": 46.994,
+        "duration": 2.357,
+        "kind": "pitch-shifted derivative"
+      },
+      {
+        "root": 53.995,
+        "duration": 2.358,
+        "kind": "pitch-shifted derivative"
+      },
+      {
+        "root": 60.99,
+        "duration": 2.339,
+        "kind": "pitch-shifted derivative"
+      },
+      {
+        "root": 67.985,
+        "duration": 2.328,
+        "kind": "pitch-shifted derivative"
+      },
+      {
+        "root": 73.984,
+        "duration": 2.313,
+        "kind": "pitch-shifted derivative"
+      }
+    ],
+    "twelve": [
+      {
+        "root": 39.995,
+        "duration": 2.171,
+        "kind": "pitch-shifted derivative"
+      },
+      {
+        "root": 50.01,
+        "duration": 2.171,
+        "kind": "trimmed source"
+      },
+      {
+        "root": 54.967,
+        "duration": 2.261,
+        "kind": "trimmed source"
+      },
+      {
+        "root": 61.962,
+        "duration": 2.276,
+        "kind": "trimmed source"
+      },
+      {
+        "root": 67.994,
+        "duration": 2.276,
+        "kind": "pitch-shifted derivative"
+      },
+      {
+        "root": 73.994,
+        "duration": 2.276,
+        "kind": "pitch-shifted derivative"
+      }
+    ],
+    "electric": [
+      {
+        "root": 40.012,
+        "duration": 2.275,
+        "kind": "pitch-shifted derivative"
+      },
+      {
+        "root": 50.014,
+        "duration": 2.275,
+        "kind": "trimmed source"
+      },
+      {
+        "root": 61.984,
+        "duration": 2.73,
+        "kind": "trimmed source"
+      },
+      {
+        "root": 67.997,
+        "duration": 2.73,
+        "kind": "pitch-shifted derivative"
+      },
+      {
+        "root": 73.996,
+        "duration": 2.73,
+        "kind": "pitch-shifted derivative"
+      }
+    ]
+  }
+}

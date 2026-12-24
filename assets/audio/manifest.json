@@ -1,7 +1,9 @@
 {
-  "version": 2,
-  "notice": "No recordings are bundled. Add only your own or rights-cleared recordings with verified timing.",
+  "version": 3,
+  "notice": "Stage 2 uses AI-generated isolated guitar samples and calibrated pitch-shifted derivatives. Real isolated-note recordings or matching exercise takes can be imported privately; no artist audio is bundled.",
   "lessons": {},
   "notes": {},
-  "techniqueExamples": {}
+  "techniqueExamples": {},
+  "sampleBank": "assets/audio/sample-bank-stage2.js",
+  "sampleMetadata": "assets/audio/sample-bank-metadata.json"
 }
