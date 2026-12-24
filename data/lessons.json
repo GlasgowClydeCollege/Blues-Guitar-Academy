@@ -3,36 +3,84 @@
     "title": "Holding the slide and muting unwanted strings",
     "level": "Beginner",
     "tuning": "Standard / Open G",
-    "detail": "Rest the slide lightly above the fretwire; mute behind it and control unused strings with the picking hand."
+    "detail": "Rest the slide lightly above the fretwire; mute behind it and control unused strings with the picking hand.",
+    "id": "foundation-1",
+    "steps": [
+      "Tune to Open G; wear the slide on your pinky. Hold the guitar upright against your body, not across your lap.",
+      "Place the slide directly over the 12th fret, touch lightly without fretting.",
+      "Rest the index finger on the strings towards the nut, behind the slide. Pluck one string, then stop it with the picking hand.",
+      "Check for buzzing and unwanted ringing before moving."
+    ],
+    "target": "slide-essentials.html#hold"
   },
   {
     "title": "Open G chord positions",
     "level": "Beginner",
     "tuning": "Open G",
-    "detail": "Explore the open G chord and IV and V positions at the fifth and seventh frets."
+    "detail": "Explore the open G chord and IV and V positions at the fifth and seventh frets.",
+    "id": "foundation-2",
+    "steps": [
+      "Tune D–G–D–G–B–D, low to high.",
+      "Strum the open G chord. Find the C chord by placing the slide above fret 5 and D above fret 7.",
+      "Play each chord separately and check which strings are ringing.",
+      "Move only after damping the strings; keep the slide parallel to the fret wire."
+    ],
+    "target": "tuning-lab.html"
   },
   {
     "title": "Open D bass and melody",
     "level": "Beginner",
     "tuning": "Open D",
-    "detail": "Learn the open D chord, bass movement and simple melody phrases."
+    "detail": "Learn the open D chord, bass movement and simple melody phrases.",
+    "id": "foundation-3",
+    "steps": [
+      "Tune D–A–D–F♯–A–D, low to high.",
+      "Find the root on strings 6, 4 and 1. Listen to each separately.",
+      "Isolate your picking thumb: use a low bass string while keeping the treble strings muted.",
+      "Try a slide note above fret 12 on string 1; keep the pitch stable."
+    ],
+    "target": "interactive-lesson.html?lesson=sam-mitchell-1"
   },
   {
     "title": "12-bar shuffle and turnaround",
     "level": "Elementary",
     "tuning": "Open G / Open D",
-    "detail": "Practise I\u2013IV\u2013V movement, shuffle feel and common turnarounds."
+    "detail": "Practise I–IV–V movement, shuffle feel and common turnarounds.",
+    "id": "foundation-4",
+    "steps": [
+      "Identify I, IV and V in Open G or Open D: G/C/D or D/G/A.",
+      "Count four beats aloud per bar; use the visual metronome.",
+      "Study where the harmony changes in a twelve-bar blues.",
+      "Use the existing Open G study player and practise a small section at a time."
+    ],
+    "target": "interactive-lesson.html?lesson=open-g-slide-study-01"
   },
   {
     "title": "Slide intonation and vibrato",
     "level": "Intermediate",
     "tuning": "Open G / Open D",
-    "detail": "Aim above fret positions and use small controlled vibrato parallel to the frets."
+    "detail": "Aim above fret positions and use small controlled vibrato parallel to the frets.",
+    "id": "foundation-5",
+    "steps": [
+      "Use a tuner while you settle directly above a fret wire.",
+      "Keep the index finger lightly touching the strings behind the slide.",
+      "After reaching the pitch, move a little along the length of the strings and return to pitch.",
+      "Use the supplied photo and slide diagram to check your hold."
+    ],
+    "target": "slide-essentials.html#hold"
   },
   {
     "title": "Alternating bass fingerpicking",
     "level": "Intermediate",
     "tuning": "Open G / Open D",
-    "detail": "Keep a steady thumb pulse while fingers articulate melody and chord fragments."
+    "detail": "Keep a steady thumb pulse while fingers articulate melody and chord fragments.",
+    "id": "foundation-6",
+    "steps": [
+      "Rest your thumb on a bass string; keep the unused treble strings quiet.",
+      "Play one bass note and let it settle. Check that the picking hand is relaxed.",
+      "Practise thumb independence on the open strings, then add your own treble response.",
+      "Open a recovered thumb-led lesson and work through it slowly."
+    ],
+    "target": "interactive-lesson.html?lesson=lightnin-hopkins-1"
   }
 ]

@@ -13,7 +13,16 @@
     "budget": "Entry-level spider-bridge instruments; inspect setup.",
     "intermediate": "Improved cone and hardware consistency.",
     "professional": "Performance-grade instruments with quality cones.",
-    "highEnd": "Premium handcrafted and vintage instruments."
+    "highEnd": "Premium handcrafted and vintage instruments.",
+    "models": {
+      "intermediate": [
+        {
+          "name": "Epiphone Dobro Hound Dog Round Neck",
+          "note": "Check setup and current price.",
+          "url": "https://www.guitarguitar.co.uk/product/07091012302528--epiphone-dobro-hound-dog-round-neck"
+        }
+      ]
+    }
   },
   {
     "family": "Tricone resonator",
@@ -21,7 +30,16 @@
     "budget": "Entry-level tricone-style instruments where available.",
     "intermediate": "More consistent construction and hardware.",
     "professional": "Quality metal-body tricones for recording and performance.",
-    "highEnd": "Premium handcrafted tricones and collectible vintage examples."
+    "highEnd": "Premium handcrafted tricones and collectible vintage examples.",
+    "models": {
+      "highEnd": [
+        {
+          "name": "National Raw Series Tricone",
+          "note": "Premium maker reference; request UK pricing.",
+          "url": "https://www.nationalguitars.com/raw-series-tricone"
+        }
+      ]
+    }
   },
   {
     "family": "12-string acoustic",
@@ -29,7 +47,37 @@
     "budget": "Affordable 12-string with comfortable action and stable tuning.",
     "intermediate": "Solid-top models with improved projection.",
     "professional": "All-solid instruments for touring and recording.",
-    "highEnd": "Boutique and premium all-solid instruments."
+    "highEnd": "Boutique and premium all-solid instruments.",
+    "models": {
+      "budget": [
+        {
+          "name": "Fender CD-60SCE Dreadnought 12-String",
+          "note": "Maker listed £299; verify live price.",
+          "url": "https://uk.fender.com/products/cd-60sce-dreadnought-12-string?variant=49498536182047"
+        }
+      ],
+      "intermediate": [
+        {
+          "name": "Yamaha FG820-12",
+          "note": "UK listing £409; check availability.",
+          "url": "https://www.yamahamusiclondon.com/FG820-12-12-String-Acoustic-Guitar/pidGFG82012NTII"
+        }
+      ],
+      "professional": [
+        {
+          "name": "Yamaha LL16 ARE 12-String",
+          "note": "UK listing £1,069; check availability.",
+          "url": "https://www.yamahamusiclondon.com/LL16-ARE-12-String-Acoustic-Guitar/pidGLL1612ARE"
+        }
+      ],
+      "highEnd": [
+        {
+          "name": "Taylor Builder’s Edition 652ce",
+          "note": "Premium candidate; verify UK pricing.",
+          "url": "https://www.taylorguitars.com/guitars/acoustic/builders-edition-collection/652ce"
+        }
+      ]
+    }
   },
   {
     "family": "Parlour acoustic",
@@ -38,5 +86,39 @@
     "intermediate": "Solid-top parlour with improved response.",
     "professional": "All-solid parlour for recording and performance.",
     "highEnd": "Boutique and premium vintage parlour instruments."
+  },
+  {
+    "family": "6-string acoustic",
+    "slide": "Comfortable action and clearance for bottleneck.",
+    "budget": "Affordable guitar; prioritise setup.",
+    "intermediate": "Comfortable neck and stable intonation.",
+    "professional": "All-solid workhorse.",
+    "highEnd": "Premium hand-built guitar.",
+    "models": {
+      "budget": [
+        {
+          "name": "Fender CD-60SCE All-Mahogany",
+          "note": "UK listing £259.",
+          "url": "https://www.gear4music.com/Guitar-and-Bass/Fender-CD-60SCE-Dreadnought-Electro-Acoustic-Mahogany/2PW0"
+        }
+      ]
+    }
+  },
+  {
+    "family": "Electric blues guitar",
+    "slide": "Single coils or humbuckers work well; check action and gauge.",
+    "budget": "Entry-level solid body.",
+    "intermediate": "Solid body or semi-hollow.",
+    "professional": "Performance-grade electronics.",
+    "highEnd": "Premium US or boutique model.",
+    "models": {
+      "intermediate": [
+        {
+          "name": "Epiphone ES-335 Inspired by Gibson",
+          "note": "Semi-hollow option; check price.",
+          "url": "https://www.guitarguitar.co.uk/product/200617359426025--epiphone-es-335-vintage-sunburst-inspired-by-gibson"
+        }
+      ]
+    }
   }
 ]

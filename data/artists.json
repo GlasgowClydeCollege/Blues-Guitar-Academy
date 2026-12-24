@@ -82,7 +82,41 @@
       "attribution": "",
       "note": "No artist master recording is embedded. The profile track list is a listening guide only; use an official artist, label or archive upload. A public-domain composition does not clear a later recording."
     },
-    "avatar": "assets/images/artists/muddy-waters.webp"
+    "avatar": "assets/images/artists/muddy-waters.webp",
+    "riffs": [
+      {
+        "title": "Call-and-response slide phrases · excerpt 1",
+        "tuning": "Open G",
+        "guidance": "Build short, vocal-like answers with space between phrases. Focus on clean attacks, muting and controlled vibrato.",
+        "lessonId": "muddy-waters-1-excerpt-1",
+        "sourceLabel": "Excerpt from recovered lesson"
+      },
+      {
+        "title": "Call-and-response slide phrases · excerpt 2",
+        "tuning": "Open G",
+        "guidance": "Build short, vocal-like answers with space between phrases. Focus on clean attacks, muting and controlled vibrato.",
+        "lessonId": "muddy-waters-1-excerpt-2",
+        "sourceLabel": "Excerpt from recovered lesson"
+      },
+      {
+        "title": "Shuffle pulse and slide punctuation · excerpt 1",
+        "tuning": "Open G",
+        "guidance": "Combine a steady bass pulse with compact slide accents. Keep the rhythm consistent and let the slide answer the groove.",
+        "lessonId": "muddy-waters-2-excerpt-1",
+        "sourceLabel": "Excerpt from recovered lesson"
+      },
+      {
+        "title": "Shuffle pulse and slide punctuation · excerpt 2",
+        "tuning": "Open G",
+        "guidance": "Combine a steady bass pulse with compact slide accents. Keep the rhythm consistent and let the slide answer the groove.",
+        "lessonId": "muddy-waters-2-excerpt-2",
+        "sourceLabel": "Excerpt from recovered lesson"
+      }
+    ],
+    "lessonIds": [
+      "muddy-waters-1",
+      "muddy-waters-2"
+    ]
   },
   {
     "slug": "elmore-james",
@@ -163,7 +197,41 @@
       "attribution": "",
       "note": "No artist master recording is embedded. The profile track list is a listening guide only; use an official artist, label or archive upload. A public-domain composition does not clear a later recording."
     },
-    "avatar": "assets/images/artists/elmore-james.webp"
+    "avatar": "assets/images/artists/elmore-james.webp",
+    "riffs": [
+      {
+        "title": "Triplet drive · excerpt 1",
+        "tuning": "Open D",
+        "guidance": "Develop an even three-note subdivision and a forceful but controlled picking attack. Keep every triplet evenly spaced.",
+        "lessonId": "elmore-james-1-excerpt-1",
+        "sourceLabel": "Excerpt from recovered lesson"
+      },
+      {
+        "title": "Triplet drive · excerpt 2",
+        "tuning": "Open D",
+        "guidance": "Develop an even three-note subdivision and a forceful but controlled picking attack. Keep every triplet evenly spaced.",
+        "lessonId": "elmore-james-1-excerpt-2",
+        "sourceLabel": "Excerpt from recovered lesson"
+      },
+      {
+        "title": "Sustained slide and shuffle · excerpt 1",
+        "tuning": "Open D",
+        "guidance": "Practise long notes over a shuffle, then answer with a compact descending phrase. Work on sustain without unwanted string noise.",
+        "lessonId": "elmore-james-2-excerpt-1",
+        "sourceLabel": "Excerpt from recovered lesson"
+      },
+      {
+        "title": "Sustained slide and shuffle · excerpt 2",
+        "tuning": "Open D",
+        "guidance": "Practise long notes over a shuffle, then answer with a compact descending phrase. Work on sustain without unwanted string noise.",
+        "lessonId": "elmore-james-2-excerpt-2",
+        "sourceLabel": "Excerpt from recovered lesson"
+      }
+    ],
+    "lessonIds": [
+      "elmore-james-1",
+      "elmore-james-2"
+    ]
   },
   {
     "slug": "skip-james",
@@ -248,7 +316,41 @@
       "attribution": "",
       "note": "No artist master recording is embedded. The profile track list is a listening guide only; use an official artist, label or archive upload. A public-domain composition does not clear a later recording."
     },
-    "avatar": "assets/images/artists/skip-james.webp"
+    "avatar": "assets/images/artists/skip-james.webp",
+    "riffs": [
+      {
+        "title": "Minor-key voice · excerpt 1",
+        "tuning": "Open D minor",
+        "guidance": "Explore a darker minor tonality with delicate picking and deliberate space. Keep the slide movement small and pitch-centred.",
+        "lessonId": "skip-james-1-excerpt-1",
+        "sourceLabel": "Excerpt from recovered lesson"
+      },
+      {
+        "title": "Minor-key voice · excerpt 2",
+        "tuning": "Open D minor",
+        "guidance": "Explore a darker minor tonality with delicate picking and deliberate space. Keep the slide movement small and pitch-centred.",
+        "lessonId": "skip-james-1-excerpt-2",
+        "sourceLabel": "Excerpt from recovered lesson"
+      },
+      {
+        "title": "Syncopation and space · excerpt 1",
+        "tuning": "Open D minor",
+        "guidance": "Place notes slightly away from the expected beat, then leave silence. Aim for expressive phrasing rather than speed.",
+        "lessonId": "skip-james-2-excerpt-1",
+        "sourceLabel": "Excerpt from recovered lesson"
+      },
+      {
+        "title": "Syncopation and space · excerpt 2",
+        "tuning": "Open D minor",
+        "guidance": "Place notes slightly away from the expected beat, then leave silence. Aim for expressive phrasing rather than speed.",
+        "lessonId": "skip-james-2-excerpt-2",
+        "sourceLabel": "Excerpt from recovered lesson"
+      }
+    ],
+    "lessonIds": [
+      "skip-james-1",
+      "skip-james-2"
+    ]
   },
   {
     "slug": "john-lee-hooker",
@@ -325,7 +427,41 @@
       "attribution": "",
       "note": "No artist master recording is embedded. The profile track list is a listening guide only; use an official artist, label or archive upload. A public-domain composition does not clear a later recording."
     },
-    "avatar": "assets/images/artists/john-lee-hooker.webp"
+    "avatar": "assets/images/artists/john-lee-hooker.webp",
+    "riffs": [
+      {
+        "title": "One-chord boogie engine · excerpt 1",
+        "tuning": "Open G",
+        "guidance": "Create a riff that can hold attention through repetition. Keep the bass pulse grounded and vary the final beat.",
+        "lessonId": "john-lee-hooker-1-excerpt-1",
+        "sourceLabel": "Excerpt from recovered lesson"
+      },
+      {
+        "title": "One-chord boogie engine · excerpt 2",
+        "tuning": "Open G",
+        "guidance": "Create a riff that can hold attention through repetition. Keep the bass pulse grounded and vary the final beat.",
+        "lessonId": "john-lee-hooker-1-excerpt-2",
+        "sourceLabel": "Excerpt from recovered lesson"
+      },
+      {
+        "title": "Riff variations and dynamics · excerpt 1",
+        "tuning": "Open G",
+        "guidance": "Make small rhythmic and melodic changes without losing the central groove. Use accents and silence as part of the riff.",
+        "lessonId": "john-lee-hooker-2-excerpt-1",
+        "sourceLabel": "Excerpt from recovered lesson"
+      },
+      {
+        "title": "Riff variations and dynamics · excerpt 2",
+        "tuning": "Open G",
+        "guidance": "Make small rhythmic and melodic changes without losing the central groove. Use accents and silence as part of the riff.",
+        "lessonId": "john-lee-hooker-2-excerpt-2",
+        "sourceLabel": "Excerpt from recovered lesson"
+      }
+    ],
+    "lessonIds": [
+      "john-lee-hooker-1",
+      "john-lee-hooker-2"
+    ]
   },
   {
     "slug": "howlin-wolf",
@@ -410,7 +546,41 @@
       "attribution": "",
       "note": "No artist master recording is embedded. The profile track list is a listening guide only; use an official artist, label or archive upload. A public-domain composition does not clear a later recording."
     },
-    "avatar": "assets/images/artists/howlin-wolf.webp"
+    "avatar": "assets/images/artists/howlin-wolf.webp",
+    "riffs": [
+      {
+        "title": "Drone and response · excerpt 1",
+        "tuning": "Open G",
+        "guidance": "Hold a low open-string drone and answer with short high-string slide phrases. Explore contrast between quiet and loud.",
+        "lessonId": "howlin-wolf-1-excerpt-1",
+        "sourceLabel": "Excerpt from recovered lesson"
+      },
+      {
+        "title": "Drone and response · excerpt 2",
+        "tuning": "Open G",
+        "guidance": "Hold a low open-string drone and answer with short high-string slide phrases. Explore contrast between quiet and loud.",
+        "lessonId": "howlin-wolf-1-excerpt-2",
+        "sourceLabel": "Excerpt from recovered lesson"
+      },
+      {
+        "title": "Tension, accents and space · excerpt 1",
+        "tuning": "Open G",
+        "guidance": "Use repeated notes, rests and dynamic accents to build tension. Keep the pulse steady even when the phrase is sparse.",
+        "lessonId": "howlin-wolf-2-excerpt-1",
+        "sourceLabel": "Excerpt from recovered lesson"
+      },
+      {
+        "title": "Tension, accents and space · excerpt 2",
+        "tuning": "Open G",
+        "guidance": "Use repeated notes, rests and dynamic accents to build tension. Keep the pulse steady even when the phrase is sparse.",
+        "lessonId": "howlin-wolf-2-excerpt-2",
+        "sourceLabel": "Excerpt from recovered lesson"
+      }
+    ],
+    "lessonIds": [
+      "howlin-wolf-1",
+      "howlin-wolf-2"
+    ]
   },
   {
     "slug": "sam-mitchell",
@@ -499,7 +669,41 @@
       "attribution": "",
       "note": "No artist master recording is embedded. The profile track list is a listening guide only; use an official artist, label or archive upload. A public-domain composition does not clear a later recording."
     },
-    "avatar": "assets/images/artists/sam-mitchell.webp"
+    "avatar": "assets/images/artists/sam-mitchell-stage1.png",
+    "riffs": [
+      {
+        "title": "Acoustic bottleneck articulation · excerpt 1",
+        "tuning": "Open D",
+        "guidance": "Develop clear single-note articulation, alternating bass and melodic movement. Keep the tone balanced and avoid excess slide pressure.",
+        "lessonId": "sam-mitchell-1-excerpt-1",
+        "sourceLabel": "Excerpt from recovered lesson"
+      },
+      {
+        "title": "Acoustic bottleneck articulation · excerpt 2",
+        "tuning": "Open D",
+        "guidance": "Develop clear single-note articulation, alternating bass and melodic movement. Keep the tone balanced and avoid excess slide pressure.",
+        "lessonId": "sam-mitchell-1-excerpt-2",
+        "sourceLabel": "Excerpt from recovered lesson"
+      },
+      {
+        "title": "Building an instrumental arrangement · excerpt 1",
+        "tuning": "Open D",
+        "guidance": "Combine a repeating motif, a contrasting answer and a turnaround into a short composed piece.",
+        "lessonId": "sam-mitchell-2-excerpt-1",
+        "sourceLabel": "Excerpt from recovered lesson"
+      },
+      {
+        "title": "Building an instrumental arrangement · excerpt 2",
+        "tuning": "Open D",
+        "guidance": "Combine a repeating motif, a contrasting answer and a turnaround into a short composed piece.",
+        "lessonId": "sam-mitchell-2-excerpt-2",
+        "sourceLabel": "Excerpt from recovered lesson"
+      }
+    ],
+    "lessonIds": [
+      "sam-mitchell-1",
+      "sam-mitchell-2"
+    ]
   },
   {
     "slug": "lightnin-hopkins",
@@ -584,7 +788,41 @@
       "attribution": "",
       "note": "No artist master recording is embedded. The profile track list is a listening guide only; use an official artist, label or archive upload. A public-domain composition does not clear a later recording."
     },
-    "avatar": "assets/images/artists/lightnin-hopkins.webp"
+    "avatar": "assets/images/artists/lightnin-hopkins.webp",
+    "riffs": [
+      {
+        "title": "Thumb-led Texas pulse · excerpt 1",
+        "tuning": "Open G",
+        "guidance": "Build a relaxed bass pattern with a conversational melody above it. Let the timing breathe while keeping the pulse secure.",
+        "lessonId": "lightnin-hopkins-1-excerpt-1",
+        "sourceLabel": "Excerpt from recovered lesson"
+      },
+      {
+        "title": "Thumb-led Texas pulse · excerpt 2",
+        "tuning": "Open G",
+        "guidance": "Build a relaxed bass pattern with a conversational melody above it. Let the timing breathe while keeping the pulse secure.",
+        "lessonId": "lightnin-hopkins-1-excerpt-2",
+        "sourceLabel": "Excerpt from recovered lesson"
+      },
+      {
+        "title": "Syncopated fills and turnaround · excerpt 1",
+        "tuning": "Open G",
+        "guidance": "Add short fills between vocal-style phrases. Practise entering just after the beat and resolving cleanly.",
+        "lessonId": "lightnin-hopkins-2-excerpt-1",
+        "sourceLabel": "Excerpt from recovered lesson"
+      },
+      {
+        "title": "Syncopated fills and turnaround · excerpt 2",
+        "tuning": "Open G",
+        "guidance": "Add short fills between vocal-style phrases. Practise entering just after the beat and resolving cleanly.",
+        "lessonId": "lightnin-hopkins-2-excerpt-2",
+        "sourceLabel": "Excerpt from recovered lesson"
+      }
+    ],
+    "lessonIds": [
+      "lightnin-hopkins-1",
+      "lightnin-hopkins-2"
+    ]
   },
   {
     "slug": "mississippi-fred-mcdowell",
@@ -665,7 +903,41 @@
       "attribution": "",
       "note": "No artist master recording is embedded. The profile track list is a listening guide only; use an official artist, label or archive upload. A public-domain composition does not clear a later recording."
     },
-    "avatar": "assets/images/artists/mississippi-fred-mcdowell.webp"
+    "avatar": "assets/images/artists/mississippi-fred-mcdowell.webp",
+    "riffs": [
+      {
+        "title": "Hypnotic repeating groove · excerpt 1",
+        "tuning": "Open G",
+        "guidance": "Use a persistent rhythmic figure and small variations to build momentum. Keep the attack even and the groove unwavering.",
+        "lessonId": "mississippi-fred-mcdowell-1-excerpt-1",
+        "sourceLabel": "Excerpt from recovered lesson"
+      },
+      {
+        "title": "Hypnotic repeating groove · excerpt 2",
+        "tuning": "Open G",
+        "guidance": "Use a persistent rhythmic figure and small variations to build momentum. Keep the attack even and the groove unwavering.",
+        "lessonId": "mississippi-fred-mcdowell-1-excerpt-2",
+        "sourceLabel": "Excerpt from recovered lesson"
+      },
+      {
+        "title": "Slide accents over a drone · excerpt 1",
+        "tuning": "Open G",
+        "guidance": "Combine open-string drones with short slide accents. Keep the pattern repetitive but let accents create movement.",
+        "lessonId": "mississippi-fred-mcdowell-2-excerpt-1",
+        "sourceLabel": "Excerpt from recovered lesson"
+      },
+      {
+        "title": "Slide accents over a drone · excerpt 2",
+        "tuning": "Open G",
+        "guidance": "Combine open-string drones with short slide accents. Keep the pattern repetitive but let accents create movement.",
+        "lessonId": "mississippi-fred-mcdowell-2-excerpt-2",
+        "sourceLabel": "Excerpt from recovered lesson"
+      }
+    ],
+    "lessonIds": [
+      "mississippi-fred-mcdowell-1",
+      "mississippi-fred-mcdowell-2"
+    ]
   },
   {
     "slug": "tampa-red",
@@ -746,7 +1018,39 @@
       "attribution": "",
       "note": "No artist master recording is embedded. The profile track list is a listening guide only; use an official artist, label or archive upload. A public-domain composition does not clear a later recording."
     },
-    "avatar": "assets/images/artists/tampa-red.webp"
+    "avatar": "assets/images/artists/tampa-red.webp",
+    "lessonIds": [],
+    "riffs": [
+      {
+        "title": "Robert Nighthawk · Singing slide line",
+        "tuning": "Open G",
+        "lessonId": "robert-nighthawk-riff-1",
+        "sourceLabel": "Related Academy exercise — not an artist-specific riff",
+        "guidance": "Use slow, even vibrato and let notes ring without smearing pitch."
+      },
+      {
+        "title": "Earl Hooker · Clean position shift",
+        "tuning": "Open G",
+        "lessonId": "earl-hooker-riff-1",
+        "sourceLabel": "Related Academy exercise — not an artist-specific riff",
+        "guidance": "Practise accurate shifts with a relaxed wrist and light slide pressure."
+      },
+      {
+        "title": "Ry Cooder · Fingerpicked slide answer",
+        "tuning": "Open G",
+        "lessonId": "ry-cooder-riff-2",
+        "sourceLabel": "Related Academy exercise — not an artist-specific riff",
+        "guidance": "Use fingerpicking to separate bass and melody."
+      },
+      {
+        "title": "Robert Johnson · Open-tuning slide answer",
+        "tuning": "Open G · DGDGBD",
+        "lessonId": "robert-johnson-riff-2",
+        "sourceLabel": "Related Academy exercise — not an artist-specific riff",
+        "guidance": "A short original slide response over a steady implied bass."
+      }
+    ],
+    "relatedOnly": true
   },
   {
     "slug": "honeyboy-edwards",
@@ -831,7 +1135,39 @@
       "attribution": "",
       "note": "No artist master recording is embedded. The profile track list is a listening guide only; use an official artist, label or archive upload. A public-domain composition does not clear a later recording."
     },
-    "avatar": "assets/images/artists/honeyboy-edwards.webp"
+    "avatar": "assets/images/artists/honeyboy-edwards.webp",
+    "lessonIds": [],
+    "riffs": [
+      {
+        "title": "Bukka White · Resonator bass stomp",
+        "tuning": "Open G",
+        "lessonId": "bukka-white-riff-1",
+        "sourceLabel": "Related Academy exercise — not an artist-specific riff",
+        "guidance": "Use a strong thumb and short, clipped slide accents."
+      },
+      {
+        "title": "Son House · Percussive bass reply",
+        "tuning": "Open G · 4/4",
+        "lessonId": "son-house-riff-2",
+        "sourceLabel": "Related Academy exercise — not an artist-specific riff",
+        "guidance": "Keep the bass blunt and steady; mute between upper-string responses."
+      },
+      {
+        "title": "Charley Patton · Delta bass-and-chord pulse",
+        "tuning": "Standard · E",
+        "lessonId": "charley-patton-riff-1",
+        "sourceLabel": "Related Academy exercise — not an artist-specific riff",
+        "guidance": "Use a percussive attack and a dance-like, even pulse."
+      },
+      {
+        "title": "Robert Johnson · Alternating-thumb shuffle",
+        "tuning": "Standard · E blues",
+        "lessonId": "robert-johnson-riff-1",
+        "sourceLabel": "Related Academy exercise — not an artist-specific riff",
+        "guidance": "Keep the thumb independent while the treble voice answers the imagined vocal."
+      }
+    ],
+    "relatedOnly": true
   },
   {
     "slug": "homesick-james",
@@ -912,7 +1248,39 @@
       "attribution": "",
       "note": "No artist master recording is embedded. The profile track list is a listening guide only; use an official artist, label or archive upload. A public-domain composition does not clear a later recording."
     },
-    "avatar": "assets/images/artists/homesick-james.webp"
+    "avatar": "assets/images/artists/homesick-james.webp",
+    "lessonIds": [],
+    "riffs": [
+      {
+        "title": "Hound Dog Taylor · Driving boogie riff",
+        "tuning": "Open G",
+        "lessonId": "hound-dog-taylor-riff-1",
+        "sourceLabel": "Related Academy exercise — not an artist-specific riff",
+        "guidance": "Use a firm eighth-note pulse and keep the riff repetitive."
+      },
+      {
+        "title": "J.B. Hutto · Aggressive slide shout",
+        "tuning": "Open G",
+        "lessonId": "jb-hutto-riff-1",
+        "sourceLabel": "Related Academy exercise — not an artist-specific riff",
+        "guidance": "Attack confidently but mute strings not being played."
+      },
+      {
+        "title": "Robert Nighthawk · Space-and-answer phrase",
+        "tuning": "Open G",
+        "lessonId": "robert-nighthawk-riff-2",
+        "sourceLabel": "Related Academy exercise — not an artist-specific riff",
+        "guidance": "Leave silence after the slide answer; resist filling every gap."
+      },
+      {
+        "title": "Son House · Two-beat turnaround",
+        "tuning": "Open G · 12/8 feel",
+        "lessonId": "son-house-riff-3",
+        "sourceLabel": "Related Academy exercise — not an artist-specific riff",
+        "guidance": "Lean into triplet subdivision and finish with a short vocal-response slide."
+      }
+    ],
+    "relatedOnly": true
   },
   {
     "slug": "magic-sam",
@@ -993,7 +1361,39 @@
       "attribution": "",
       "note": "No artist master recording is embedded. The profile track list is a listening guide only; use an official artist, label or archive upload. A public-domain composition does not clear a later recording."
     },
-    "avatar": "assets/images/artists/magic-sam.webp"
+    "avatar": "assets/images/artists/magic-sam.webp",
+    "lessonIds": [],
+    "riffs": [
+      {
+        "title": "Robert Johnson · Alternating-thumb shuffle",
+        "tuning": "Standard · E blues",
+        "lessonId": "robert-johnson-riff-1",
+        "sourceLabel": "Related Academy exercise — not an artist-specific riff",
+        "guidance": "Keep the thumb independent while the treble voice answers the imagined vocal."
+      },
+      {
+        "title": "Robert Johnson · Syncopated treble fill",
+        "tuning": "Standard · E",
+        "lessonId": "robert-johnson-riff-3",
+        "sourceLabel": "Related Academy exercise — not an artist-specific riff",
+        "guidance": "Accent the offbeats lightly; avoid making every note equally loud."
+      },
+      {
+        "title": "Bonnie Raitt · Blues double-stop",
+        "tuning": "Standard · A",
+        "lessonId": "bonnie-raitt-riff-3",
+        "sourceLabel": "Related Academy exercise — not an artist-specific riff",
+        "guidance": "Keep double-stops balanced and avoid excessive distortion."
+      },
+      {
+        "title": "Johnny Winter · Shuffle run",
+        "tuning": "Standard · E",
+        "lessonId": "johnny-winter-riff-2",
+        "sourceLabel": "Related Academy exercise — not an artist-specific riff",
+        "guidance": "Practise slowly with a metronome before increasing speed."
+      }
+    ],
+    "relatedOnly": true
   },
   {
     "slug": "son-house",
@@ -1063,27 +1463,36 @@
         "title": "Open-string drone call",
         "tuning": "Open G · 4/4",
         "tab": "D|--0--3/5--5--3--|\nB|--0--3/5--5--3--|\nG|--0--3/5--5--3--|",
-        "guidance": "Use a hard alternating thumb pulse; let the slide answer a vocal-length phrase."
+        "guidance": "Use a hard alternating thumb pulse; let the slide answer a vocal-length phrase.",
+        "lessonId": "son-house-riff-1",
+        "sourceLabel": "Archived riff · approximate visual pacing"
       },
       {
         "title": "Percussive bass reply",
         "tuning": "Open G · 4/4",
         "tab": "D|----------------|\nB|--3/5--3--------|\nG|----------0-----|\nD|0-----0-----0---|",
-        "guidance": "Keep the bass blunt and steady; mute between upper-string responses."
+        "guidance": "Keep the bass blunt and steady; mute between upper-string responses.",
+        "lessonId": "son-house-riff-2",
+        "sourceLabel": "Archived riff · approximate visual pacing"
       },
       {
         "title": "Two-beat turnaround",
         "tuning": "Open G · 12/8 feel",
         "tab": "D|--5/7--5--3-----|\nB|--5/7--5--3-----|\nG|-------------0--|",
-        "guidance": "Lean into triplet subdivision and finish with a short vocal-response slide."
+        "guidance": "Lean into triplet subdivision and finish with a short vocal-response slide.",
+        "lessonId": "son-house-riff-3",
+        "sourceLabel": "Archived riff · approximate visual pacing"
       },
       {
         "title": "Call-and-response chorus",
         "tuning": "Open G · 4/4",
         "tab": "D|--0--0--3/5--3--|\nB|--0--0--3/5--3--|\nG|--0--0--------0-|",
-        "guidance": "Play the first half forcefully, then leave a full beat of space."
+        "guidance": "Play the first half forcefully, then leave a full beat of space.",
+        "lessonId": "son-house-riff-4",
+        "sourceLabel": "Archived riff · approximate visual pacing"
       }
-    ]
+    ],
+    "lessonIds": []
   },
   {
     "slug": "robert-johnson",
@@ -1153,27 +1562,36 @@
         "title": "Alternating-thumb shuffle",
         "tuning": "Standard · E blues",
         "tab": "e|----------------|\nB|------0---0-----|\nG|----1---1---1---|\nD|--2-------------|\nA|----------------|\nE|0-----0-----0---|",
-        "guidance": "Keep the thumb independent while the treble voice answers the imagined vocal."
+        "guidance": "Keep the thumb independent while the treble voice answers the imagined vocal.",
+        "lessonId": "robert-johnson-riff-1",
+        "sourceLabel": "Archived riff · approximate visual pacing"
       },
       {
         "title": "Open-tuning slide answer",
         "tuning": "Open G · DGDGBD",
         "tab": "D|--0--3/5--3--0--|\nB|--0--3/5--3--0--|\nG|--0-----------0-|",
-        "guidance": "A short original slide response over a steady implied bass."
+        "guidance": "A short original slide response over a steady implied bass.",
+        "lessonId": "robert-johnson-riff-2",
+        "sourceLabel": "Archived riff · approximate visual pacing"
       },
       {
         "title": "Syncopated treble fill",
         "tuning": "Standard · E",
         "tab": "e|--0-----0-------|\nB|----3-----0-----|\nG|------1-----1---|\nD|2---------------|",
-        "guidance": "Accent the offbeats lightly; avoid making every note equally loud."
+        "guidance": "Accent the offbeats lightly; avoid making every note equally loud.",
+        "lessonId": "robert-johnson-riff-3",
+        "sourceLabel": "Archived riff · approximate visual pacing"
       },
       {
         "title": "Turnaround with bass walk",
         "tuning": "Standard · E",
         "tab": "e|--0--3--0-------|\nB|-----------3--0-|\nG|----------------|\nD|----------------|\nA|----------2-----|\nE|0--2--3---------|",
-        "guidance": "Walk the bass into the tonic while the upper line resolves."
+        "guidance": "Walk the bass into the tonic while the upper line resolves.",
+        "lessonId": "robert-johnson-riff-4",
+        "sourceLabel": "Archived riff · approximate visual pacing"
       }
-    ]
+    ],
+    "lessonIds": []
   },
   {
     "slug": "blind-willie-johnson",
@@ -1243,27 +1661,36 @@
         "title": "Gospel drone phrase",
         "tuning": "Open D · DADF#AD",
         "tab": "D|--0--5/7--5--0--|\nA|--0--5/7--5--0--|\nF#|--0-----------0-|",
-        "guidance": "Sustain the upper voice and let the low strings provide a steady foundation."
+        "guidance": "Sustain the upper voice and let the low strings provide a steady foundation.",
+        "lessonId": "blind-willie-johnson-riff-1",
+        "sourceLabel": "Archived riff · approximate visual pacing"
       },
       {
         "title": "Vocal-response slide",
         "tuning": "Open D",
         "tab": "D|--5/7--7--5-----|\nA|--5/7--7--5-----|\nF#|-----------0---|",
-        "guidance": "Shape the phrase like a sung response, with a controlled fall at the end."
+        "guidance": "Shape the phrase like a sung response, with a controlled fall at the end.",
+        "lessonId": "blind-willie-johnson-riff-2",
+        "sourceLabel": "Archived riff · approximate visual pacing"
       },
       {
         "title": "Alternating bass hymn pulse",
         "tuning": "Open D",
         "tab": "D|----------------|\nA|--0-----0-------|\nD|0---0-0---0-0---|",
-        "guidance": "Keep the bass even and let the melody breathe above it."
+        "guidance": "Keep the bass even and let the melody breathe above it.",
+        "lessonId": "blind-willie-johnson-riff-3",
+        "sourceLabel": "Archived riff · approximate visual pacing"
       },
       {
         "title": "Slow minor-colour cadence",
         "tuning": "Open D (modal colour)",
         "tab": "D|--0--3/5--3--0--|\nA|--0--3/5--3--0--|\nF#|--0-----------0-|",
-        "guidance": "Use gentle vibrato and a spacious tempo; this is an original modal exercise."
+        "guidance": "Use gentle vibrato and a spacious tempo; this is an original modal exercise.",
+        "lessonId": "blind-willie-johnson-riff-4",
+        "sourceLabel": "Archived riff · approximate visual pacing"
       }
-    ]
+    ],
+    "lessonIds": []
   },
   {
     "slug": "bukka-white",
@@ -1333,27 +1760,36 @@
         "title": "Resonator bass stomp",
         "tuning": "Open G",
         "tab": "D|----------------|\nB|--3/5--3--------|\nG|----------0-----|\nD|0---0---0---0---|",
-        "guidance": "Use a strong thumb and short, clipped slide accents."
+        "guidance": "Use a strong thumb and short, clipped slide accents.",
+        "lessonId": "bukka-white-riff-1",
+        "sourceLabel": "Archived riff · approximate visual pacing"
       },
       {
         "title": "Ragged slide pickup",
         "tuning": "Open G",
         "tab": "D|--0--3/5--3--0--|\nB|--0--3/5--3--0--|\nG|----------------|",
-        "guidance": "Make the pickup rhythmically uneven but keep the bar pulse stable."
+        "guidance": "Make the pickup rhythmically uneven but keep the bar pulse stable.",
+        "lessonId": "bukka-white-riff-2",
+        "sourceLabel": "Archived riff · approximate visual pacing"
       },
       {
         "title": "Boogie response",
         "tuning": "Open G",
         "tab": "D|----------------|\nB|----------------|\nG|--0--2--3--2----|\nD|0--0--0--0--0---|",
-        "guidance": "Alternate bass and a compact treble response."
+        "guidance": "Alternate bass and a compact treble response.",
+        "lessonId": "bukka-white-riff-3",
+        "sourceLabel": "Archived riff · approximate visual pacing"
       },
       {
         "title": "Turnaround stomp",
         "tuning": "Open G",
         "tab": "D|--5/7--5--3--0--|\nB|--5/7--5--3--0--|\nG|----------------|\nD|0---0---0---0---|",
-        "guidance": "Finish with a decisive tonic bass note."
+        "guidance": "Finish with a decisive tonic bass note.",
+        "lessonId": "bukka-white-riff-4",
+        "sourceLabel": "Archived riff · approximate visual pacing"
       }
-    ]
+    ],
+    "lessonIds": []
   },
   {
     "slug": "charley-patton",
@@ -1423,27 +1859,36 @@
         "title": "Delta bass-and-chord pulse",
         "tuning": "Standard · E",
         "tab": "e|----------------|\nB|----------------|\nG|--1--1--1--1----|\nD|--2--2--2--2----|\nA|----------------|\nE|0---0---0---0---|",
-        "guidance": "Use a percussive attack and a dance-like, even pulse."
+        "guidance": "Use a percussive attack and a dance-like, even pulse.",
+        "lessonId": "charley-patton-riff-1",
+        "sourceLabel": "Archived riff · approximate visual pacing"
       },
       {
         "title": "Slide vocal fill",
         "tuning": "Open G",
         "tab": "D|--0--3/5--3--0--|\nB|--0--3/5--3--0--|\nG|----------------|",
-        "guidance": "Keep the fill short so it answers rather than replaces the vocal."
+        "guidance": "Keep the fill short so it answers rather than replaces the vocal.",
+        "lessonId": "charley-patton-riff-2",
+        "sourceLabel": "Archived riff · approximate visual pacing"
       },
       {
         "title": "Ragtime syncopation",
         "tuning": "Standard · A",
         "tab": "e|------0---------|\nB|--2-----2-------|\nG|----2-----2-----|\nD|----------------|\nA|0-------0-------|",
-        "guidance": "Place the treble notes between bass beats for a loping feel."
+        "guidance": "Place the treble notes between bass beats for a loping feel.",
+        "lessonId": "charley-patton-riff-3",
+        "sourceLabel": "Archived riff · approximate visual pacing"
       },
       {
         "title": "Open-string turnaround",
         "tuning": "Open G",
         "tab": "D|--5--3--0-------|\nB|--5--3--0-------|\nG|----------0-----|\nD|0---0---0---0---|",
-        "guidance": "Use open strings as punctuation; all phrases here are newly written."
+        "guidance": "Use open strings as punctuation; all phrases here are newly written.",
+        "lessonId": "charley-patton-riff-4",
+        "sourceLabel": "Archived riff · approximate visual pacing"
       }
-    ]
+    ],
+    "lessonIds": []
   },
   {
     "slug": "robert-nighthawk",
@@ -1513,27 +1958,36 @@
         "title": "Singing slide line",
         "tuning": "Open G",
         "tab": "D|--3/5~~~~--3--0-|\nB|--3/5~~~~--3--0-|\nG|----------------|",
-        "guidance": "Use slow, even vibrato and let notes ring without smearing pitch."
+        "guidance": "Use slow, even vibrato and let notes ring without smearing pitch.",
+        "lessonId": "robert-nighthawk-riff-1",
+        "sourceLabel": "Archived riff · approximate visual pacing"
       },
       {
         "title": "Space-and-answer phrase",
         "tuning": "Open G",
         "tab": "D|--0-----3/5-----|\nB|--0-----3/5-----|\nG|--0-------------|",
-        "guidance": "Leave silence after the slide answer; resist filling every gap."
+        "guidance": "Leave silence after the slide answer; resist filling every gap.",
+        "lessonId": "robert-nighthawk-riff-2",
+        "sourceLabel": "Archived riff · approximate visual pacing"
       },
       {
         "title": "Upper-register glide",
         "tuning": "Open G",
         "tab": "D|--7/9--7--5-----|\nB|--7/9--7--5-----|\nG|-------------0--|",
-        "guidance": "Keep the slide square to the fret and mute adjacent strings."
+        "guidance": "Keep the slide square to the fret and mute adjacent strings.",
+        "lessonId": "robert-nighthawk-riff-3",
+        "sourceLabel": "Archived riff · approximate visual pacing"
       },
       {
         "title": "Slow turnaround",
         "tuning": "Open G",
         "tab": "D|--5/7--5--3--0--|\nB|--5/7--5--3--0--|\nG|----------------|",
-        "guidance": "Resolve gently rather than using a heavy attack."
+        "guidance": "Resolve gently rather than using a heavy attack.",
+        "lessonId": "robert-nighthawk-riff-4",
+        "sourceLabel": "Archived riff · approximate visual pacing"
       }
-    ]
+    ],
+    "lessonIds": []
   },
   {
     "slug": "earl-hooker",
@@ -1603,27 +2057,36 @@
         "title": "Clean position shift",
         "tuning": "Open G",
         "tab": "D|--5/7--9/7--5---|\nB|--5/7--9/7--5---|\nG|----------------|",
-        "guidance": "Practise accurate shifts with a relaxed wrist and light slide pressure."
+        "guidance": "Practise accurate shifts with a relaxed wrist and light slide pressure.",
+        "lessonId": "earl-hooker-riff-1",
+        "sourceLabel": "Archived riff · approximate visual pacing"
       },
       {
         "title": "Fast triplet burst",
         "tuning": "Open G",
         "tab": "D|--5/7/9--7/5----|\nB|--5/7/9--7/5----|\nG|-------------0--|",
-        "guidance": "Group the notes as triplets; increase tempo only after clean intonation."
+        "guidance": "Group the notes as triplets; increase tempo only after clean intonation.",
+        "lessonId": "earl-hooker-riff-2",
+        "sourceLabel": "Archived riff · approximate visual pacing"
       },
       {
         "title": "Vibrato control",
         "tuning": "Open G",
         "tab": "D|--7~~~~--5~~~~--|\nB|--7~~~~--5~~~~--|\nG|----------------|",
-        "guidance": "Keep vibrato narrow and centred on pitch."
+        "guidance": "Keep vibrato narrow and centred on pitch.",
+        "lessonId": "earl-hooker-riff-3",
+        "sourceLabel": "Archived riff · approximate visual pacing"
       },
       {
         "title": "Chromatic approach",
         "tuning": "Standard · E",
         "tab": "e|----------------|\nB|--5-6-7--5------|\nG|------------7-6-|\nD|----------------|",
-        "guidance": "A newly composed electric-blues fill; keep it crisp and evenly picked."
+        "guidance": "A newly composed electric-blues fill; keep it crisp and evenly picked.",
+        "lessonId": "earl-hooker-riff-4",
+        "sourceLabel": "Archived riff · approximate visual pacing"
       }
-    ]
+    ],
+    "lessonIds": []
   },
   {
     "slug": "hound-dog-taylor",
@@ -1693,27 +2156,36 @@
         "title": "Driving boogie riff",
         "tuning": "Open G",
         "tab": "D|----------------|\nB|----------------|\nG|--0--2--3--2----|\nD|0--0--0--0--0---|",
-        "guidance": "Use a firm eighth-note pulse and keep the riff repetitive."
+        "guidance": "Use a firm eighth-note pulse and keep the riff repetitive.",
+        "lessonId": "hound-dog-taylor-riff-1",
+        "sourceLabel": "Archived riff · approximate visual pacing"
       },
       {
         "title": "Rough slide shout",
         "tuning": "Open G",
         "tab": "D|--3/5--5--3-----|\nB|--3/5--5--3-----|\nG|-------------0--|",
-        "guidance": "Use a gritty pick attack while keeping the slide in tune."
+        "guidance": "Use a gritty pick attack while keeping the slide in tune.",
+        "lessonId": "hound-dog-taylor-riff-2",
+        "sourceLabel": "Archived riff · approximate visual pacing"
       },
       {
         "title": "Two-string shuffle",
         "tuning": "Open G",
         "tab": "D|----------------|\nB|--3--3--5--3----|\nG|--0--0--0--0----|\nD|0---0---0---0---|",
-        "guidance": "Lock the bass and upper-string shuffle together."
+        "guidance": "Lock the bass and upper-string shuffle together.",
+        "lessonId": "hound-dog-taylor-riff-3",
+        "sourceLabel": "Archived riff · approximate visual pacing"
       },
       {
         "title": "Band-stop turnaround",
         "tuning": "Open G",
         "tab": "D|--5/7--5--3--0--|\nB|--5/7--5--3--0--|\nG|----------------|",
-        "guidance": "End with a strong ensemble-style stop on the tonic."
+        "guidance": "End with a strong ensemble-style stop on the tonic.",
+        "lessonId": "hound-dog-taylor-riff-4",
+        "sourceLabel": "Archived riff · approximate visual pacing"
       }
-    ]
+    ],
+    "lessonIds": []
   },
   {
     "slug": "jb-hutto",
@@ -1783,27 +2255,36 @@
         "title": "Aggressive slide shout",
         "tuning": "Open G",
         "tab": "D|--5/7--7--5--3--|\nB|--5/7--7--5--3--|\nG|----------------|",
-        "guidance": "Attack confidently but mute strings not being played."
+        "guidance": "Attack confidently but mute strings not being played.",
+        "lessonId": "jb-hutto-riff-1",
+        "sourceLabel": "Archived riff · approximate visual pacing"
       },
       {
         "title": "Driving low riff",
         "tuning": "Open G",
         "tab": "D|----------------|\nB|----------------|\nG|--0--0--2--3----|\nD|0---0---0---0---|",
-        "guidance": "Keep the bass pulse forceful and even."
+        "guidance": "Keep the bass pulse forceful and even.",
+        "lessonId": "jb-hutto-riff-2",
+        "sourceLabel": "Archived riff · approximate visual pacing"
       },
       {
         "title": "Slide answer with vibrato",
         "tuning": "Open G",
         "tab": "D|--3/5~~~~--3---|\nB|--3/5~~~~--3---|\nG|-------------0-|",
-        "guidance": "Use a broad but controlled vibrato at the phrase peak."
+        "guidance": "Use a broad but controlled vibrato at the phrase peak.",
+        "lessonId": "jb-hutto-riff-3",
+        "sourceLabel": "Archived riff · approximate visual pacing"
       },
       {
         "title": "Shuffle turnaround",
         "tuning": "Open G",
         "tab": "D|--5--3--0-------|\nB|--5--3--0-------|\nG|----------0-----|\nD|0---0---0---0---|",
-        "guidance": "Play with a loose shuffle and a decisive final beat."
+        "guidance": "Play with a loose shuffle and a decisive final beat.",
+        "lessonId": "jb-hutto-riff-4",
+        "sourceLabel": "Archived riff · approximate visual pacing"
       }
-    ]
+    ],
+    "lessonIds": []
   },
   {
     "slug": "ry-cooder",
@@ -1873,27 +2354,36 @@
         "title": "Resonator melody over drone",
         "tuning": "Open D",
         "tab": "D|--0--2/4--5--4--|\nA|--0-------------|\nF#|--0------------|",
-        "guidance": "Balance the melody against open-string resonance."
+        "guidance": "Balance the melody against open-string resonance.",
+        "lessonId": "ry-cooder-riff-1",
+        "sourceLabel": "Archived riff · approximate visual pacing"
       },
       {
         "title": "Fingerpicked slide answer",
         "tuning": "Open G",
         "tab": "D|--0-----3/5-----|\nB|----0---3/5-----|\nG|------0---------|",
-        "guidance": "Use fingerpicking to separate bass and melody."
+        "guidance": "Use fingerpicking to separate bass and melody.",
+        "lessonId": "ry-cooder-riff-2",
+        "sourceLabel": "Archived riff · approximate visual pacing"
       },
       {
         "title": "Minor-colour phrase",
         "tuning": "Open D modal",
         "tab": "D|--0--3/5--3--0--|\nA|--0--3/5--3--0--|\nF#|---------------|",
-        "guidance": "Explore a darker modal colour without copying a specific recording."
+        "guidance": "Explore a darker modal colour without copying a specific recording.",
+        "lessonId": "ry-cooder-riff-3",
+        "sourceLabel": "Archived riff · approximate visual pacing"
       },
       {
         "title": "Melodic turnaround",
         "tuning": "Open D",
         "tab": "D|--5--4--2--0----|\nA|-------------0--|\nF#|---------------|",
-        "guidance": "Aim for clear note separation and a singing melodic contour."
+        "guidance": "Aim for clear note separation and a singing melodic contour.",
+        "lessonId": "ry-cooder-riff-4",
+        "sourceLabel": "Archived riff · approximate visual pacing"
       }
-    ]
+    ],
+    "lessonIds": []
   },
   {
     "slug": "bonnie-raitt",
@@ -1963,27 +2453,36 @@
         "title": "Vocal-style bend phrase",
         "tuning": "Standard · A",
         "tab": "e|----------------|\nB|--5b7--5--------|\nG|---------7--5---|\nD|--------------7-|",
-        "guidance": "Shape the line like a vocal phrase; use bends only where specified."
+        "guidance": "Shape the line like a vocal phrase; use bends only where specified.",
+        "lessonId": "bonnie-raitt-riff-1",
+        "sourceLabel": "Archived riff · approximate visual pacing"
       },
       {
         "title": "Slide sustain and release",
         "tuning": "Open G",
         "tab": "D|--5~~~~--3--0---|\nB|--5~~~~--3--0---|\nG|----------------|",
-        "guidance": "Control volume and vibrato; let the note decay naturally."
+        "guidance": "Control volume and vibrato; let the note decay naturally.",
+        "lessonId": "bonnie-raitt-riff-2",
+        "sourceLabel": "Archived riff · approximate visual pacing"
       },
       {
         "title": "Blues double-stop",
         "tuning": "Standard · A",
         "tab": "e|----------------|\nB|--5--5/7--5-----|\nG|--5--5/7--5-----|",
-        "guidance": "Keep double-stops balanced and avoid excessive distortion."
+        "guidance": "Keep double-stops balanced and avoid excessive distortion.",
+        "lessonId": "bonnie-raitt-riff-3",
+        "sourceLabel": "Archived riff · approximate visual pacing"
       },
       {
         "title": "Dynamic turnaround",
         "tuning": "Open G",
         "tab": "D|--0--3/5--3-----|\nB|--0--3/5--3-----|\nG|-------------0--|",
-        "guidance": "Begin softly and build toward the slide peak."
+        "guidance": "Begin softly and build toward the slide peak.",
+        "lessonId": "bonnie-raitt-riff-4",
+        "sourceLabel": "Archived riff · approximate visual pacing"
       }
-    ]
+    ],
+    "lessonIds": []
   },
   {
     "slug": "johnny-winter",
@@ -2053,27 +2552,36 @@
         "title": "Fast slide pickup",
         "tuning": "Open E",
         "tab": "E|--0--3/5--7/5--3-|\nB|--0--3/5--7/5--3-|\nG#|----------------|",
-        "guidance": "Keep the slide movement economical and the pick attack even."
+        "guidance": "Keep the slide movement economical and the pick attack even.",
+        "lessonId": "johnny-winter-riff-1",
+        "sourceLabel": "Archived riff · approximate visual pacing"
       },
       {
         "title": "Shuffle run",
         "tuning": "Standard · E",
         "tab": "e|----------------|\nB|--0-3-0---------|\nG|--------2-1-0---|\nD|--------------2-|",
-        "guidance": "Practise slowly with a metronome before increasing speed."
+        "guidance": "Practise slowly with a metronome before increasing speed.",
+        "lessonId": "johnny-winter-riff-2",
+        "sourceLabel": "Archived riff · approximate visual pacing"
       },
       {
         "title": "High-register slide burst",
         "tuning": "Open E",
         "tab": "E|--12/14--12--10--|\nB|--12/14--12--10--|\nG#|----------------|",
-        "guidance": "Maintain clean muting and accurate pitch at the upper frets."
+        "guidance": "Maintain clean muting and accurate pitch at the upper frets.",
+        "lessonId": "johnny-winter-riff-3",
+        "sourceLabel": "Archived riff · approximate visual pacing"
       },
       {
         "title": "Blues-rock turnaround",
         "tuning": "Standard · E",
         "tab": "e|--0--3--0--------|\nB|-----------3--0--|\nG|-----------------|\nD|-----------------|",
-        "guidance": "Use a strong accent on the first beat and resolve cleanly."
+        "guidance": "Use a strong accent on the first beat and resolve cleanly.",
+        "lessonId": "johnny-winter-riff-4",
+        "sourceLabel": "Archived riff · approximate visual pacing"
       }
-    ]
+    ],
+    "lessonIds": []
   },
   {
     "slug": "derek-trucks",
@@ -2143,27 +2651,36 @@
         "title": "Microtonal approach",
         "tuning": "Open E",
         "tab": "E|--5--5.5--6--5--|\nB|--5--5.5--6--5--|\nG#|---------------|",
-        "guidance": "Treat the half-step approach as a listening/intonation exercise, not equal-tempered fretting."
+        "guidance": "Treat the half-step approach as a listening/intonation exercise, not equal-tempered fretting.",
+        "lessonId": "derek-trucks-riff-1",
+        "sourceLabel": "Archived riff · approximate visual pacing"
       },
       {
         "title": "Long melodic sustain",
         "tuning": "Open E",
         "tab": "E|--7~~~~--5--3---|\nB|--7~~~~--5--3---|\nG#|---------------|",
-        "guidance": "Use slow, centred vibrato and connect notes smoothly."
+        "guidance": "Use slow, centred vibrato and connect notes smoothly.",
+        "lessonId": "derek-trucks-riff-2",
+        "sourceLabel": "Archived riff · approximate visual pacing"
       },
       {
         "title": "Call-and-response line",
         "tuning": "Open E",
         "tab": "E|--0--3/5--3--0--|\nB|--0--3/5--3--0--|\nG#|---------------|",
-        "guidance": "Play a compact motif, pause, then answer one register higher."
+        "guidance": "Play a compact motif, pause, then answer one register higher.",
+        "lessonId": "derek-trucks-riff-3",
+        "sourceLabel": "Archived riff · approximate visual pacing"
       },
       {
         "title": "Descending melody",
         "tuning": "Open E",
         "tab": "E|--12--10--9--7--|\nB|--12--10--9--7--|\nG#|---------------|",
-        "guidance": "Keep the descending line lyrical and evenly voiced."
+        "guidance": "Keep the descending line lyrical and evenly voiced.",
+        "lessonId": "derek-trucks-riff-4",
+        "sourceLabel": "Archived riff · approximate visual pacing"
       }
-    ]
+    ],
+    "lessonIds": []
   },
   {
     "slug": "sonny-landreth",
@@ -2233,26 +2750,35 @@
         "title": "Behind-slide embellishment",
         "tuning": "Open E",
         "tab": "E|--0--3h5--5--3--|\nB|--0-------------|\nG#|---------------|",
-        "guidance": "Fret a note behind the slide for the hammer-on colour; keep the slide hand relaxed."
+        "guidance": "Fret a note behind the slide for the hammer-on colour; keep the slide hand relaxed.",
+        "lessonId": "sonny-landreth-riff-1",
+        "sourceLabel": "Archived riff · approximate visual pacing"
       },
       {
         "title": "Hybrid-picked chord tone",
         "tuning": "Standard · E",
         "tab": "e|------0---------|\nB|----0---0-------|\nG|--1-------1-----|\nD|2---------------|",
-        "guidance": "Use pick and fingers together to separate bass and upper voices."
+        "guidance": "Use pick and fingers together to separate bass and upper voices.",
+        "lessonId": "sonny-landreth-riff-2",
+        "sourceLabel": "Archived riff · approximate visual pacing"
       },
       {
         "title": "Slide plus fretted bass",
         "tuning": "Open E",
         "tab": "E|--5/7--7--5-----|\nB|----------------|\nG#|---------------|\nE|0-----0-----0---|",
-        "guidance": "Keep the low tonic pulse steady while the upper voice moves."
+        "guidance": "Keep the low tonic pulse steady while the upper voice moves.",
+        "lessonId": "sonny-landreth-riff-3",
+        "sourceLabel": "Archived riff · approximate visual pacing"
       },
       {
         "title": "Chordal slide colour",
         "tuning": "Open E",
         "tab": "E|--5--7--9--7----|\nB|--5--7--9--7----|\nG#|---------------|",
-        "guidance": "Move the slide across paired strings with careful muting."
+        "guidance": "Move the slide across paired strings with careful muting.",
+        "lessonId": "sonny-landreth-riff-4",
+        "sourceLabel": "Archived riff · approximate visual pacing"
       }
-    ]
+    ],
+    "lessonIds": []
   }
 ]

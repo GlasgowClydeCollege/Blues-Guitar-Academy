@@ -1,11 +1,7 @@
 {
-  "version": 1,
-  "notice": "Audio files must be genuine recordings you own or are licensed to use. Paths are relative to the website root.",
-  "lessons": {
-    "open-g-slide-study-01": {
-      "full": "assets/audio/lessons/open-g-slide-study-01-full.mp3"
-    }
-  },
+  "version": 2,
+  "notice": "No recordings are bundled. Add only your own or rights-cleared recordings with verified timing.",
+  "lessons": {},
   "notes": {},
   "techniqueExamples": {}
 }
