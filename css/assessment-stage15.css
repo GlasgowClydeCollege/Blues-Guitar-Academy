@@ -1,0 +1,32 @@
+/* Stage 15 — performance portfolio, existing Academy palette and Stage 12 preferences. */
+.p15-main .p15-card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:1rem;margin:1rem 0;min-width:0;overflow-wrap:anywhere}
+.p15-main .p15-card h2,.p15-main .p15-card h3{margin-top:0}
+.p15-main .p15-note{border:1px solid var(--line);border-left:4px solid var(--blue);background:var(--card);padding:.8rem 1rem;border-radius:.45rem}
+.p15-main .p15-status{min-height:1.6rem;margin:.6rem 0;font-weight:650}.p15-main .p15-status[data-error=true]{border-left:4px solid var(--rust);padding:.4rem .7rem}
+.p15-main .p15-fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,14rem),1fr));gap:.8rem;margin:.7rem 0}
+.p15-main .p15-field{display:flex;flex-direction:column;gap:.3rem;min-width:0;max-width:100%;font-weight:600;margin:.4rem 0}
+.p15-main .p15-field input,.p15-main .p15-field select,.p15-main .p15-field textarea,.p15-main .p15-rubric select{font:inherit;font-weight:normal;width:100%;min-height:44px;padding:.45rem;border:1px solid var(--line);border-radius:6px;background:var(--card);color:var(--ink);max-width:100%}
+.p15-main .p15-field textarea{resize:vertical;min-height:5rem}
+.p15-main .p15-controls{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem .8rem;margin:.8rem 0}.p15-main .p15-controls button{min-height:44px;white-space:normal}
+.p15-main .p15-check{display:flex;gap:.55rem;align-items:flex-start;min-height:44px;padding:.35rem .2rem}.p15-main .p15-check input{width:1.15em;height:1.15em;min-height:0;flex:none;margin:.35rem 0 0}
+.p15-main .p15-check-list{padding:.5rem .7rem;border:1px solid var(--line);border-radius:.4rem;margin:.7rem 0}.p15-main .p15-scroll{max-height:25rem;overflow-y:auto}
+.p15-main .p15-metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,10rem),1fr));gap:.7rem}
+.p15-main .p15-metric{border:1px solid var(--line);border-radius:.5rem;padding:.8rem;display:flex;flex-direction:column;gap:.4rem}.p15-main .p15-metric strong{font:700 1.9rem Georgia,serif;color:var(--blue)}.p15-main .p15-metric span{font-size:.9rem}
+.p15-main .p15-metricline{font-weight:700}
+.p15-main .p15-table{max-width:100%;overflow:auto}.p15-main table{width:100%;border-collapse:collapse}.p15-main td,.p15-main th{padding:.5rem;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}.p15-main td button{margin:.15rem}
+.p15-main .p15-rubric{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:.8rem;padding:.8rem 0;border-bottom:1px solid var(--line);align-items:center}
+.p15-main .p15-review{padding:.65rem .8rem;margin:.55rem 0;border-left:3px solid var(--blue);background:var(--card)}.p15-main .p15-pre{white-space:pre-wrap;overflow-wrap:anywhere}
+.p15-main .p15-award-list li{padding:.5rem 0;border-bottom:1px solid var(--line)}
+.p15-main .p15-certificate{max-width:900px;margin:1.5rem auto;padding:clamp(1rem,5vw,3rem);border:6px double #183653;text-align:center;background:#fffdf8;color:#202a35;overflow-wrap:anywhere}
+.p15-main .p15-cert-brand{color:#183653;font-variant:small-caps;letter-spacing:.08em;font-weight:700}.p15-main .p15-cert-name{font:700 2rem Georgia,serif;color:#183653}.p15-main .p15-cert-ref,.p15-main .p15-cert-note{font-size:.85rem}
+.p15-main [hidden]{display:none!important}
+html:is([data-bga-theme="dark"],[data-bga-theme="light"]) .p15-main .p15-card{background:var(--card);color:var(--ink);border-color:var(--line)}
+html[data-bga-theme="dark"] .p15-main .p15-certificate{background:#fffdf8!important;color:#202a35!important}
+@media(max-width:650px){.p15-main .p15-card{padding:.7rem}.p15-main .p15-rubric{grid-template-columns:1fr}.p15-main .p15-fields{grid-template-columns:1fr}}
+@media print{
+ body[data-p15-print] header,body[data-p15-print] footer,body[data-p15-print] .bga-skip,body[data-p15-print] .p15-no-print,body[data-p15-print] .p15-main>h1,body[data-p15-print] .p15-main>.bga-intro{display:none!important}
+ body[data-p15-print="repertoire"] .p15-main>*:not(.p15-print-repertoire),body[data-p15-print="portfolio"] .p15-main>*:not(.p15-print-portfolio),body[data-p15-print="certificate"] .p15-main>*:not(.p15-print-certificate){display:none!important}
+ body[data-p15-print] .p15-main,body[data-p15-print] .p15-card{background:#fff!important;color:#000!important;box-shadow:none!important;padding:0;border:0;margin:0}
+ body[data-p15-print] .p15-main *{color:#000!important;background:#fff!important}
+ body[data-p15-print] .p15-card{break-inside:avoid}body[data-p15-print] .p15-certificate{break-inside:avoid}
+}

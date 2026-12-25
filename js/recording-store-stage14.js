@@ -1,0 +1,12 @@
+'use strict';
+(function(root){
+ const NAME='bga-recordings-stage14',MAX_PROJECTS=20;let pending;
+ function open(){if(!root.indexedDB)return Promise.reject(Error('Local project storage unavailable in this browser. Export a project file instead.'));if(!pending)pending=new Promise((resolve,reject)=>{const request=root.indexedDB.open(NAME,1);request.onupgradeneeded=()=>{const db=request.result;db.createObjectStore('metadata',{keyPath:'id'});db.createObjectStore('projects',{keyPath:'id'})};request.onsuccess=()=>{const db=request.result;db.onversionchange=()=>{db.close();pending=null};resolve(db)};request.onerror=()=>{pending=null;reject(Error('Could not open browser storage. Export a project file instead.'))};request.onblocked=()=>{pending=null;reject(Error('Project storage is blocked by another open tab.'))}});return pending}
+ function req(r){return new Promise((yes,no)=>{r.onsuccess=()=>yes(r.result);r.onerror=()=>no(r.error||Error('Storage request failed.'))})}
+ function done(tx){return new Promise((yes,no)=>{tx.oncomplete=()=>yes();tx.onerror=()=>no(tx.error||Error('Storage transaction failed.'));tx.onabort=()=>no(tx.error||Error('Storage transaction aborted.'))})}
+ async function list(){const db=await open(),tx=db.transaction('metadata','readonly');return (await req(tx.objectStore('metadata').getAll())).sort((a,b)=>b.updated.localeCompare(a.updated))}
+ async function get(id){const db=await open(),tx=db.transaction('projects','readonly');const row=await req(tx.objectStore('projects').get(id));if(!row)throw Error('Project not found. It may have been removed from this browser.');return row.bytes}
+ async function save(project,bytes){const db=await open(),all=await list();if(all.length>=MAX_PROJECTS&&!all.some(x=>x.id===project.id))throw Error('Project library is full. Export and remove a project before saving.');const tx=db.transaction(['metadata','projects'],'readwrite'),finished=done(tx);const meta={id:project.id,title:project.title,updated:project.updated,tracks:project.tracks.length,duration:root.BGARecord14.duration(project),bytes:bytes.byteLength};tx.objectStore('metadata').put(meta);tx.objectStore('projects').put({id:project.id,bytes});await finished;return meta}
+ async function remove(id){const db=await open(),tx=db.transaction(['metadata','projects'],'readwrite'),finished=done(tx);tx.objectStore('metadata').delete(id);tx.objectStore('projects').delete(id);await finished}
+ root.BGARecordStore14={list,get,save,remove,MAX_PROJECTS};
+})(typeof window!=='undefined'?window:globalThis);

@@ -1,0 +1,9 @@
+'use strict';
+const assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path'),C=require('../js/songbook-core-stage16.js'),D=require('../data/songbook-stage16.json'),songs=require('../data/songs.json');
+const ids=['song-01','song-11','song-12','song-20','song-10','song-13','song-04'];const numbers=['E 603139','E 659157','E 659158','E 688847 and E 688848','E 627436','E 679281','E 619877'];
+assert.equal(songs.filter(s=>s.researchPriority).length,7);for(let i=0;i<ids.length;i++){const x=songs.find(s=>s.id===ids[i]);assert.equal(x.registration.number,numbers[i]);assert(x.registration.url.includes('archive.org/details/'));assert(!x.songbookId);assert(x.registration.requestUrl.includes('ask.loc.gov'))}
+const back=songs.find(s=>s.id==='song-11');assert.equal(back.archiveStatus,'lyrics-found');assert.equal(back.historicalLyrics.length,7);assert(back.historicalLyrics.every(v=>v.length===3));assert(back.sourceUrl.includes('blogs.loc.gov'));assert(!D.songs.find(s=>s.id===back.id));
+const yes=D.songs.find(s=>s.id==='song-03');assert.equal(yes.bars.length,96);assert.equal(yes.lengthBeats,384);assert.equal(yes.sections.length,4);assert.deepEqual(yes.sections.map(s=>[s.start,s.end]),[[1,16],[17,48],[49,64],[65,96]]);
+for(const tuning of ['g','d'])for(const mode of ['easy','slide']){const t=C.translate(yes,tuning,mode);assert.equal(t.bars.length,96);assert.equal(t.events.length,yes.bars.flatMap(b=>b.events).length);assert.equal(C.at(t,380).bar,96)}
+const req=fs.readFileSync(path.join(__dirname,'../score-request-stage20.txt'),'utf8');assert(numbers.every(n=>req.includes(n)));assert(req.includes('unobstructed'));
+console.log('Stage 20: 7 exact registration references, Back Water original seven-stanza lyric leaf (no invented tab), 96 bars and 4 Yes Sir tab variants, prepared request passed.');

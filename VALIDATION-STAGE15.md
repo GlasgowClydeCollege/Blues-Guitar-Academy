@@ -1,0 +1,18 @@
+# Stage 15 validation — 24 December 2026
+
+## Scope
+Final cumulative static website. Six new performance/assessment pages, three shared new JS/CSS files, navigation integration, offline cache update. No new music or external protected recordings were generated or retrieved. All previous asset/data files were retained unchanged.
+
+## Verified
+- 73 HTML pages; all 4,911 local HTML href/src file references resolve; no duplicate static IDs or unlabeled static input, select or textarea controls. New pages retain the existing accessibility navigation and skip links.
+- Stage 14 comparison before documentation changes: 318 prior files; 248 byte-identical and 70 changed (67 HTML pages, service worker, offline manifest and inherited cache-count test). No prior files removed. All 115 prior asset/data files are byte-identical.
+- 270 unique cache paths, consistent service-worker and offline-manifest version. Every cache path returned HTTP 200 from a local static server served at /Blues-Guitar-Academy/.
+- All 22 automated Node test suites passed (20 inherited, two new); the inherited suite still covers all 173 interactive tab studies.
+- Stage 15 core: 18 challenge mappings, 228 source references, six formative four-criterion rubrics, repeatable attempt validation, complete/partial distinction, readiness, distinct repertoire and ordering, CSV formula mitigation, role and rating validation, learner separation, linked feedback, duplicate feedback rejection, eligibility thresholds, cascade deletion and portable packet validation.
+- Stage 15 DOM/storage harness: profile, partial and complete attempts, repertoire edit/reorder/CSV and print, self review, selected evidence export/print, separate simulated teacher browser opening a read-only packet and returning feedback, student import/replay protection, re-export/removal of local saved review, certificate eligibility and export/print, dashboard, backup restoration. No audio included in evidence JSON.
+- The new UI regression was rerun after adding explicit review re-export/removal assertions; passed.
+
+## Decisions and limitations
+Stage 15 adds learner-controlled practice records rather than an authenticated LMS. A practice award is earned by self-report, a tutor-role award by the required linked observation ratings; both remain informal and unverified. Tutor identity/evidence must be checked independently; exported records can be edited outside the Academy. No formal accreditation, signature, institutional approval, automatic assessment or student data sharing is claimed. Files are manually exchanged. Portfolio includes selected records and optional existing DSP measurement summaries, not the recordings themselves; measurements are optional estimates, not grades. Repertoire catalogue references are not necessarily full-song arrangements. Learner codes should be pseudonymous, avoid sensitive information, keep backups private. Records are local to the current origin/browser profile. JSON restore replaces the Stage 15 dataset, not Stage 7, Stage 13 or Stage 14 storage. No backend or cloud sync.
+
+Validation used Node and mocked browser DOM, audio/media/storage/worker/cache APIs plus static structural checks and local HTTP. The installed Chromium launcher lacked its executable binary, so no actual browser visual, screen-reader, media-device, audible playback, production service-worker or device-storage/quota tests were performed. The GitHub repository was not updated directly. After deployment, check actual desktop and mobile behavior, microphone permissions, offline installation and the student-to-tutor workflow using non-sensitive test records.

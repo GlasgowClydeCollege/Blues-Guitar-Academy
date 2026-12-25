@@ -1,0 +1,92 @@
+/* Stage 18: progressive enhancement, touch-friendly practice, and phone navigation.
+   Desktop navigation and Stage 12 accessibility settings remain unchanged. */
+.mobile18-menu[hidden],.mobile18-nav[hidden],.mobile18-dock[hidden],#mobile18Install[hidden],#mobile18CacheProgress[hidden]{display:none!important}
+.mobile18-menu,.mobile18-nav,.mobile18-dock{display:none}
+.mobile18-quick{margin:1.3rem 0 2rem}.mobile18-quick h2{margin:.5rem 0 1rem}
+.mobile18-quick-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.75rem}
+.mobile18-quick-grid a{min-width:0;display:flex;flex-direction:column;gap:.15rem;background:var(--card);padding:1rem;border:1px solid var(--line);border-radius:10px;text-decoration:none;color:var(--ink)}
+.mobile18-quick-grid strong{color:var(--blue);font-size:1.08rem}.mobile18-quick-grid span{font-size:.88rem;line-height:1.4;color:var(--muted)}.mobile18-quick-grid a:hover{border-color:var(--blue)}
+.mobile18-release{margin-top:1.5rem}.mobile18-release>summary{font-weight:700;cursor:pointer;padding:.5rem 0}
+.mobile18-fret-tools{display:flex;gap:.55rem;flex-wrap:wrap;align-items:center;margin:0 0 .75rem;font-size:.9rem}.mobile18-fret-tools button{min-width:44px;min-height:44px;font-size:1.15rem;padding:.25rem .6rem}.mobile18-fret-tools span{min-width:0}
+#fretGrid{width:var(--mobile18-fret-width,1036px)}#fretMap.mobile18-fret-zoomed{width:var(--mobile18-mastery-width)!important;min-width:100%;grid-template-columns:repeat(var(--mobile18-fret-count),minmax(0,1fr))!important}#fretboard svg{width:var(--mobile18-svg-width,760px);max-width:none}
+#mobile18CacheProgress{display:block;width:100%;max-width:30rem;margin-top:1rem}
+.mobile18-compare-stack{display:none}
+@media(max-width:900px), (max-height:500px) and (pointer:coarse){
+  html.bga18-ready header .nav,html.bga18-ready header .learn-nav,html.bga18-ready #bgaNavToggle{display:none!important}
+  html.bga18-ready .mobile18-menu:not([hidden]){display:inline-flex;align-items:center;background:#286b8e;border-color:#a9d1e3}
+  header .top{padding:.65rem .9rem .2rem}
+  header .brand{font-size:clamp(1.1rem,4.8vw,1.35rem);line-height:1.16;display:inline-block}
+  header .brand small{font-size:.65rem;line-height:1.45;letter-spacing:.1em;margin-top:3px}
+  header .bga-toolbar{padding:.35rem .75rem .65rem;gap:.35rem;font-size:.88rem}
+  header .bga-toolbar>*{min-height:44px;min-width:44px;padding:.35rem .55rem;line-height:1.22}
+  html.bga18-ready .mobile18-nav:not([hidden]){display:block;background:var(--navy);padding:.2rem .8rem .9rem;border-top:1px solid #ffffff30;max-width:100%;max-height:min(65dvh,560px);overflow-y:auto;overscroll-behavior-y:contain}
+  .mobile18-nav details{margin:.25rem 0;border-bottom:1px solid #ffffff35}
+  .mobile18-nav summary{padding:.65rem .35rem;font-weight:700;min-height:44px;cursor:pointer;line-height:1.3}
+  .mobile18-nav summary::marker{color:#f2ce9d}
+  .mobile18-shortcuts,.mobile18-links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.35rem;padding:.35rem 0 .55rem}
+  .mobile18-shortcuts{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .mobile18-nav a{display:flex;align-items:center;justify-content:flex-start;min-height:44px;padding:.45rem .5rem;border-radius:6px;color:#fff;background:#ffffff10;text-decoration:none;font-size:.87rem;line-height:1.25;overflow-wrap:anywhere}
+  .mobile18-nav a[aria-current=page]{background:#286b8e;text-decoration:underline}
+  main{padding:1rem .75rem 2.5rem}
+  .hero{padding:1.35rem 1.15rem;border-radius:12px}.hero h1{font-size:clamp(2rem,8vw,3.1rem)}.hero p{margin:.6rem 0 .9rem}
+  .hero a.button{min-height:44px}.mobile18-quick-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:.5rem}.mobile18-quick-grid a{padding:.65rem;min-height:80px}
+  .mobile18-quick-grid strong{font-size:1rem}.mobile18-quick-grid span{font-size:.82rem}
+  main :is(button,.button,select,input[type=button],input[type=submit],input[type=number],input[type=text],input[type=search]){min-height:44px;max-width:100%;white-space:normal}
+  main :is(button,.button){overflow-wrap:anywhere}
+  main input[type=range]{min-height:32px;max-width:100%}
+  main input:is([type=checkbox],[type=radio]){accent-color:var(--blue);width:20px;height:20px;vertical-align:middle}
+  main :is(img,video,iframe,audio){max-width:100%}main img{height:auto}
+  main :is(.table-wrap,.fretboard,.studio-tab-scroll,.fret-scroll,.mastery-board-scroll,pre){overflow-x:auto;overscroll-behavior-x:contain;max-width:100%;-webkit-overflow-scrolling:touch}
+  .studio-tab-scroll,.fret-scroll,.mastery-board-scroll,.fretboard{touch-action:pan-x pan-y}
+  .studio-presets button,.studio-toolbar button{min-height:44px}
+  .studio-tab .tab-note{min-width:32px;min-height:32px}
+  .studio-sheet{padding:9px}
+  #fretboard svg{display:block;height:auto}
+  .bga17-nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.35rem}
+  .bga17-nav a,.bga17-mini-grid a{display:flex;align-items:center;min-height:44px;line-height:1.3;overflow-wrap:anywhere}
+  .bga17-comparebar{position:static!important}
+  .bga17-comparebar .button,.bga17-comparebar button{width:auto;min-height:44px}
+  .bga17 .table-wrap{overflow-x:auto}
+  /* Comparison remains a real table on larger screens. On phones, render each model as a labelled card. */
+  #modelComparison.mobile18-has-cards table{display:none}
+  .mobile18-compare-stack{display:grid;grid-template-columns:1fr;gap:12px}
+  .mobile18-compare-card{border:1px solid var(--line);border-radius:9px;padding:.85rem;background:var(--card);min-width:0}
+  .mobile18-compare-card h3{margin:0 0 .7rem;color:var(--blue);font-size:1.15rem}
+  .mobile18-compare-card dl{margin:0}.mobile18-compare-card dt{font-weight:700;margin:.6rem 0 .1rem;font-size:.85rem;color:var(--muted)}.mobile18-compare-card dd{margin:0;overflow-wrap:anywhere}
+  /* Keep actual player controls available whilst tab or fretboard is on screen. */
+  body.mobile18-has-dock{padding-bottom:calc(120px + env(safe-area-inset-bottom,0px));scroll-padding-bottom:calc(120px + env(safe-area-inset-bottom,0px))}
+  html:has(body.mobile18-has-dock){scroll-padding-bottom:calc(120px + env(safe-area-inset-bottom,0px))}
+  .mobile18-dock:not([hidden]){position:fixed;z-index:900;bottom:0;left:0;right:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:5px;padding:6px max(7px,env(safe-area-inset-right)) calc(6px + env(safe-area-inset-bottom,0px)) max(7px,env(safe-area-inset-left));border-top:1px solid #708fa2;background:#183653;color:white;box-shadow:0 -4px 18px #10253825}
+  .mobile18-dock button{min-width:0;min-height:44px;padding:.35rem .15rem;background:#2a4862;color:white;border:1px solid #8ca8bc;border-radius:6px;line-height:1.05;font-size:.82rem;font-weight:650;overflow-wrap:anywhere}
+  .mobile18-dock button[data-action=play]{background:#d7e6f0;color:#183653;border-color:#d7e6f0}
+  .mobile18-dock button[aria-pressed=true]{background:#f1d5a3;border-color:#f1d5a3;color:#183653}
+  .mobile18-dock button:disabled{opacity:.55}
+  .mobile18-dock .mobile18-tempo{grid-column:1/-1;display:grid;grid-template-columns:minmax(44px,1fr) minmax(110px,3fr) minmax(44px,1fr);align-items:center;gap:5px;text-align:center}
+  .mobile18-dock output{font-size:.85rem;font-weight:700;line-height:1.2}
+  .mobile18-dock button:focus-visible{outline:3px solid #ffd275;outline-offset:1px;box-shadow:none}
+  .studio-focus.mobile18-has-dock .studio-top{display:none}
+  .studio-focus main #player{margin:0}
+  .studio-focus .studio-shell{margin:0}
+  .studio-focus .studio-sheet-heading{margin-bottom:5px}
+  .studio-focus .studio-practice[open] summary{min-height:44px}
+  .studio-focus .studio-fret{margin-bottom:0}
+  #tabWrap,#s16Tab,#fretScroll,#fretboard{scroll-margin-top:8px;scroll-margin-bottom:120px}
+}
+@media(max-width:360px){
+  .mobile18-quick-grid a{padding:.5rem}
+  .bga17-nav a{font-size:.8rem}
+}
+@media(orientation:landscape) and (max-height:500px) and (pointer:coarse){
+  body.mobile18-has-dock{padding-bottom:calc(64px + env(safe-area-inset-bottom,0px))}
+  html:has(body.mobile18-has-dock){scroll-padding-bottom:calc(64px + env(safe-area-inset-bottom,0px))}
+  .mobile18-dock:not([hidden]){grid-template-columns:repeat(5,minmax(48px,1fr)) minmax(178px,2.8fr)}
+  .mobile18-dock .mobile18-tempo{grid-column:auto;grid-template-columns:44px minmax(82px,1fr) 44px}
+  .mobile18-nav:not([hidden]){max-height:55dvh}
+  header .top{padding:.4rem .9rem .1rem}
+  header .brand{font-size:1.05rem}
+  .studio-focus main{padding:.25rem .5rem 1rem}
+  .studio-focus .studio-sheet{padding:.45rem}
+  .studio-focus .studio-sheet-heading h2{font-size:1rem}
+  .studio-focus .studio-sheet-heading p,.studio-focus .studio-key{display:none}
+}
+@media print{.mobile18-menu,.mobile18-nav,.mobile18-dock,.mobile18-fret-tools{display:none!important}body.mobile18-has-dock{padding-bottom:0}}

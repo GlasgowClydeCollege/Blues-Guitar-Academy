@@ -1,0 +1,112 @@
+/* Stage 18.1: full-screen-width desktop player, persistent ORIGINAL transport.
+   The Stage 18 phone player is unchanged; only these two player pages load this file. */
+.desk181-dock{display:none}
+@media (min-width:901px) and (min-height:501px), (min-width:901px) and (pointer:fine){
+ body.desk181-ready header{display:flex;align-items:center;flex-wrap:wrap;justify-content:space-between;gap:.25rem;padding:.35rem max(1rem,calc((100% - 1500px)/2))}
+ body.desk181-ready header .top{padding:.3rem .4rem;margin:0;max-width:none}
+ body.desk181-ready header .brand{font-size:1.2rem}
+ body.desk181-ready header .brand small{font-size:.63rem}
+ body.desk181-ready header .bga-toolbar{padding:.3rem .4rem;margin:0;gap:.35rem;font-size:.86rem;max-width:none}
+ body.desk181-ready header .bga-toolbar>*{min-height:38px;padding:.35rem .75rem}
+ body.desk181-ready header .nav,body.desk181-ready header .learn-nav,body.desk181-ready #bgaNavToggle{display:none!important}
+ body.desk181-ready .mobile18-menu:not([hidden]){display:inline-flex;align-items:center;background:#286b8e;border-color:#a9d1e3}
+ body.desk181-ready #bgaAccessibilityPanel{flex:1 0 100%;max-width:none;margin:.25rem}
+ body.desk181-ready .mobile18-nav:not([hidden]){display:grid;grid-template-columns:repeat(3,minmax(0,1fr));align-items:start;gap:.45rem;flex:1 0 100%;border-top:1px solid #ffffff35;padding:.65rem .5rem;max-height:60vh;overflow-y:auto}
+ body.desk181-ready .mobile18-nav .mobile18-shortcuts{grid-column:1/-1;display:flex;gap:.4rem}
+ body.desk181-ready .mobile18-nav details{border:1px solid #ffffff35;border-radius:7px;background:#ffffff08}
+ body.desk181-ready .mobile18-nav summary{cursor:pointer;padding:.6rem .65rem;font-weight:700;min-height:42px}
+ body.desk181-ready .mobile18-nav a{display:block;min-height:38px;padding:.4rem .55rem;color:white;text-decoration:none;border-radius:5px}
+ body.desk181-ready .mobile18-nav a:hover,body.desk181-ready .mobile18-nav a[aria-current=page]{background:#286b8e}
+ body.desk181-ready .mobile18-links{display:grid;grid-template-columns:1fr 1fr;gap:.2rem;padding:.3rem}
+ body.desk181-active{padding-bottom:calc(var(--desk181-dock-height,100px) + 20px)}
+ html:has(body.desk181-active){scroll-padding-bottom:calc(var(--desk181-dock-height,100px) + 12px)}
+ body.desk181-active main{max-width:1500px;padding:.7rem 1.1rem 1.5rem}
+ .desk181-study-header{display:grid;grid-template-columns:minmax(0,1fr) minmax(260px,37%);gap:1rem;align-items:end;margin:0 0 .35rem}
+ .desk181-study-name{display:flex;align-items:center;gap:.65rem;min-width:0;flex-wrap:wrap}
+ .desk181-study-name>.desk181-jump{font-size:.78rem;padding:.3rem .6rem;background:#e4e9eb;color:#183653;border:1px solid #bccbd3;min-height:32px}
+ .desk181-study-name h1{font-size:clamp(1.3rem,2vw,1.8rem);line-height:1.15;margin:.25rem 0}
+ .desk181-study-picker label{display:block;font-size:.8rem;font-weight:650;margin:0}
+ .desk181-study-picker select{width:100%;max-width:100%;min-height:36px;font-size:.9rem;padding:.35rem .5rem}
+ .desk181-details{border:1px solid var(--line);border-radius:6px;margin:.4rem 0;background:var(--card);color:var(--ink);min-width:0}
+ .desk181-details summary{cursor:pointer;font-size:.85rem;font-weight:700;line-height:1.3;padding:.42rem .65rem;min-height:32px}
+ .desk181-details-content{padding:.55rem .65rem;border-top:1px solid var(--line)}.desk181-details-content p{margin:.35rem 0}
+ .desk181-study-info .callout{margin:.45rem 0}
+ .desk181-lesson .studio-shell{margin:.45rem 0 .8rem;border-radius:11px}
+ .desk181-lesson .studio-top{padding:.5rem .7rem}
+ .desk181-lesson .studio-heading{align-items:center;gap:.5rem}
+ .desk181-lesson .studio-heading > div:first-child{display:flex;align-items:center;flex-wrap:wrap;gap:.65rem}
+ .desk181-lesson .studio-heading h2{font-size:1.14rem;line-height:1.2}
+ .desk181-lesson .studio-toolbar button{min-height:32px;font-size:.8rem;padding:.25rem .55rem}
+ .desk181-lesson .studio-top>.studio-controls{display:none}
+ .desk181-lesson .studio-top>.sound-controls{margin:.35rem 0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:.65rem;align-items:center}
+ .desk181-lesson .studio-top>.sound-controls label{display:flex;align-items:center;gap:.6rem;min-width:0;font-size:.83rem;white-space:nowrap}
+ .desk181-lesson .studio-top>.sound-controls select{margin:0;min-width:0;flex:1;width:100%;padding:.25rem .35rem;min-height:32px;font-size:.82rem}
+ .desk181-lesson .desk181-advanced,.desk181-lesson .studio-shell>.desk181-study-info{margin:.45rem .7rem}
+ .desk181-lesson .desk181-advanced .studio-presets{margin:.15rem 0 .5rem}
+ .desk181-lesson .desk181-advanced .speed-buttons{margin-bottom:.5rem}
+ .desk181-lesson .studio-sheet{padding:.55rem .7rem}
+ .desk181-lesson .studio-sheet .studio-sheet-heading{margin:0 0 .35rem;gap:.4rem}
+ .desk181-lesson .studio-sheet h2{font-size:1.08rem}
+ .desk181-lesson .studio-sheet-heading .small{font-size:.78rem}
+ .desk181-lesson .studio-key{font-size:.7rem}
+ .desk181-lesson .studio-note{margin:.3rem 0;font-size:.84rem;line-height:1.4}
+ .desk181-lesson .studio-hint{margin:.3rem 0;font-size:.74rem;line-height:1.35}
+ /* Preserve all six fixed-geometry rows; no changes to tab timing or note coordinates. */
+ .desk181-lesson .studio-tab-scroll{overflow-x:auto;min-width:0}
+ .desk181-lesson.studio-focus .desk181-study-header,.desk181-lesson.studio-focus .desk181-study-info{display:none}
+ .desk181-lesson.studio-focus main{padding:.35rem .65rem 1rem}
+ /* Dock's size is measured by ResizeObserver so the end of a page is not hidden behind it. */
+ .desk181-dock{position:fixed;inset:auto 0 0;z-index:1000;display:block;background:#183653;color:white;border-top:1px solid #7894a9;box-shadow:0 -5px 20px #10253826;padding:.45rem .75rem .35rem}
+ .desk181-dock-inner{max-width:1500px;margin:auto;min-width:0}
+ .desk181-dock-row{display:flex;align-items:center;gap:.65rem;flex-wrap:wrap;min-width:0}
+ .desk181-dock :is(button,.button){background:#284a65;color:white;border:1px solid #8aa7bb;border-radius:6px;min-height:36px;line-height:1.2;font-size:.82rem;padding:.4rem .55rem;white-space:nowrap}
+ .desk181-dock :is(#playBtn,#s16Play){background:#e3edf4;color:#183653;border-color:#e3edf4;font-weight:700}
+ .desk181-dock button[aria-pressed="true"]{background:#f1d5a3;color:#183653;border-color:#f1d5a3}
+ .desk181-dock button:disabled{opacity:.5}
+ .desk181-dock .studio-transport,.desk181-dock .s16-actions{display:flex;align-items:center;gap:.28rem;flex-wrap:wrap;margin:0;flex:0 1 auto}
+ .desk181-dock .studio-transport button{min-height:36px}
+ .desk181-tempo,.desk181-dock .studio-progress,.desk181-song-seek{flex:1 1 175px;min-width:145px;margin:0;max-width:340px}
+ .desk181-dock .desk181-tempo label,.desk181-dock .studio-progress label,.desk181-dock .desk181-song-seek label{font-size:.74rem;line-height:1.2;display:block;margin:0;color:#fff}
+ .desk181-dock .muted{color:#b9d5e5}
+ .desk181-dock input[type=range]{display:block;min-width:0;width:100%;margin:.2rem 0 0;height:20px;accent-color:#e5c28d}
+ .desk181-dock .desk181-jumps{display:flex;flex-wrap:wrap;gap:.25rem;align-items:center}
+ .desk181-dock .desk181-jumps button{font-size:.73rem;padding:.35rem .45rem}
+ .desk181-dock-status{display:flex;align-items:center;flex-wrap:wrap;gap:.25rem 1rem;min-height:19px;margin-top:.25rem;font-size:.72rem;line-height:1.25;color:#dce9ef}
+ .desk181-dock-status :is(p,div){margin:0;font-size:inherit;line-height:inherit;color:inherit;min-height:0}
+ .desk181-dock-status .studio-status{color:#dce9ef}
+ .desk181-dock :focus-visible{outline:3px solid #ffd275;outline-offset:2px;box-shadow:none}
+ /* Songbook: settings row + metadata disclosure + original full-tab measure cards. */
+ .desk181-song main>p:first-child{margin:.1rem 0;font-size:.8rem}
+ .desk181-song main>p.eyebrow{margin:.1rem 0 .1rem 1rem;font-size:.68rem;display:inline-block}
+ .desk181-song main>p:first-child{display:inline-block}
+ .desk181-song-title{display:flex;align-items:center;flex-wrap:wrap;gap:.4rem 1rem;margin:.15rem 0 .35rem}
+ .desk181-song-title .desk181-song-info{margin:0;flex:0 1 auto}
+ .desk181-song-title .desk181-song-info[open]{flex:1 0 100%}
+ .desk181-song #s16Title{font-size:clamp(1.45rem,2.5vw,2rem);margin:.3rem 0}
+ .desk181-song .card[aria-label="Song and guitar settings"]{padding:.4rem .65rem;margin:.35rem 0}
+ .desk181-song .card[aria-label="Song and guitar settings"]>.s16-controls:first-child{grid-template-columns:minmax(0,1.5fr) minmax(0,.7fr) minmax(0,1.4fr) minmax(0,1.1fr) minmax(0,1.1fr);gap:.5rem}
+ .desk181-song .s16-controls label{font-size:.77rem;margin-bottom:.15rem;line-height:1.3}
+ .desk181-song .s16-controls select{font-size:.82rem;min-height:34px;padding:.2rem .35rem}
+ .desk181-song .s16-transport{display:none}
+ .desk181-song .desk181-chord-info{margin:.35rem 0}
+ .desk181-song .desk181-chord-info section.card{margin:0;padding:.55rem}
+ .desk181-song main>h2{font-size:1.25rem;margin:.7rem 0 .25rem}
+ .desk181-song main>p:has(+ #s16Tab){font-size:.78rem;line-height:1.35;margin:.3rem 0}
+ .desk181-song #s16Tab{margin:.45rem 0 1rem;gap:.55rem}
+ .desk181-song .s16-bar{scroll-margin-top:8px;scroll-margin-bottom:10px;padding:.55rem}
+ .desk181-song .s16-staff{line-height:1.4;margin:.25rem 0}
+ .desk181-song .desk181-exports{display:flex;gap:.4rem;flex-wrap:wrap}
+ .desk181-dock .desk181-song-loop{font-size:.78rem;line-height:1.3;flex:0 1 150px}
+ .desk181-song .desk181-song-loop input{accent-color:#e5c28d;vertical-align:middle}
+ .desk181-dock .s16-playhead{font-weight:600;gap:.55rem}
+ .desk181-dock .s16-lyric-now{font-weight:500;max-width:100%;overflow-wrap:anywhere}
+}
+@media (min-width:901px) and (max-width:1150px){
+ .desk181-dock-row{gap:.35rem .45rem}
+ .desk181-dock .studio-transport button{padding:.35rem .42rem;font-size:.76rem}
+ .desk181-dock .desk181-jumps{flex:1 1 100%;justify-content:flex-end}
+ body.desk181-active main{padding-inline:.65rem}
+ .desk181-lesson .studio-top>.sound-controls label{gap:.35rem;white-space:normal}
+ .desk181-dock .desk181-jumps button{min-height:31px}
+}
+@media print{.desk181-dock,.desk181-jump{display:none!important}body.desk181-active{padding-bottom:0}}

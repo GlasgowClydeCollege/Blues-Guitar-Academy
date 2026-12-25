@@ -175,6 +175,7 @@
  el.bandReload.onclick=()=>{halt();cancelPrepare();cache.clear();rendered=null;offset=0;loopCount=0;lastTick=-1;uiPosition();setButtons();status('Audio cache cleared. Select Play to reload the files.');};
  mixer();populateStyles(url.get('style')||data.tracks[0].id);
  if(url.has('key')&&/^\d+$/.test(url.get('key'))&&+url.get('key')<12){targetKey=+url.get('key');el.bandKey.value=String(targetKey);editChanged(false);sourceLabels();}
+ if(url.has('tempo')&&/^\d+(?:\.\d+)?$/.test(url.get('tempo'))){const requested=Number(url.get('tempo'));bpm=Math.max(+el.bandTempo.min,Math.min(+el.bandTempo.max,Math.round(requested)));el.bandTempo.value=String(bpm);editChanged(false);sourceLabels();if(bpm!==requested)status('Requested practice tempo was adjusted to this recording’s supported range.');}
  // Testable state and transport methods, not a second UI.
  root.BGABacking={play,pause,stop,exportWav,inspect:()=>({style:style.id,bpm,targetKey,playing,working,offset,duration:duration(),loopCount,gains:effective(),master:masterVolume,nodeCount:nodes.length})};
 })(typeof window!=='undefined'?window:globalThis);

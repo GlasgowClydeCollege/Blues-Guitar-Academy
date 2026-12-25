@@ -1,0 +1,20 @@
+# Stage 13 validation — 24 December 2026
+
+## Scope
+Teacher resources and classroom management, preserving all earlier website stages. Six new pages: Classroom dashboard, Assignment builder, Student assignment, Submission review/gradebook, Attendance register and Course planner. All data and assets from Stage 12 are preserved byte-for-byte. No new music or audio was produced. The static site uses a separate Stage 13 classroom storage key, separate student drafts keyed by assignment and learner code, and the existing accessibility settings.
+
+## Verified results
+- 63 HTML pages with skip links and accessibility settings.
+- 239 assignable resources: 18 learning modules, 34 written lessons, 173 existing tab studies and 14 labs/resources. Six formative tutor rubrics from the original teacher bank.
+- 64 suggested course-outline combinations (four pathway choices × four course durations × four meeting lengths). Module order preserved and estimated overload flagged.
+- 16 automated Node test suites passed, including 14 inherited suites (the Stage 12 offline test count was updated to the new manifest).
+- Classroom core test covered roster normalization, duplicate checks, validated assignment-link round trip, unknown resource rejection, submission identity and roster checks, matching feedback, 0–3 rubric validation, replacement review reset, unmarked attendance, CSV escaping/formula-injection mitigation, backup restoration and deletion cascade.
+- Simulated DOM workflow verified class creation, learner roster, assignment link and JSON export, student draft persistence, submission download/import, rejection of unknown learner, rubric review, gradebook CSV, feedback file reimport, attendance saving/CSV, course planning, print invocation and classroom backup/restore.
+- 4,032 local HTML references resolved, no duplicate static HTML IDs or unlabelled static form controls.
+- All 252 listed offline-cache paths exist and returned HTTP 200 under a local /Blues-Guitar-Academy/ project path.
+- Prior files comparison before documentation changes: 231 unchanged byte-for-byte; 61 revised, consisting of 57 HTML pages, service worker, offline manifest, a status message and offline-count test. All previous local audio, artwork, and learning datasets are identical.
+
+## Limits and decisions
+The teacher/learner exchange is deliberately manual: the teacher shares a URL or JSON assignment packet, the learner downloads a submission file and sends it through an agreed private channel, and the teacher imports/reviews it and returns a feedback file. This does not provide authenticated student accounts, permissions, automatic collection, central database, assignment locking or cross-device synchronisation. Assignment URLs contain their instructions; do not include private details. Learner codes and aliases must be pseudonymous; exported records and browser storage are not encrypted or access-controlled. Verify learner identity and evidence separately. Avoid recording confidential information on a public/shared computer; use your institution's appropriate private channel, and maintain regular backups. One teacher editing tab at a time is recommended. Deleting a class/assignment/learner cascades its associated records only after explicit confirmation. Restoring a backup replaces Stage 13 classroom state, not other Academy progress. Assignments are immutable after creation; create a new version as a separate assignment. The gradebook records formative tutor observations, not accredited qualifications.
+
+Tests used Node and a simulated DOM/storage/Cache API, plus static HTML and local HTTP verification. No working Chromium binary was present, so real-browser interaction, visually rendered print layouts, screen-reader checks, cross-device file sharing and production HTTPS service-worker installation remain to be verified after deployment. The website is not claimed to be WCAG certified. Existing external media and links require internet and are not newly verified by this release.

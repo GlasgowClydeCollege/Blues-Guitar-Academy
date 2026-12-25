@@ -1,0 +1,19 @@
+# Validation — Stage 19, historical archive repair
+
+## Scope and source evidence
+- Existing 30 unique catalogue IDs retained; 11 playable (previously nine), 19 awaiting conversion. Two of the existing 21 catalogue entries are now upgraded, not duplicates.
+- Friendless Blues: W. C. Handy, *Blues: An Anthology*, original 1926 edition, printed pp. 64–66 (PDF pp. 84–86 of [alternate scan](https://commons.wikimedia.org/wiki/File:W._C._Handy_-_Blues_-_An_Anthology_(alternate_scan).pdf)). Words credited to Mercedes Gilbert. 96 four-quarter-beat bars: 24 opening measured bars, six 12-bar verses. Explicit repeat expansion. Small unmeasured grace notes, optional cue notes, piano-only introduction and piano accompaniment omitted. Printed dialect retained, and selected printed slurs support optional same-string slide interpretation. The earlier catalogue date was 1925; the actual edition inspected is 1926.
+- Santa Claus Blues: Charley Straight and Gus Kahn, 1924 sheet music, Clarence Williams Music Publishing Co., printed pp. 2–5, [original score](https://commons.wikimedia.org/wiki/File:Santa_Claus_Blues_(1924,_Straight_and_Kahn)_Sheet_Music.pdf). Two 16-bar verses and two 32-bar chorus text variants, arranged verse 1/chorus 1, verse 2/chorus 2. Score in cut time; duration units are quarter notes. Introduction, vamp, piano part and extra fermata extension excluded. The two printed chorus endings have the same measured vocal pitches, with different piano endings excluded.
+- Both are manually read educational vocal-melody reductions. There is no transcription of an artist recording, no claim to a complete piano/guitar accompaniment, no newly invented missing notes, and no new recording acquisition. Subjective auditory/source fidelity has not been independently reviewed by a professional transcriber; the original score links are available for comparison.
+- Yes Sir! That's My Baby: [original 1925 printed edition](https://commons.wikimedia.org/wiki/File:Yes_Sir!_That%27s_My_Baby.pdf) located but not converted. Remaining titles are transparently tagged research or instrumental research, not passed off as transcriptions. Instrumental status is a research categorisation; lyrics must be verified if a vocal edition is found.
+- US underlying-work/source edition term is distinguished from sound recordings and later arrangements. UK shorter-term rule for qualifying non-UK works in CDPA 1988 s.12(6) is noted for Friendless Blues (US origin); not a worldwide rights clearance opinion.
+
+## Tests
+- All 27 previous Node test suites passed (catalogue expectations updated to include the complete 30-title list); new archive suite passed, total 28.
+- Eleven melodies × two tunings × two fingerings = 44 generated tab variants verified for pitch/fret correspondence, duration, ties, range and seek.
+- Two new editions × 96 bars = 192 bar measures, 768 quarter-note beats across both; contiguous verse/chorus sections, unique catalogue IDs and JSON/embedded catalogue parity checked.
+- Real Chromium local GitHub-style subpath: 1366×768 Friendless Blues and 360×800 Santa Claus Blues. Both: 30 cards and 11 playable cards, availability filter, source-only result, search/direct player link, 96 visible measures, lyrics sections, Open D change, sampled playback advancing the cursor and seek to measure 96. No horizontal page overflow or local network/JavaScript errors. No physical-phone or subjective sound-quality test.
+- Source URLs for all three editions resolved during research. External site availability can change. The app remains static HTML/CSS/JS, Stage 18.1 desktop and mobile controls retained, cache version updated; 197 core/306 full resources unchanged.
+
+## Deployment
+The ZIP is a cumulative export, not a deployment to the user's GitHub repository. Upload all extracted contents to the existing Pages publishing folder.

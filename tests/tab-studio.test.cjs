@@ -1,0 +1,38 @@
+const fs=require('fs'),vm=require('vm'),assert=require('assert/strict');
+const dir=require('path').join(__dirname,'../'),html=fs.readFileSync(dir+'interactive-lesson.html','utf8'),all=JSON.parse(fs.readFileSync(dir+'data/interactive-lessons.json'));
+function run(lesson,mode='sample'){
+ let time=0,id=0,ctx,frames=new Map(),intervals=new Map(),scheduled=[],attempts=[],nodes=new Map();
+ class El{constructor(id,tag='DIV'){this.id=id;this.tagName=tag;this.value='';this.checked=false;this.hidden=false;this.disabled=false;this.textContent='';this._html='';this.style={setProperty(){}};this.dataset={};this.classes=new Set();this.classList={toggle:(k,v)=>{if(v??!this.classes.has(k))this.classes.add(k);else this.classes.delete(k)},contains:k=>this.classes.has(k)};this.scrollLeft=0;this.clientWidth=id==='fretGrid'?1036:400;this.readyState=4;this.duration=lesson.referenceSeconds||4.35;this.listeners={};this._children=[];this.parentElement={};this.currentTime=0;this.paused=true;this.playbackRate=1;}
+ set innerHTML(v){this._html=v;this._children=[];const opts=[...v.matchAll(/<option(?: value="([^"]*)")?[^>]*>([^<]*)<\/option>/g)];if(opts.length){this.options=opts.map(x=>({value:x[1]??x[2]}));this.value=this.options[0].value;}
+ for(const m of v.matchAll(/<(div|button|span)\b([^>]*?)>/g)){const a=m[2],did=a.match(/\bid="([^"]*)"/),st=a.match(/data-step="([^"]*)"/),mk=a.match(/data-fret-marker="([^"]*)"/),cls=a.match(/class="([^"]*)"/);if(!did&&!st&&!mk&&!(cls&&cls[1].includes('beat-dot')))continue;const child=new El(did?.[1]||'dynamic',m[1].toUpperCase());if(st)child.dataset.step=st[1];if(mk)child.dataset.fretMarker=mk[1];if(cls)cls[1].split(' ').forEach(x=>child.classes.add(x));if(did)nodes.set(did[1],child);this._children.push(child);}}
+ get innerHTML(){return this._html} get children(){return this._children} querySelectorAll(s){return this._children.filter(n=>s==='[data-step]'?n.dataset.step!==undefined:s==='[data-fret-marker]'?n.dataset.fretMarker!==undefined:false)} getBoundingClientRect(){return {left:0}} setAttribute(){} removeAttribute(){} addEventListener(k,f){this.listeners[k]=f} removeEventListener(){} pause(){this.paused=true} load(){} async play(){this.paused=false}
+ }
+ for(const m of html.matchAll(/\bid="([^"]+)"/g))nodes.set(m[1],new El(m[1]));
+ const get=i=>{assert(nodes.has(i),'unknown DOM id: '+i);return nodes.get(i)};
+ Object.entries({loopMode:'all',measureSelect:'0',fretTuning:'study',scaleOverlay:'off',chordOverlay:'off',trainerStart:'50',trainerStep:'5',trainerRepeats:'3',trainerTarget:'100',metroVolume:'45',samplePitch:'50'}).forEach(([i,v])=>get(i).value=v);
+ get('rootOverlay').checked=true;get('fretFollow').checked=true;get('audioMode').value='sample';
+ const doc={body:new El('body'),querySelector:s=>s[0]==='#'?get(s.slice(1)):new El('other'),addEventListener(){},hidden:false};
+ class Param{setValueAtTime(){}linearRampToValueAtTime(){}exponentialRampToValueAtTime(){}cancelScheduledValues(){}setTargetAtTime(){}}
+ class AC{constructor(){ctx=this;this.currentTime=time;this.state='running';this.destination={};}createGain(){return {gain:new Param(),connect(){return this},disconnect(){}}}createDynamicsCompressor(){return {threshold:{},ratio:{},knee:{},connect(){return this}}}createBufferSource(){return {playbackRate:new Param(),connect(){return this},disconnect(){},start(t){scheduled.push(t)},stop(){}}}async decodeAudioData(b){return {length:b.byteLength/2,duration:b.byteLength/48000}}async resume(){}}
+ const window={AudioContext:AC,BGAProgress:{practice(id){attempts.push(id)}}},sandbox={window,document:doc,location:{search:'?lesson='+lesson.id+'&mode='+mode},localStorage:{getItem(){return null},setItem(){}},globalThis:window,URLSearchParams,URL,atob,Uint8Array,Math,Number,Error,Promise,Map,Set,console,performance:{now(){return time*1000}},requestAnimationFrame(f){frames.set(++id,f);return id},cancelAnimationFrame(i){frames.delete(i)},setInterval(f){intervals.set(++id,f);return id},clearInterval(i){intervals.delete(i)},setTimeout,clearTimeout};
+ for(const p of ['js/data-stage5.js','assets/audio/sample-bank-stage2.js','js/guitar-sampler.js','js/tab-studio-core-stage72.js','js/metro-click-stage72.js','js/tab-studio-stage72.js'])vm.runInNewContext(fs.readFileSync(dir+p,'utf8'),sandbox,{filename:p});
+ function advance(dt){time+=dt;if(ctx)ctx.currentTime=time;const audio=get('phraseAudio');if(!audio.paused)audio.currentTime+=dt*audio.playbackRate;for(const f of [...intervals.values()])f();for(const [i,f] of [...frames.entries()]){frames.delete(i);f(time*1000)}}
+ async function flush(){for(let i=0;i<12;i++)await Promise.resolve()}
+ return {get,advance,flush,scheduled,attempts,window};
+}
+(async()=>{
+ // all catalogue entries render against DOM harness and source data remains unchanged
+ for(const l of all){const t=run(l);assert.equal(t.get('lessonTitle').textContent,l.title);assert.equal(t.get('tabGrid').querySelectorAll('[data-step]').length,new Set(l.events.flatMap((e,i)=>e.notes.map(n=>i+':'+n.s))).size);assert.equal(t.get('fretGrid').querySelectorAll('[data-fret-marker]').length,6);}
+ console.log('All '+all.length+' catalogue entries rendered successfully in DOM harness');
+ const t=run(all[0]),g=t.get,advance=t.advance,flush=t.flush;
+ assert.equal(g('progressLabel').textContent,'0%');await g('playBtn').onclick();assert.match(g('status').textContent,/Playing/);for(let i=0;i<1650;i++){advance(.025);await flush();}
+ assert.equal(g('progressLabel').textContent,'100%');assert.match(g('status').textContent,/Study complete/);assert(t.scheduled.length>=45);assert(t.attempts.length===1);
+ g('restartBtn').onclick();g('audioMode').value='silent';await g('playBtn').onclick();for(let i=0;i<30;i++)advance(.025);assert(+g('seek').value>0);g('pauseBtn').onclick();const p=g('seek').value;advance(1);assert.equal(g('seek').value,p);
+ g('seek').value=1;g('seek').oninput();g('markA').onclick();g('seek').value=2;g('seek').oninput();g('markB').onclick();g('trainerRepeats').value='1';g('trainerStep').value='25';g('trainer').checked=true;g('trainer').onchange();await g('playBtn').onclick();for(let i=0;i<100;i++){advance(.025);await flush();}
+ assert(+g('seek').value>=1&&+g('seek').value<=2);assert(+g('tempo').value>36);assert.match(g('trainerStatus').textContent,/Completed repeats: [1-9]/);g('pauseBtn').onclick();
+ g('trainer').checked=false;g('trainer').onchange();g('loopBtn').onclick();g('restartBtn').onclick();g('metro').checked=true;g('countIn').checked=true;g('tempo').value='160';g('tempo').oninput();await g('playBtn').onclick();for(let i=0;i<20;i++)advance(.025);assert.match(g('status').textContent,/Count-in/);assert.equal(+g('seek').value,0);for(let i=0;i<60;i++)advance(.025);assert(+g('seek').value>0);g('pauseBtn').onclick();assert(t.scheduled.length>48);
+ console.log('Sampled finish, silent pause/seek, exact A–B bounds, trainer, count-in and generated click scheduling passed');
+ const r=run(all.find(x=>x.recordingAligned),'demo');assert(r.get('metro').disabled);await r.get('playBtn').onclick();for(let i=0;i<60;i++){r.advance(.025);await r.flush();}assert(+r.get('seek').value>.5);r.get('pauseBtn').onclick();console.log('Recording alignment and pause verified');
+ const c=t.window.BGAStudioCore;assert.equal(c.pitchInfo(62,3,7,'blues','IV').name,'F');assert(c.pitchInfo(62,1,7,'blues','IV').scale!==c.pitchInfo(59,1,7,'blues','IV').scale);const l=c.layout(all[0].events,48);for(let p=0;p<=48;p+=.25)assert(Math.abs(l.timeAt(l.x(p))-p)<1e-6);assert.equal(c.glideAt({frets:[3,5]},.1,1,.2),4);
+ console.log('Per-string pitch classes, continuous playhead mapping, and slide interpolation passed.');
+})().catch(err=>{console.error(err);process.exit(1)});

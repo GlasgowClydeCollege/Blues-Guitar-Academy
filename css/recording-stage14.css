@@ -1,0 +1,25 @@
+/* Stage 14 local recording workstation: original Academy colour palette, opt-in Stage 12 preferences. */
+.r14-main .r14-card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:1rem;margin:1rem 0;min-width:0;overflow-wrap:anywhere}
+.r14-main .r14-card h2,.r14-main .r14-card h3{margin-top:0}.r14-main .r14-card p{max-width:85ch}
+.r14-main .r14-note{border:1px solid var(--line);border-left:4px solid var(--blue);background:var(--card);padding:.8rem 1rem;border-radius:.45rem}
+.r14-main .r14-status{min-height:1.6rem;margin:.6rem 0;font-weight:650}.r14-main .r14-status[data-error="true"]{border-left:4px solid var(--rust);padding:.4rem .7rem}
+.r14-main .r14-fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,13rem),1fr));gap:.75rem;margin:.7rem 0}
+.r14-main .r14-field{display:flex;flex-direction:column;gap:.3rem;min-width:0;max-width:100%;font-weight:600}
+.r14-main .r14-field input,.r14-main .r14-field select,.r14-main .r14-field textarea{font:inherit;font-weight:normal;width:100%;min-height:44px;padding:.45rem;border:1px solid var(--line);border-radius:6px;background:var(--card);color:var(--ink);max-width:100%}
+.r14-main .r14-field textarea{resize:vertical;min-height:5rem}
+.r14-main .r14-controls{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem .8rem;margin:.8rem 0}
+.r14-main .r14-controls button{min-height:44px;white-space:normal}.r14-main .r14-controls button[aria-pressed=true]{outline:2px solid var(--blue);outline-offset:2px}
+.r14-main .r14-check{display:flex;gap:.45rem;align-items:center;min-height:44px;font-weight:600}.r14-main .r14-check input{min-height:0;width:1.2em;height:1.2em}
+.r14-main .r14-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,24rem),1fr));gap:1rem}
+.r14-main .r14-wave{width:100%;height:84px;display:block;border:1px solid var(--line);background:#fffdf8;border-radius:4px;margin:.5rem 0}
+.r14-main audio{display:block;width:100%;max-width:100%;margin:.7rem 0}
+.r14-main .r14-metric{font-weight:700}
+.r14-main .r14-timeline{border:1px solid var(--line);padding:.6rem;border-radius:.4rem}
+.r14-main .r14-lane{display:grid;grid-template-columns:minmax(5rem,25%) minmax(0,1fr);align-items:center;gap:.5rem;margin:.4rem 0;font-size:.85rem}
+.r14-main .r14-lane-line{height:1.4rem;position:relative;background:repeating-linear-gradient(90deg,var(--line) 0,var(--line) 1px,transparent 1px,transparent 10%);border:1px solid var(--line);border-radius:3px}
+.r14-main .r14-clip{height:100%;position:absolute;background:#286b8e;border:1px solid #183653;border-radius:3px}.r14-main .r14-clip[data-muted=true]{opacity:.4;background:#68737c}
+.r14-main .r14-track{padding:.75rem;border-left:4px solid var(--blue);margin:.7rem 0}
+.r14-main .r14-table{max-width:100%;overflow:auto}.r14-main table{width:100%;border-collapse:collapse}.r14-main th,.r14-main td{padding:.55rem;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}.r14-main td button{margin:.2rem}
+.r14-main [hidden]{display:none!important}
+html:is([data-bga-theme="dark"],[data-bga-theme="light"]) .r14-main .r14-card{background:var(--card);color:var(--ink);border-color:var(--line)}
+@media(max-width:600px){.r14-main .r14-card{padding:.7rem}.r14-main .r14-lane{grid-template-columns:1fr}.r14-main .r14-fields{grid-template-columns:1fr}}

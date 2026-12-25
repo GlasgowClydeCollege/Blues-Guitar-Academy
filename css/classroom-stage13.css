@@ -1,0 +1,33 @@
+/* Stage 13 classroom toolkit, building on Stage 12 accessibility and the Academy palette. */
+.c13-main .c13-card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:1rem;margin:1rem 0;min-width:0;overflow-wrap:anywhere}
+.c13-main .c13-card h2,.c13-main .c13-card h3{margin-top:0}
+.c13-main .c13-note{padding:.9rem 1rem;border:1px solid var(--line);border-left:5px solid var(--blue);border-radius:.4rem;background:var(--card);color:var(--ink)}
+.c13-main .c13-status{min-height:1.5rem;font-weight:600;color:var(--ink);margin:.6rem 0}
+.c13-main .c13-status[data-error="true"]{border-left:4px solid var(--rust);padding:.45rem .7rem}
+.c13-main .c13-table{overflow:auto;max-width:100%;margin:.7rem 0}
+.c13-main table{width:100%;border-collapse:collapse;color:var(--ink)}
+.c13-main th,.c13-main td{padding:.6rem;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+.c13-main th{font-weight:700}
+.c13-main .bga-controls .bga-field{flex:1 1 12rem;min-width:min(100%,12rem)}
+.c13-main select,.c13-main input,.c13-main textarea{width:100%;max-width:100%;font:inherit;color:var(--ink);background:var(--card)}
+.c13-main input[type="file"]{max-width:100%}
+.c13-main textarea{min-height:5rem;resize:vertical}
+.c13-main .c13-task{display:flex;gap:.75rem;margin:.6rem 0;padding:.6rem;border-bottom:1px solid var(--line);align-items:flex-start}
+.c13-main .c13-task input{width:1.2em;height:1.2em;min-height:0;flex:none;margin:.45rem 0 0}
+.c13-main .c13-task p{margin:.3rem 0}
+.c13-main .c13-rubric{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:.7rem;align-items:center;padding:.6rem 0;border-bottom:1px solid var(--line)}
+.c13-main .c13-preview{padding:1rem;border:1px solid var(--line);border-radius:8px;margin-top:1rem}
+.c13-main .c13-pre{white-space:pre-wrap;overflow-wrap:anywhere}
+.c13-main .c13-metric{font-weight:700;font-size:1.1rem}
+.c13-main .c13-warning{border-left:4px solid var(--rust);padding:.4rem .7rem;font-weight:600}
+.c13-main .c13-sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;border:0}
+.c13-main [hidden]{display:none!important}
+html:is([data-bga-theme="dark"],[data-bga-theme="light"]) .c13-main .c13-card{background:var(--card);color:var(--ink);border-color:var(--line)}
+@media(max-width:650px){.c13-main .c13-rubric{grid-template-columns:1fr}.c13-main .c13-card{padding:.7rem}.c13-main th,.c13-main td{padding:.35rem}}
+@media print{
+ body[data-c13-print] header,body[data-c13-print] footer,body[data-c13-print] .bga-skip,body[data-c13-print] .c13-main>*:not(:has(.c13-print-assignment)):not(.c13-print-scheme){display:none!important}
+ body[data-c13-print="assignment"] #c13ClassArea>section:not(:has(.c13-print-assignment)),body[data-c13-print="assignment"] #c13ClassArea>section>:not(#c13ShareArea),body[data-c13-print="assignment"] #c13ShareArea>:not(.c13-print-assignment){display:none!important}
+ body[data-c13-print] .c13-main,body[data-c13-print] .c13-card,body[data-c13-print] .c13-preview,body[data-c13-print] .c13-print-scheme{background:#fff!important;color:#000!important;padding:0;border:0;box-shadow:none}
+ body[data-c13-print] .c13-main *{color:#000!important;background:#fff!important}
+ body[data-c13-print] .c13-card{break-inside:avoid}
+}

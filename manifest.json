@@ -4,5 +4,47 @@
   "start_url": "./index.html",
   "display": "standalone",
   "background_color": "#f5f1e8",
-  "theme_color": "#183653"
+  "theme_color": "#183653",
+  "id": "./",
+  "scope": "./",
+  "description": "Learn blues guitar with interactive tablature, guitar studies and practice tools.",
+  "orientation": "any",
+  "icons": [
+    {
+      "src": "assets/icons/academy-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/icons/academy-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/icons/academy-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Lesson player",
+      "url": "./interactive-lesson.html"
+    },
+    {
+      "name": "Riff library",
+      "url": "./riff-library.html"
+    },
+    {
+      "name": "Songs",
+      "url": "./song-library.html"
+    },
+    {
+      "name": "Practice",
+      "url": "./practice-studio.html"
+    }
+  ]
 }

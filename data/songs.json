@@ -8,9 +8,22 @@
     "style": "Chicago blues",
     "practiceFocus": "Piano-led blues form; useful for studying a compact 12-bar harmonic frame.",
     "territoryNote": "US composition public domain from 2020; UK/international status requires separate term review.",
-    "sourceTitle": "Duke Law Public Domain Day 2020",
-    "sourceUrl": "https://cspd.law.duke.edu/publicdomainday/2020",
-    "arrangementStatus": "No historical transcription supplied; create an original study from the underlying composition only after territory checks."
+    "sourceTitle": "Catalog of Copyright Entries, 1924, musical compositions — entry 24651, p. 1220",
+    "sourceUrl": "https://archive.org/details/catalogofcopyri193libr/page/1220/mode/1up",
+    "arrangementStatus": "Original registration identified (E 603139, 20 November 1924). Request the complete original music and lyric deposit from the Library of Congress. A catalogue entry is not the score; the deposit’s survival and access still need confirmation. No tablature or lyrics supplied from later editions.",
+    "archiveStatus": "registration-found",
+    "registration": {
+      "number": "E 603139",
+      "date": "20 November 1924",
+      "entry": "24651",
+      "year": 1924,
+      "credit": "Words and music: Lovie Austin; Chicago Music Publishing Co.",
+      "url": "https://archive.org/details/catalogofcopyri193libr/page/1220/mode/1up",
+      "requestUrl": "https://ask.loc.gov/performing-arts/faq/322932",
+      "renewalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Catalog_of_Copyright_Entries_1952_Renewal_Registrations-Music_Jan-Dec_3D_Ser_Vol_6_Pt_5C_%28IA_catalogofcopyrig365libr%29.pdf#page=51",
+      "page": 1220
+    },
+    "researchPriority": true
   },
   {
     "id": "song-02",
@@ -19,11 +32,14 @@
     "publicationYear": 1924,
     "usPublicDomainYear": 2020,
     "style": "Early jazz-blues",
-    "practiceFocus": "Listen for early popular-song blues phrasing and ensemble arrangement.",
-    "territoryNote": "US composition public domain from 2020; check recording rights separately.",
-    "sourceTitle": "Duke Law Public Domain Day 2020",
-    "sourceUrl": "https://cspd.law.duke.edu/publicdomainday/2020",
-    "arrangementStatus": "No historical transcription supplied; create an original study from the underlying composition only after territory checks."
+    "practiceFocus": "Practise the syncopated dotted and sixteenth-note figures slowly. The two verses and alternate chorus words make a useful seasonal vocal-melody study.",
+    "territoryNote": "1924 US original published score; both credited writers died more than 70 years ago. Historical vocal melody and words only. No later recording or arrangement copied.",
+    "sourceTitle": "Santa Claus Blues, Clarence Williams Music Publishing Co. (1924), printed pp. 2–5, voice staff",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Santa_Claus_Blues_(1924,_Straight_and_Kahn)_Sheet_Music.pdf",
+    "arrangementStatus": "Both printed verses and both complete chorus texts, in an educational verse–chorus sequence. This expands the chorus’s first/second endings as vocal measures; piano-only introduction, vamp and accompaniment are not played. The source uses cut time; displayed durations are quarter-note beats and fermatas are not extended. Manual score reading, not a recording transcription.",
+    "songbookId": "song-02",
+    "archiveStatus": "playable",
+    "sourceEditionYear": 1924
   },
   {
     "id": "song-03",
@@ -31,12 +47,15 @@
     "writers": "Gus Kahn; Walter Donaldson",
     "publicationYear": 1925,
     "usPublicDomainYear": 2021,
-    "style": "Popular song / jazz-blues",
-    "practiceFocus": "Useful for hearing how a popular-song melody can sit over a blues-informed accompaniment.",
-    "territoryNote": "US composition public domain from 2021; check local term and recording rights.",
-    "sourceTitle": "Duke Law Public Domain Day 2021",
-    "sourceUrl": "https://cspd.law.duke.edu/publicdomainday/2021",
-    "arrangementStatus": "No historical transcription supplied; create an original study from the underlying composition only after territory checks."
+    "style": "Early popular song / jazz",
+    "practiceFocus": "Follow the regular quarter-note phrases, sustained notes and chromatic bridge. A popular-song melody for developing timing, accurate pitch and position changes in Open G and Open D.",
+    "territoryNote": "Original 1925 U.S. published vocal melody and lyrics by Kahn and Donaldson, both deceased more than 70 years. No ukulele arrangement by May Singhi Breen, no piano accompaniment and no later recording or arrangement are reproduced.",
+    "sourceTitle": "Yes Sir, That’s My Baby, Irving Berlin Inc. (1925), printed pp. 2–5; vocal staff, York University Libraries original edition",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yes_Sir!_That%27s_My_Baby.pdf",
+    "arrangementStatus": "Both printed verses and both 32-bar chorus texts with their respective endings, arranged as verse 1 / chorus 1 / verse 2 / chorus 2. The 1925 source uses cut time; durations shown in quarter-note beats. Piano-only introduction, the “till ready” vamp, piano part and ukulele arrangement are excluded. Parenthetical performance directions are shown with the words, not reproduced as extra sung syllables. The final fermata is not extended. Manually read vocal melody reduction, not a later artist recording.",
+    "archiveStatus": "playable",
+    "sourceEditionYear": 1925,
+    "songbookId": "song-03"
   },
   {
     "id": "song-04",
@@ -47,9 +66,22 @@
     "style": "Classic blues",
     "practiceFocus": "Study vocal phrasing and a measured accompaniment; do not copy a modern arrangement.",
     "territoryNote": "US composition public domain from 2021; co-writer and UK status should be verified.",
-    "sourceTitle": "Duke Law Public Domain Day 2021",
-    "sourceUrl": "https://cspd.law.duke.edu/publicdomainday/2021",
-    "arrangementStatus": "No historical transcription supplied; create an original study from the underlying composition only after territory checks."
+    "sourceTitle": "Catalog of Copyright Entries, 1925, musical compositions — entry 13197, p. 664",
+    "sourceUrl": "https://archive.org/details/catalogofcopyrig203libr/page/664/mode/1up",
+    "arrangementStatus": "Original registration identified (E 619877, 22 July 1925). Request the complete original music and lyric deposit from the Library of Congress. A catalogue entry is not the score; the deposit’s survival and access still need confirmation. No tablature or lyrics supplied from later editions.",
+    "archiveStatus": "registration-found",
+    "registration": {
+      "number": "E 619877",
+      "date": "22 July 1925",
+      "entry": "13197",
+      "year": 1925,
+      "credit": "Words: Gertrude “Ma” Rainey; music: Hooks Tilford; Chicago Music Publishing Co.",
+      "url": "https://archive.org/details/catalogofcopyrig203libr/page/664/mode/1up",
+      "requestUrl": "https://ask.loc.gov/performing-arts/faq/322932",
+      "renewalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Catalog_of_Copyright_Entries_1952_Renewal_Registrations-Music_Jan-Dec_3D_Ser_Vol_6_Pt_5C_%28IA_catalogofcopyrig365libr%29.pdf#page=124",
+      "page": 664
+    },
+    "researchPriority": true
   },
   {
     "id": "song-05",
@@ -62,20 +94,24 @@
     "territoryNote": "US composition public domain from 2021; co-writer and UK status should be verified.",
     "sourceTitle": "Duke Law Public Domain Day 2021",
     "sourceUrl": "https://cspd.law.duke.edu/publicdomainday/2021",
-    "arrangementStatus": "No historical transcription supplied; create an original study from the underlying composition only after territory checks."
+    "arrangementStatus": "Title-level public-domain reference only. Original dated score not yet verified. No tab or lyrics available. Multiple different songs share this title; the source must match Ma Rainey and William Jackson, not the later Lucille Bogan work or unrelated 1917 composition.",
+    "archiveStatus": "research"
   },
   {
     "id": "song-06",
     "title": "Friendless Blues",
     "writers": "W. C. Handy; Mercedes Gilbert",
-    "publicationYear": 1925,
-    "usPublicDomainYear": 2021,
+    "publicationYear": 1926,
+    "usPublicDomainYear": 2022,
     "style": "Composed blues",
-    "practiceFocus": "A useful reference for composed blues structure and early blues publishing.",
-    "territoryNote": "US composition public domain from 2021; UK status requires separate term review.",
-    "sourceTitle": "Duke Law Public Domain Day 2021",
-    "sourceUrl": "https://cspd.law.duke.edu/publicdomainday/2021",
-    "arrangementStatus": "No historical transcription supplied; create an original study from the underlying composition only after territory checks."
+    "practiceFocus": "Study low-register vocal replies, bends between the major and flat-third colours, and the twelve-bar verses. Use the historical score alongside the guitar practice reduction.",
+    "territoryNote": "Source edition printed in the US in 1926, now public domain there. US-origin work by US authors; UK shorter-term rule may apply (CDPA 1988 s.12(6)). Only the original vocal melody and words are used; no later arrangement or recording.",
+    "sourceTitle": "W. C. Handy, Blues: An Anthology (1926), pp. 64–66, voice staff",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:W._C._Handy_-_Blues_-_An_Anthology_(alternate_scan).pdf",
+    "arrangementStatus": "Complete measured vocal form: opening vocal passages and six printed verses, with repeat bars expanded. Piano-only introduction, accompaniment, optional cue pitches and unmeasured grace notes are omitted; the original scan shows these decorations and rubato. Historic dialect retained. Manually read educational melody reduction, not a note-for-note recording transcription. Earlier catalogue cited a 1925 date; this entry is now dated to the verified printed 1926 edition.",
+    "songbookId": "song-06",
+    "archiveStatus": "playable",
+    "sourceEditionYear": 1926
   },
   {
     "id": "song-07",
@@ -88,7 +124,8 @@
     "territoryNote": "US composition public domain from 2021; confirm the exact edition/arrangement.",
     "sourceTitle": "Duke Law Public Domain Day 2021",
     "sourceUrl": "https://cspd.law.duke.edu/publicdomainday/2021",
-    "arrangementStatus": "No historical transcription supplied; create an original study from the underlying composition only after territory checks."
+    "arrangementStatus": "Instrumental/stomp catalogue entry: historical score or original instrumental edition still to be verified. Do not assume a lyric exists; add melody tab when verified, and lyrics only if a genuine historical lyric edition is found.",
+    "archiveStatus": "instrumental-research"
   },
   {
     "id": "song-08",
@@ -101,7 +138,8 @@
     "territoryNote": "US composition public domain from 2021; verify complete authorship credits for UK use.",
     "sourceTitle": "Duke Law Public Domain Day 2021",
     "sourceUrl": "https://cspd.law.duke.edu/publicdomainday/2021",
-    "arrangementStatus": "No historical transcription supplied; create an original study from the underlying composition only after territory checks."
+    "arrangementStatus": "Title-level public-domain reference only. Original dated score not yet verified. No tab or lyrics available.",
+    "archiveStatus": "research"
   },
   {
     "id": "song-09",
@@ -114,7 +152,8 @@
     "territoryNote": "US composition public domain from 2021; verify complete authorship credits for UK use.",
     "sourceTitle": "Duke Law Public Domain Day 2021",
     "sourceUrl": "https://cspd.law.duke.edu/publicdomainday/2021",
-    "arrangementStatus": "No historical transcription supplied; create an original study from the underlying composition only after territory checks."
+    "arrangementStatus": "Title-level public-domain reference only. Original dated score not yet verified. No tab or lyrics available.",
+    "archiveStatus": "research"
   },
   {
     "id": "song-10",
@@ -125,9 +164,22 @@
     "style": "Classic blues",
     "practiceFocus": "Listen for phrase lengths, pauses and instrumental answers.",
     "territoryNote": "US composition public domain from 2021; verify complete authorship credits for UK use.",
-    "sourceTitle": "Duke Law Public Domain Day 2021",
-    "sourceUrl": "https://cspd.law.duke.edu/publicdomainday/2021",
-    "arrangementStatus": "No historical transcription supplied; create an original study from the underlying composition only after territory checks."
+    "sourceTitle": "Catalog of Copyright Entries, 1925, musical compositions — entry 25592, p. 1245",
+    "sourceUrl": "https://archive.org/details/catalogofcopyrig203libr/page/1245/mode/1up",
+    "arrangementStatus": "Original registration identified (E 627436, 8 December 1925). Request the complete original music and lyric deposit from the Library of Congress. A catalogue entry is not the score; the deposit’s survival and access still need confirmation. No tablature or lyrics supplied from later editions.",
+    "archiveStatus": "registration-found",
+    "registration": {
+      "number": "E 627436",
+      "date": "8 December 1925",
+      "entry": "25592",
+      "year": 1925,
+      "credit": "Words and melody: Bessie Smith, Philadelphia.",
+      "url": "https://archive.org/details/catalogofcopyrig203libr/page/1245/mode/1up",
+      "requestUrl": "https://ask.loc.gov/performing-arts/faq/322932",
+      "renewalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/05/Catalog_of_Copyright_Entries_1953_Renewal_Registrations-Music_Jan-Dec_3D_Ser_Vol_7_Pt_5C_%28IA_catalogofcopyrig375libr%29.pdf#page=102",
+      "page": 1245
+    },
+    "researchPriority": true
   },
   {
     "id": "song-11",
@@ -138,9 +190,59 @@
     "style": "Classic blues",
     "practiceFocus": "Study the slow-blues atmosphere, space between phrases and dynamic control.",
     "territoryNote": "US composition public domain from 2023; verify complete authorship credits for UK use.",
-    "sourceTitle": "Duke Law Public Domain Day 2023",
-    "sourceUrl": "https://cspd.law.duke.edu/publicdomainday/2023",
-    "arrangementStatus": "No historical transcription supplied; create an original study from the underlying composition only after territory checks."
+    "sourceTitle": "Library of Congress Music Division — original 1927 Back Water Blues copyright deposit, photographed in 2024",
+    "sourceUrl": "https://blogs.loc.gov/music/2024/08/jim-belushi-visits-the-library-of-congress/",
+    "arrangementStatus": "The original deposit is confirmed held by the Library of Congress. Its photographed typed lyric leaf shows seven stanzas. The underlying musical page is covered by that leaf; the complete melody must be obtained before playable tab can be made. The displayed words are the visible 1927 document, not a later recording transcription.",
+    "archiveStatus": "lyrics-found",
+    "registration": {
+      "number": "E 659157",
+      "date": "16 March 1927",
+      "entry": "4477",
+      "year": 1927,
+      "credit": "Words and melody: Bessie Smith, Philadelphia.",
+      "url": "https://archive.org/details/catalogofcopyrig223libr/page/238/mode/1up",
+      "requestUrl": "https://ask.loc.gov/performing-arts/faq/322932",
+      "page": 238
+    },
+    "researchPriority": true,
+    "historicalLyrics": [
+      [
+        "When it rains five days and the skies turn dark as night",
+        "When it rains five days and the skies turn dark as night",
+        "Then trouble’s taking place in the low lands at night."
+      ],
+      [
+        "I woke up this morning can’t even get out of my door",
+        "I woke up this morning can’t even get out of my door",
+        "That’s enough trouble to make a poor girl wonder where she want to go."
+      ],
+      [
+        "Then they rowed a little boat about five miles across the farm",
+        "Then they rowed a little boat about five miles across the farm",
+        "I packed all my clothes, throwed them in and they rowed me along."
+      ],
+      [
+        "When it thunders and lightning and the wind begins to blow",
+        "When it thunders and lightning and the wind begins to blow",
+        "There’s thousands of people they ain’t got no place to go."
+      ],
+      [
+        "Then I went and stood upon some high old lonesome hill",
+        "Then I went and stood upon some high old lonesome hill",
+        "Then looked down on the house where I used to live."
+      ],
+      [
+        "Back water blues done caused me to pack my things and go",
+        "Back water blues done caused me to pack my things and go",
+        "Cause my house fell down and I can’t live there no more."
+      ],
+      [
+        "Moan — I can’t move no more",
+        "Moan — I can’t move no more",
+        "There ain’t no place for a poor old girl to go."
+      ]
+    ],
+    "lyricsNote": "Transcribed from the visible, numbered lyric leaf (2), stamped 16 March 1927, E 659157. No extra verses inferred from recordings. Line breaks preserved; typographic apostrophes and the printed dash line normalized for display."
   },
   {
     "id": "song-12",
@@ -151,9 +253,21 @@
     "style": "Classic blues",
     "practiceFocus": "Focus on declamatory vocal phrasing and the shape of the accompaniment.",
     "territoryNote": "US composition public domain from 2023; verify complete authorship credits for UK use.",
-    "sourceTitle": "Duke Law Public Domain Day 2023",
-    "sourceUrl": "https://cspd.law.duke.edu/publicdomainday/2023",
-    "arrangementStatus": "No historical transcription supplied; create an original study from the underlying composition only after territory checks."
+    "sourceTitle": "Catalog of Copyright Entries, 1927, musical compositions — entry 6147, p. 311",
+    "sourceUrl": "https://archive.org/details/catalogofcopyrig223libr/page/311/mode/1up",
+    "arrangementStatus": "Original registration identified (E 659158, 16 March 1927). Request the complete original music and lyric deposit from the Library of Congress. A catalogue entry is not the score; the deposit’s survival and access still need confirmation. No tablature or lyrics supplied from later editions.",
+    "archiveStatus": "registration-found",
+    "registration": {
+      "number": "E 659158",
+      "date": "16 March 1927",
+      "entry": "6147",
+      "year": 1927,
+      "credit": "Words and melody: Bessie Smith, Philadelphia.",
+      "url": "https://archive.org/details/catalogofcopyrig223libr/page/311/mode/1up",
+      "requestUrl": "https://ask.loc.gov/performing-arts/faq/322932",
+      "page": 311
+    },
+    "researchPriority": true
   },
   {
     "id": "song-13",
@@ -164,9 +278,21 @@
     "style": "Classic blues",
     "practiceFocus": "Study the contrast between vocal statement and instrumental response.",
     "territoryNote": "US composition public domain from 2023; verify complete authorship credits for UK use.",
-    "sourceTitle": "Duke Law Public Domain Day 2023",
-    "sourceUrl": "https://cspd.law.duke.edu/publicdomainday/2023",
-    "arrangementStatus": "No historical transcription supplied; create an original study from the underlying composition only after territory checks."
+    "sourceTitle": "Catalog of Copyright Entries, 1927, musical compositions — entry 24703, p. 1307",
+    "sourceUrl": "https://archive.org/details/catalogofcopyrig223libr/page/1307/mode/1up",
+    "arrangementStatus": "Original registration identified (E 679281, 9 December 1927). Request the complete original music and lyric deposit from the Library of Congress. A catalogue entry is not the score; the deposit’s survival and access still need confirmation. No tablature or lyrics supplied from later editions.",
+    "archiveStatus": "registration-found",
+    "registration": {
+      "number": "E 679281",
+      "date": "9 December 1927",
+      "entry": "24703",
+      "year": 1927,
+      "credit": "Words and melody: Bessie Smith, New York.",
+      "url": "https://archive.org/details/catalogofcopyrig223libr/page/1307/mode/1up",
+      "requestUrl": "https://ask.loc.gov/performing-arts/faq/322932",
+      "page": 1307
+    },
+    "researchPriority": true
   },
   {
     "id": "song-14",
@@ -179,7 +305,8 @@
     "territoryNote": "US composition public domain from 2023; confirm the exact edition/arrangement.",
     "sourceTitle": "Duke Law Public Domain Day 2023",
     "sourceUrl": "https://cspd.law.duke.edu/publicdomainday/2023",
-    "arrangementStatus": "No historical transcription supplied; create an original study from the underlying composition only after territory checks."
+    "arrangementStatus": "Instrumental/stomp catalogue entry: historical score or original instrumental edition still to be verified. Do not assume a lyric exists; add melody tab when verified, and lyrics only if a genuine historical lyric edition is found.",
+    "archiveStatus": "instrumental-research"
   },
   {
     "id": "song-15",
@@ -192,7 +319,8 @@
     "territoryNote": "US composition public domain from 2023; confirm the exact edition/arrangement.",
     "sourceTitle": "Duke Law Public Domain Day 2023",
     "sourceUrl": "https://cspd.law.duke.edu/publicdomainday/2023",
-    "arrangementStatus": "No historical transcription supplied; create an original study from the underlying composition only after territory checks."
+    "arrangementStatus": "Instrumental/stomp catalogue entry: historical score or original instrumental edition still to be verified. Do not assume a lyric exists; add melody tab when verified, and lyrics only if a genuine historical lyric edition is found.",
+    "archiveStatus": "instrumental-research"
   },
   {
     "id": "song-16",
@@ -205,7 +333,8 @@
     "territoryNote": "US composition public domain from 2023; confirm the exact edition/arrangement.",
     "sourceTitle": "Duke Law Public Domain Day 2023",
     "sourceUrl": "https://cspd.law.duke.edu/publicdomainday/2023",
-    "arrangementStatus": "No historical transcription supplied; create an original study from the underlying composition only after territory checks."
+    "arrangementStatus": "Instrumental/stomp catalogue entry: historical score or original instrumental edition still to be verified. Do not assume a lyric exists; add melody tab when verified, and lyrics only if a genuine historical lyric edition is found.",
+    "archiveStatus": "instrumental-research"
   },
   {
     "id": "song-17",
@@ -218,7 +347,8 @@
     "territoryNote": "US composition public domain from 2023; confirm all credits and any later arrangement.",
     "sourceTitle": "Duke Law Public Domain Day 2023",
     "sourceUrl": "https://cspd.law.duke.edu/publicdomainday/2023",
-    "arrangementStatus": "No historical transcription supplied; create an original study from the underlying composition only after territory checks."
+    "arrangementStatus": "Instrumental/stomp catalogue entry: historical score or original instrumental edition still to be verified. Do not assume a lyric exists; add melody tab when verified, and lyrics only if a genuine historical lyric edition is found.",
+    "archiveStatus": "instrumental-research"
   },
   {
     "id": "song-18",
@@ -231,7 +361,8 @@
     "territoryNote": "US composition public domain from 2023; confirm all credits and any later arrangement.",
     "sourceTitle": "Duke Law Public Domain Day 2023",
     "sourceUrl": "https://cspd.law.duke.edu/publicdomainday/2023",
-    "arrangementStatus": "No historical transcription supplied; create an original study from the underlying composition only after territory checks."
+    "arrangementStatus": "Instrumental/stomp catalogue entry: historical score or original instrumental edition still to be verified. Do not assume a lyric exists; add melody tab when verified, and lyrics only if a genuine historical lyric edition is found.",
+    "archiveStatus": "instrumental-research"
   },
   {
     "id": "song-19",
@@ -244,7 +375,8 @@
     "territoryNote": "US composition public domain from 2023; confirm all credits and any later arrangement.",
     "sourceTitle": "Duke Law Public Domain Day 2023",
     "sourceUrl": "https://cspd.law.duke.edu/publicdomainday/2023",
-    "arrangementStatus": "No historical transcription supplied; create an original study from the underlying composition only after territory checks."
+    "arrangementStatus": "Instrumental/stomp catalogue entry: historical score or original instrumental edition still to be verified. Do not assume a lyric exists; add melody tab when verified, and lyrics only if a genuine historical lyric edition is found.",
+    "archiveStatus": "instrumental-research"
   },
   {
     "id": "song-20",
@@ -255,9 +387,21 @@
     "style": "Classic blues",
     "practiceFocus": "Study the slow-blues form and leave space for expressive slide responses.",
     "territoryNote": "US composition public domain from 2024; UK status requires separate term review.",
-    "sourceTitle": "Duke Law Public Domain Day 2024",
-    "sourceUrl": "https://cspd.law.duke.edu/publicdomainday/2024",
-    "arrangementStatus": "No historical transcription supplied; create an original study from the underlying composition only after territory checks."
+    "sourceTitle": "Catalog of Copyright Entries, 1928, musical compositions — entry 8218 and 8219, p. 432",
+    "sourceUrl": "https://archive.org/details/catalogofcopyrig23123libr/page/432/mode/1up",
+    "arrangementStatus": "Original registration identified (E 688847 and E 688848, 18 April 1928). Request the complete original music and lyric deposit from the Library of Congress. A catalogue entry is not the score; the deposit’s survival and access still need confirmation. No tablature or lyrics supplied from later editions.",
+    "archiveStatus": "registration-found",
+    "registration": {
+      "number": "E 688847 and E 688848",
+      "date": "18 April 1928",
+      "entry": "8218 and 8219",
+      "year": 1928,
+      "credit": "Words and melody: J. C. Johnson, New York; two registered parts.",
+      "url": "https://archive.org/details/catalogofcopyrig23123libr/page/432/mode/1up",
+      "requestUrl": "https://ask.loc.gov/performing-arts/faq/322932",
+      "page": 432
+    },
+    "researchPriority": true
   },
   {
     "id": "song-21",
@@ -270,6 +414,151 @@
     "territoryNote": "US composition public domain from 2024; verify complete authorship credits for UK use.",
     "sourceTitle": "Duke Law Public Domain Day 2024",
     "sourceUrl": "https://cspd.law.duke.edu/publicdomainday/2024",
-    "arrangementStatus": "No historical transcription supplied; create an original study from the underlying composition only after territory checks."
+    "arrangementStatus": "Title-level public-domain reference only. Original dated score not yet verified. No tab or lyrics available.",
+    "archiveStatus": "research"
+  },
+  {
+    "id": "stagolee-1926",
+    "title": "Stagolee",
+    "writers": "Traditional; documented by Howard W. Odum and Guy B. Johnson",
+    "publicationYear": 1926,
+    "usPublicDomainYear": 2022,
+    "style": "Traditional blues ballad",
+    "practiceFocus": "A historical ballad melody with a repeated opening phrase. Listen for the pulse and use light pressure on the longer target notes.",
+    "territoryNote": "Traditional words and melody documented in a 1926 U.S. publication. The original U.S. edition is public domain; for the UK, the anonymous traditional material and the country-of-origin term are the basis of inclusion. No later artist arrangement or recording reproduced.",
+    "sourceTitle": "Negro Workaday Songs (1926), chapter XIV, p. 245",
+    "sourceUrl": "https://www.gutenberg.org/files/69378/old/69378-h/69378-h.htm",
+    "arrangementStatus": "Complete notated strophe as printed; oral traditions have additional and differing verses.",
+    "songbookId": "stagolee-1926",
+    "archiveStatus": "playable",
+    "sourceEditionYear": 1926
+  },
+  {
+    "id": "railroad-bill-1926",
+    "title": "Railroad Bill",
+    "writers": "Traditional; documented by Howard W. Odum and Guy B. Johnson",
+    "publicationYear": 1926,
+    "usPublicDomainYear": 2022,
+    "style": "Traditional railroad ballad",
+    "practiceFocus": "A compact railroad ballad variant. Practise its dotted notes and lower-string damping.",
+    "territoryNote": "Traditional words and melody documented in a 1926 U.S. publication. The original U.S. edition is public domain; for the UK, the anonymous traditional material and the country-of-origin term are the basis of inclusion. No later artist arrangement or recording reproduced.",
+    "sourceTitle": "Negro Workaday Songs (1926), chapter XIV, p. 246",
+    "sourceUrl": "https://www.gutenberg.org/files/69378/old/69378-h/69378-h.htm",
+    "arrangementStatus": "Complete notated strophe as printed; oral traditions have additional and differing verses.",
+    "songbookId": "railroad-bill-1926",
+    "archiveStatus": "playable",
+    "sourceEditionYear": 1926
+  },
+  {
+    "id": "parlor-1926",
+    "title": "She Asked Me in de Parlor",
+    "writers": "Traditional; documented by Howard W. Odum and Guy B. Johnson",
+    "publicationYear": 1926,
+    "usPublicDomainYear": 2022,
+    "style": "Traditional folk song",
+    "practiceFocus": "An unaccompanied tune with several printed rests and a chromatic approach tone. Keep the gaps quiet.",
+    "territoryNote": "Traditional words and melody documented in a 1926 U.S. publication. The original U.S. edition is public domain; for the UK, the anonymous traditional material and the country-of-origin term are the basis of inclusion. No later artist arrangement or recording reproduced.",
+    "sourceTitle": "Negro Workaday Songs (1926), chapter XIV, p. 247",
+    "sourceUrl": "https://www.gutenberg.org/files/69378/old/69378-h/69378-h.htm",
+    "arrangementStatus": "Complete notated strophe as printed; oral traditions have additional and differing verses.",
+    "songbookId": "parlor-1926",
+    "archiveStatus": "playable",
+    "sourceEditionYear": 1926
+  },
+  {
+    "id": "john-henry-1926",
+    "title": "John Henry",
+    "writers": "Traditional; documented by Howard W. Odum and Guy B. Johnson",
+    "publicationYear": 1926,
+    "usPublicDomainYear": 2022,
+    "style": "Traditional work ballad",
+    "practiceFocus": "A 1926 printed John Henry variant, not a transcription of any modern recording. Preserve the pickup and the slurred sustained notes.",
+    "territoryNote": "Traditional words and melody documented in a 1926 U.S. publication. The original U.S. edition is public domain; for the UK, the anonymous traditional material and the country-of-origin term are the basis of inclusion. No later artist arrangement or recording reproduced.",
+    "sourceTitle": "Negro Workaday Songs (1926), chapter XIV, p. 248",
+    "sourceUrl": "https://www.gutenberg.org/files/69378/old/69378-h/69378-h.htm",
+    "arrangementStatus": "Complete notated strophe as printed; oral traditions have additional and differing verses.",
+    "songbookId": "john-henry-1926",
+    "archiveStatus": "playable",
+    "sourceEditionYear": 1926
+  },
+  {
+    "id": "lonesome-road-1926",
+    "title": "Goin’ Down That Lonesome Road",
+    "writers": "Traditional; documented by Howard W. Odum and Guy B. Johnson",
+    "publicationYear": 1926,
+    "usPublicDomainYear": 2022,
+    "style": "Traditional blues / work song",
+    "practiceFocus": "An especially useful blues-related melody for vocal phrasing on a resonator, with clear short phrases and a returning tonic.",
+    "territoryNote": "Traditional words and melody documented in a 1926 U.S. publication. The original U.S. edition is public domain; for the UK, the anonymous traditional material and the country-of-origin term are the basis of inclusion. No later artist arrangement or recording reproduced.",
+    "sourceTitle": "Negro Workaday Songs (1926), chapter XIV, p. 248",
+    "sourceUrl": "https://www.gutenberg.org/files/69378/old/69378-h/69378-h.htm",
+    "arrangementStatus": "Complete notated strophe as printed; oral traditions have additional and differing verses.",
+    "songbookId": "lonesome-road-1926",
+    "archiveStatus": "playable",
+    "sourceEditionYear": 1926
+  },
+  {
+    "id": "walker-1926",
+    "title": "I Don’t Want No Trouble Wid de Walker",
+    "writers": "Traditional; documented by Howard W. Odum and Guy B. Johnson",
+    "publicationYear": 1926,
+    "usPublicDomainYear": 2022,
+    "style": "Traditional work song",
+    "practiceFocus": "A call-and-response work-song melody; the historical opening and closing measures are shorter than a full bar.",
+    "territoryNote": "Traditional words and melody documented in a 1926 U.S. publication. The original U.S. edition is public domain; for the UK, the anonymous traditional material and the country-of-origin term are the basis of inclusion. No later artist arrangement or recording reproduced.",
+    "sourceTitle": "Negro Workaday Songs (1926), chapter XIV, p. 249",
+    "sourceUrl": "https://www.gutenberg.org/files/69378/old/69378-h/69378-h.htm",
+    "arrangementStatus": "Complete notated strophe as printed; oral traditions have additional and differing verses.",
+    "songbookId": "walker-1926",
+    "archiveStatus": "playable",
+    "sourceEditionYear": 1926
+  },
+  {
+    "id": "reason-1926",
+    "title": "Reason I Stay on de Job So Long",
+    "writers": "Traditional; documented by Howard W. Odum and Guy B. Johnson",
+    "publicationYear": 1926,
+    "usPublicDomainYear": 2022,
+    "style": "Traditional work song",
+    "practiceFocus": "Short work-song tune containing a printed triplet. Slow it down before attempting the final phrase.",
+    "territoryNote": "Traditional words and melody documented in a 1926 U.S. publication. The original U.S. edition is public domain; for the UK, the anonymous traditional material and the country-of-origin term are the basis of inclusion. No later artist arrangement or recording reproduced.",
+    "sourceTitle": "Negro Workaday Songs (1926), chapter XIV, p. 250",
+    "sourceUrl": "https://www.gutenberg.org/files/69378/old/69378-h/69378-h.htm",
+    "arrangementStatus": "Complete notated strophe as printed; oral traditions have additional and differing verses.",
+    "songbookId": "reason-1926",
+    "archiveStatus": "playable",
+    "sourceEditionYear": 1926
+  },
+  {
+    "id": "capn-1926",
+    "title": "Tol’ My Cap’n That My Feet Was Col’",
+    "writers": "Traditional; documented by Howard W. Odum and Guy B. Johnson",
+    "publicationYear": 1926,
+    "usPublicDomainYear": 2022,
+    "style": "Traditional work song",
+    "practiceFocus": "A brief but complete printed work-song stanza. The text contains mild profanity in its historical wording.",
+    "territoryNote": "Traditional words and melody documented in a 1926 U.S. publication. The original U.S. edition is public domain; for the UK, the anonymous traditional material and the country-of-origin term are the basis of inclusion. No later artist arrangement or recording reproduced.",
+    "sourceTitle": "Negro Workaday Songs (1926), chapter XIV, p. 250",
+    "sourceUrl": "https://www.gutenberg.org/files/69378/old/69378-h/69378-h.htm",
+    "arrangementStatus": "Complete notated strophe as printed; oral traditions have additional and differing verses.",
+    "songbookId": "capn-1926",
+    "archiveStatus": "playable",
+    "sourceEditionYear": 1926
+  },
+  {
+    "id": "baby-seals-1912",
+    "title": "Baby Seals Blues",
+    "writers": "Franklin “Baby” F. Seals (1880–1915); piano arrangement in the original scan: Artie Matthews (1888–1958)",
+    "publicationYear": 1912,
+    "usPublicDomainYear": 2008,
+    "style": "Early published vocal blues",
+    "practiceFocus": "One of the early published vocal blues songs. Practise the printed melody slowly; use the source for its piano texture and ad-lib indications.",
+    "territoryNote": "Seals’s words and vocal melody: 1912 U.S. publication, author died 1915. The separate piano arrangement and all later recordings/arrangements are not reproduced.",
+    "sourceTitle": "Baby Seals Blues, Seals & Fisher, St. Louis, 1912, pp. 2–5 (vocal staff)",
+    "sourceUrl": "https://www.sheetmusicsinger.com/wp-content/uploads/2024/07/Baby-Seals-Blues-1912.pdf",
+    "arrangementStatus": "Both printed verse texts and the full vocal chorus. Piano intro, vamp, accompaniment and spoken calls are not played; repeat the chorus if desired. Hand-read educational vocal reduction, not the original piano/vocal score.",
+    "songbookId": "baby-seals-1912",
+    "archiveStatus": "playable",
+    "sourceEditionYear": 1912
   }
 ]

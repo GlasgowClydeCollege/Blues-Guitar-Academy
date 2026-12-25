@@ -1,0 +1,15 @@
+# Stage 7.1 / 7.2 validation — 24 December 2026
+
+- 37 HTML pages; 1,621 local page/asset references checked, no missing local paths or duplicate static IDs.
+- All 188 service-worker precache asset paths exist and returned HTTP 200 HEAD from a local static server under a project subdirectory. All newly referenced JavaScript passed Node syntax checks.
+- All 115 Stage 7 asset and data files compared byte-for-byte and retained. Existing artist artwork, tabs, song records, practice data, recordings and sampled guitar bank are unchanged.
+- A simulated DOM/Web Audio harness rendered all 173 existing interactive study entries. It tested the sampled transport to 100%, pause, seek, silent practice, A–B loop boundaries, automatic trainer tempo advancement, count-in and click scheduling, recording playback and pause, pitch-class calculation on different strings, reversible continuous playhead coordinates, and fractional slide motion.
+- Existing riff library regression checks passed: artist navigation, all 320 placements, 173 entries, favourites, tuning and source filtering, 36 generated original phrase recordings, 22 generated slide studies, 32 archived excerpts, deep links, and pagination. New musical focus filter passed. “Marked slide” includes 149 placements (including fretted glides), distinct from 141 explicit bottleneck slide placements.
+- Existing seven-style backing band regression passed (actual source MP3 decode, simulated Web Audio bus scheduling, tempo and pitch editing, mix/export, repeat and end, cancellation, all 12 keys and chord links). New lesson-to-band link passes key index, tuning and requested tempo; backing studio clamps tempo to its supported range.
+- Included mechanical metronome click was generated through Sound, trimmed to a single 68 ms transient, level adjusted and embedded in the static player. It is a timing cue rather than a synthesized musical track. All existing musical audio remains unchanged.
+
+## Remaining limitations
+
+The Chromium wrapper was found, but its actual browser executable was absent. The desktop/mobile visual layout, real-browser Web Audio output, device compatibility, actual browser/PWA cache activation and audio timing have not been independently verified. Simulated timing tests are not a substitute for device tests. Deploy to a backup branch or test locally first. Check desktop and Android: a slide study, long tab autoscroll, loop, count-in and imported recording; then try the existing lesson and artist links. 
+
+The source timing and technique data has not been re-transcribed. Estimated phrases and text-tab guide rhythm are labelled. The backing-band studio receives a suggested key/style/tuning/tempo; exact score-matched backing is not claimed. The recording mode cannot guarantee sample-accurate loop transitions and the automatic speed trainer is available only with sampled/silent playback. The public-domain song catalogue is unchanged; no new full song tab is added. This release is not deployed to the live GitHub Pages repository.
